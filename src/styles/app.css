@@ -497,3 +497,10 @@ form[data-f=prices] input{padding:6px 8px;font-size:.88rem}
 .enrolbox{border:2px solid var(--purple)}
 .paybox{border:1px dashed var(--line-strong);border-radius:10px;padding:12px}
 .lnotes p{margin:0 0 .7em}
+
+/* welcome: read more (30 Nov 2026) */
+.wm-dots{color:var(--ink-2)}
+.wm-more{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--purple);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.wm-more:hover{color:var(--purple-2)}
+.wm-more:focus-visible{outline:2px solid var(--purple-2);outline-offset:2px;border-radius:3px}
+.wm-lessrow{margin:14px 0 0}

@@ -1,9 +1,15 @@
-# Reference build (24 November 2026)
+# Reference build (updated 30 November 2026)
 
 These two files are the blueprint for bringing the updated courses into the React app.
 
-## Awelen_Community_Edited_11.html
-The single-file app with every track, course, module and lesson updated. Open it in a browser to see how things should look and behave.
+## Awelen_Community_Edited_12.html
+The single-file app with every track, course, module and lesson updated, in the new Mastercard-style VIP look. Open it in a browser to see how things should look and behave. It replaces Edited_11 (still in the git history).
+
+New on 30 November 2026:
+- **Welcome page:** the pinned welcome message opens the centre of the page showing only its first paragraph, ending "… read more". Read more opens the full message (how to find your way around, guidelines, sign-off) with "Show less" at the end. The "Four tracks. One journey from idea to boardroom." section sits straight after it, then the eBook library and community activity.
+- **Unlock → payment gateway:** Unlock, Buy and Book open the plan chooser (pay once, installments, promo code), then "Continue to Paystack" or "Continue to Linili" (LinPay is now called Linili everywhere). The learner goes to the gateway's checkout page and comes back to `#/paid/<gateway>/<reference>`, where the payment is recorded and the item unlocks. With a Verify API set, the payment is confirmed automatically; without one it waits for Awele to confirm. Cancelled payments say "you have not been charged". With nothing connected, a preview screen with test buttons shows instead.
+- **Admin › Money › Payment gateways:** for each gateway, a switch, a Checkout API endpoint, an optional Verify API endpoint, the Paystack public key (Paystack only) and a fallback payment link. Below that, "Gateway for each Unlock" lists every course, paid eBook and paid event, each with its own Paystack and Linili box (API or Link). Empty boxes use the main setting.
+- **Checkout API contract** (for the Supabase Edge Functions still to write): the app POSTs JSON `{gateway, reference, amount, amount_minor, currency, email, item, item_type, item_id, callback_url, metadata}` and expects back `authorization_url` (or `checkout_url` / `url`, also accepted inside `data`). The Verify API is called with `GET ?reference=…&gateway=…` and should answer `{status:"success"}` (or `paid: true`).
 
 This is the public copy. The admin passcode check has been taken out, so passcode sign-in is switched off here. Team sign-in through Supabase still works. Awele keeps the full private copy.
 

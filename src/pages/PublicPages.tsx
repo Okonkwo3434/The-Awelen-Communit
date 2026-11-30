@@ -13,11 +13,26 @@ const fmtDate = (iso: string) => new Date(iso).toLocaleDateString('en-NG', { day
 
 /* ---------- Welcome: pinned message, how to find your way, guidelines ---------- */
 export function WelcomePage({ s }: { s: Space }) {
+  const [open, setOpen] = useState(false);
+  const paras = (s.desc || '').split(/\n\s*\n/);
+  let first = paras[0] || '';
+  if (first.length > 260) first = first.slice(0, 260).slice(0, first.slice(0, 260).lastIndexOf(' '));
+  first = first.replace(/[.\s]+$/, '');
+  const toggle = () => {
+    setOpen(!open);
+    if (open) document.getElementById('welcome-msg')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
   return (
-    <article className="card pinned" id="welcome-msg" aria-labelledby="wm-h">
+    <article className={'card pinned' + (open ? ' wm-open' : '')} id="welcome-msg" aria-labelledby="wm-h">
       <div className="pin-head"><span className="pin-flag">📌 Pinned · Please read first</span></div>
       <h1 id="wm-h">{s.headline}</h1>
-      {(s.desc || '').split('\n\n').map((p, i) => <p key={i} className="lead">{p}</p>)}
+      {!open && (
+        <p className="lead">{first}<span className="wm-dots">…</span>{' '}
+          <button type="button" className="wm-more" onClick={toggle} aria-expanded={false} aria-controls="wm-full">read more</button>
+        </p>
+      )}
+      {open && <div id="wm-full">
+      {paras.map((p, i) => <p key={i} className="lead">{p}</p>)}
       <h2>How to find your way around</h2>
       <div className="howto">
         <div><span className="hi" aria-hidden="true">👈</span><p><b>Pick a learning track in the sidebar.</b> Courses and programmes are grouped into numbered tracks. Click any course under a track and its description opens here. On a phone, tap <b>☰ Spaces</b> at the top to see the list.</p></div>
@@ -33,6 +48,8 @@ export function WelcomePage({ s }: { s: Space }) {
           </div>
         ))}
       </div>
+      <p className="wm-lessrow"><button type="button" className="wm-more" onClick={toggle} aria-expanded={true} aria-controls="wm-full">Show less</button></p>
+      </div>}
     </article>
   );
 }
