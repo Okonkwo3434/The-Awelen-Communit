@@ -15,4 +15,6 @@ export const coursesInTrack = (trackId: string) => site.courses.filter((c) => c.
 export const naira = (n: number) => '₦' + Number(n || 0).toLocaleString('en-NG');
 /** A price in the course's own currency: dollars for courses marked USD, naira otherwise. */
 export const money = (n: number, currency?: string) =>
-  currency === 'USD' ? '$' + Number(n || 0).toLocaleString('en-US', { maximumFractionDigits: 2 }) : naira(n);
+  currency === 'USD'
+    ? '$' + (Number.isInteger(Number(n || 0)) ? Number(n || 0).toLocaleString('en-US') : Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }))
+    : naira(n);
