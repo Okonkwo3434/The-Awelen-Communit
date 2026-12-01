@@ -374,7 +374,7 @@
   {
    "id": "t-exec",
    "space": "courses",
-   "title": "Executive Leadership",
+   "title": "Driving Change: Transformation & Innovation",
    "desc": "For leaders growing a business beyond themselves: scale with impact, think visually, lead change and build wealth that lasts."
   },
   {
@@ -652,6 +652,371 @@
    ]
   },
   {
+   "id": "appr",
+   "space": "courses",
+   "track": "t-idea",
+   "title": "The Apprenticeship Road: From Apprentice to Master Trader",
+   "headline": "Serve well, learn the trade, and one day settle apprentices of your own",
+   "sub": "For apprentices, the masters who train them, their families, and the trade associations that support them. One course for both sides, because today's apprentice is tomorrow's master.",
+   "desc": "Not everyone starts a business with savings, a certificate or a rich uncle. For generations, young people across Nigeria have taken another road: they serve a master trader for four to seven years, learn the trade from the inside, and are settled with a shop of their own at the end. This system has produced more business owners than any business school, and it still works when it is done well.\n\nThis course teaches both sides of that relationship. You'll learn how to choose a master and agree fair terms, how to learn deliberately while you serve, and how to prepare for the day you open your own shop. Then you'll walk the master's road: choosing an apprentice well, training on purpose instead of by accident, and planning settlement from day one so the promise can be kept. Everyone takes both roads, because the apprentice of today becomes the master of tomorrow.\n\nYou'll follow Chidi as he serves Mr Ikenna, an auto spare parts dealer in Ladipo Market, and Bisi as she serves Madam Kudirat, a fabric trader in Balogun Market, through the good years, the hard seasons and the day each of them is settled.",
+   "icon": "🤝",
+   "price": 25,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
+   "amld": "",
+   "mode": "paid",
+   "downloads": [
+    "Apprenticeship agreement template",
+    "Choosing a master checklist",
+    "Apprentice's learning journal",
+    "Settlement-readiness checklist",
+    "First-year shop plan (one page)",
+    "Apprentice capacity calculator",
+    "Year-by-year training plan",
+    "Settlement fund and package planner",
+    "Dispute resolution guide"
+   ],
+   "modules": [
+    {
+     "id": "m-appr-1",
+     "title": "Module 1: Why the Apprenticeship Road Works",
+     "lessons": [
+      {
+       "id": "l209zrc",
+       "title": "Another road into business",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l4phyy",
+       "title": "How the apprenticeship system works",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lkq6s73",
+       "title": "Why it built a trade network",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lih4t4o",
+       "title": "Apprenticeship around the world",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lg7oz",
+       "title": "Where the system breaks today",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1n6ob26",
+       "title": "Two roads, one journey",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-appr-2",
+     "title": "Module 2: Entering Service Well",
+     "lessons": [
+      {
+       "id": "l1h1cucj",
+       "title": "Is apprenticeship right for you?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l60oejm",
+       "title": "Choosing a master",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l8cog93",
+       "title": "Agreeing the terms before you start",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1svcx3g",
+       "title": "Living in the master's house",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lbauvi4",
+       "title": "The first year: the humility season",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ln3hkpj",
+       "title": "Character as your first capital",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-appr-3",
+     "title": "Module 3: Learning the Trade While You Serve",
+     "lessons": [
+      {
+       "id": "l8tfnjg",
+       "title": "Learning with your eyes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "le25ztf",
+       "title": "Knowing the goods",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "le6kuq",
+       "title": "Knowing the customers",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lcb46fz",
+       "title": "Knowing the market",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1t77gd1",
+       "title": "Money in the shop",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lp6yixi",
+       "title": "Your apprentice's journal",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-appr-4",
+     "title": "Module 4: Preparing for Your Own Shop",
+     "lessons": [
+      {
+       "id": "l14r6e0z",
+       "title": "The middle years: from servant to trusted hand",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6oieyy",
+       "title": "The temptations that cost you everything",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1j1xagv",
+       "title": "Building small savings",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lxtk28b",
+       "title": "Planning your shop",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lh9yrit",
+       "title": "When things go wrong",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lsbauxw",
+       "title": "Getting ready for settlement",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-appr-5",
+     "title": "Module 5: Taking On an Apprentice",
+     "lessons": [
+      {
+       "id": "l11euk35",
+       "title": "Why take an apprentice?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lhzywbx",
+       "title": "How many can your business carry?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l12i8jcf",
+       "title": "Choosing well",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "loj4se4",
+       "title": "Writing a fair agreement",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lq4llxu",
+       "title": "Your duty of care",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l5jdy0",
+       "title": "Working with the apprentice's family",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-appr-6",
+     "title": "Module 6: Training Deliberately",
+     "lessons": [
+      {
+       "id": "lpqpik0",
+       "title": "From watching to teaching",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lg9xx9x",
+       "title": "Handing over step by step",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lrseqaj",
+       "title": "Teaching numbers and records",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l7peh7c",
+       "title": "Correcting without breaking",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l4naya",
+       "title": "Trust and controls",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lw73av9",
+       "title": "Spotting readiness",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-appr-7",
+     "title": "Module 7: Settlement as Strategy",
+     "lessons": [
+      {
+       "id": "l147ixzf",
+       "title": "Planning settlement from day one",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l193si6n",
+       "title": "What a good settlement includes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lmtgugw",
+       "title": "Compete or complement?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l95ujt4",
+       "title": "Your network of former apprentices",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1148c6y",
+       "title": "When you cannot settle on time",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lg9ufcu",
+       "title": "When the apprentice becomes the successor",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-appr-8",
+     "title": "Module 8: Settlement and the Lifelong Bond",
+     "lessons": [
+      {
+       "id": "l1r4igq8",
+       "title": "Settlement day",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1b5mbia",
+       "title": "The first year alone",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l18azuhf",
+       "title": "From master to mentor",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lxkk7x8",
+       "title": "Settling disputes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1li1guj",
+       "title": "Paying it forward",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1c8uprz",
+       "title": "Capstone: your Apprenticeship Road plan",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "snb",
    "space": "courses",
    "track": "t-idea",
@@ -715,6 +1080,270 @@
        "id": "l1ydhgfo",
        "title": "Module check",
        "kind": "quiz",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bmd2",
+   "space": "courses",
+   "track": "t-idea",
+   "title": "Business Model Development 2: Testing and Evolving Your Business Model",
+   "headline": "Prove your business model with evidence, then keep it current",
+   "sub": "For founders with a first-draft model who want proof before they bet on it. Course 2 of 2, and can be taken on its own.",
+   "desc": "Course 2 turns the first-draft canvas into a model backed by evidence. Every assumption is stated as a \"We believe…\" statement, sorted by the three lenses of Desirability, Feasibility and Viability, and then tested. The course closes by teaching learners to keep the model passing those tests as the market changes.",
+   "icon": "🧪",
+   "price": 75,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
+   "amld": "",
+   "mode": "paid",
+   "downloads": [
+    "Module 2 worksheet: Test cards and learning log",
+    "Module 3 worksheet: Prototype plan and user test notes",
+    "Module 4 worksheet: Environment scan, three scenarios with scorecards, and a resilience plan",
+    "Module 5 worksheet: Model review routine and pivot decision record"
+   ],
+   "modules": [
+    {
+     "id": "m-bmd2-1",
+     "title": "Module 1: Desirability, Feasibility and Viability — Framing Your \"We Believe…\" Assumptions",
+     "lessons": [
+      {
+       "id": "llac3g9",
+       "title": "The three lenses of a sound business",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lryvqnf",
+       "title": "Writing \"We believe…\" statements",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l11je0rv",
+       "title": "Desirability: \"We believe customers want…\"",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lvm7mov",
+       "title": "Feasibility: \"We believe we can deliver…\"",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1g84p40",
+       "title": "Viability: \"We believe we can earn…\"",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l9fr6qh",
+       "title": "Ranking and scoring",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-bmd2-2",
+     "title": "Module 2: Testing the Model",
+     "lessons": [
+      {
+       "id": "lxi3eym",
+       "title": "From \"We believe…\" to an experiment",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lpftdvm",
+       "title": "Testing desirability",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lztq77y",
+       "title": "Testing feasibility",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "la3zx50",
+       "title": "Testing viability",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l197rxlb",
+       "title": "Reading the evidence honestly",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1e9f2jd",
+       "title": "Recording what you learn",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-bmd2-3",
+     "title": "Module 3: Prototyping",
+     "lessons": [
+      {
+       "id": "l8xwtpe",
+       "title": "What prototyping means for a business",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1h58q5r",
+       "title": "Low-fidelity prototypes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1exobj4",
+       "title": "The minimum viable product",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lhw9fnm",
+       "title": "Prototyping the service",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1305tmp",
+       "title": "Prototyping alternative models",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l4ep4rb",
+       "title": "Testing prototypes with customers",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-bmd2-4",
+     "title": "Module 4: Adaptability of the Model",
+     "lessons": [
+      {
+       "id": "lzeppt0",
+       "title": "Why good models still fail",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lb8m6ya",
+       "title": "Scanning your environment",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lqez1wq",
+       "title": "Scenario planning",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ohkyjk",
+       "title": "Building resilience into the model",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ytfcwi",
+       "title": "Early warning signs",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1n1sciw",
+       "title": "Leading through change",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-bmd2-5",
+     "title": "Module 5: Iterating the Model",
+     "lessons": [
+      {
+       "id": "l1mfltk2",
+       "title": "The build, measure, learn loop",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lxi7ik4",
+       "title": "Persevere, adjust or pivot",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lah3mwg",
+       "title": "Types of pivots",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ldj53le",
+       "title": "Versioning your canvas",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l7xjmck",
+       "title": "From model to plan",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l10d5ja6",
+       "title": "Scaling the model",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-bmd2-6",
+     "title": "Module 6: Capstone — Present Your Business Model",
+     "lessons": [
+      {
+       "id": "lvmtaip",
+       "title": "Bringing it all together",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1h952pl",
+       "title": "Telling the story of your model",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lesslxv",
+       "title": "Peer review",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "leybvc3",
+       "title": "Your 90-day action plan",
+       "kind": "video",
        "mins": 0
       }
      ]
@@ -812,89 +1441,722 @@
    ]
   },
   {
-   "id": "opp",
+   "id": "stepup",
    "space": "courses",
    "track": "t-lead",
-   "title": "Opportunity Recognition",
-   "headline": "Learn to see the opportunities other people walk past",
-   "sub": "For founders and managers who want a steady flow of good ideas for new products, customers and markets.",
-   "desc": "Opportunities rarely arrive labelled. They show up as complaints, workarounds, gaps in a market or changes in how people live and buy. This course trains you to notice them, test them quickly and choose the few worth your time and money.\n\nYou’ll practise on real situations from Nigerian markets and leave with a simple system for finding, scoring and acting on opportunities in your own business.",
-   "icon": "🔭",
-   "price": 0,
+   "title": "Stepping Up: From Great at the Work to Great at Leading It",
+   "headline": "You were promoted for your skill. Now learn to lead the people who do the work.",
+   "sub": "For individual contributors newly promoted to supervisor, team lead or first-line manager, high-potential staff about to step up, and the HR teams who promote them.",
+   "desc": "You were the best at your job, so they promoted you. Now you lead people who were your colleagues last month, one of them wanted your job, your boss expects results, and nobody taught you how to do any of it. Most new managers struggle quietly in this gap, and many organisations lose a star performer and gain a struggling manager.\n\nThis course walks you through the first 90 days and the year that follows. You'll make the shift from doing the work to leading it, plan your first 90 days, reset relationships with former peers, and get work done through others. Then you'll learn to give feedback and hold the hard conversations, develop your team, manage up and across, and prove the promotion with results you present to senior leaders.\n\nYou'll follow Tolu, the best claims officer at a Lagos insurance company, promoted to supervise eight of her former colleagues, and Ibrahim, the HR manager who promoted her and fourteen others this year. Organisations can also run the course as a cohort programme with live coaching.",
+   "icon": "🪜",
+   "price": 100,
    "instN": 1,
    "instAmt": 0,
+   "currency": "USD",
    "amld": "",
-   "mode": "free",
+   "mode": "paid",
+   "downloads": [
+    "Transition baseline self-assessment",
+    "Team pulse survey",
+    "Role-clarity worksheet (with your boss)",
+    "One-to-one listening tour guide",
+    "30-60-90 day plan template",
+    "Delegation planner (five levels)",
+    "Team rhythm calendar",
+    "Feedback and hard conversation planner",
+    "Team development profile",
+    "Stay conversation guide",
+    "90-day results presentation template",
+    "Manager's Manager Guide (for your boss)"
+   ],
+   "modules": [
+    {
+     "id": "m-stepup-1",
+     "title": "Module 1: The Shift — From Doing the Work to Leading It",
+     "lessons": [
+      {
+       "id": "l8s9ep8",
+       "title": "Why great performers struggle as new managers",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lropjc",
+       "title": "What changes the day you are promoted",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1no012v",
+       "title": "Letting go of being the expert",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lun2egj",
+       "title": "The six traps of new managers",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l2qsjkq",
+       "title": "What does your organisation actually expect?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ln61dnc",
+       "title": "Your transition baseline",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-stepup-2",
+     "title": "Module 2: Your First 90 Days",
+     "lessons": [
+      {
+       "id": "lrxjvdi",
+       "title": "Before day one",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l4mwq2p",
+       "title": "The listening tour",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l17v3zcm",
+       "title": "Understanding the team you inherited",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ghg8o4",
+       "title": "Early wins that build trust",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lbypv2w",
+       "title": "What not to change too early",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1hpekrf",
+       "title": "Your 30-60-90 day plan",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-stepup-3",
+     "title": "Module 3: Leading Former Peers and Friends",
+     "lessons": [
+      {
+       "id": "l1lj1v1e",
+       "title": "Naming the change",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l8nqmwl",
+       "title": "Friendship and fairness",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lefhtgg",
+       "title": "When a colleague wanted your job",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1pac1r6",
+       "title": "Leading people older or more experienced than you",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lzw64dl",
+       "title": "Earning authority without the title",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6tqu6g",
+       "title": "Loyalty tests, cliques and office politics",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-stepup-4",
+     "title": "Module 4: Getting Work Done Through Others",
+     "lessons": [
+      {
+       "id": "lu2u5i0",
+       "title": "Setting clear goals and expectations",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lmbg6d",
+       "title": "Delegation in five levels",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6s2a8x",
+       "title": "Your team rhythm",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ldt07ar",
+       "title": "Planning and prioritising the team's work",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1blxp8t",
+       "title": "Following up without micromanaging",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1rpb2q9",
+       "title": "The player-coach problem",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-stepup-5",
+     "title": "Module 5: Feedback, Performance and Hard Conversations",
+     "lessons": [
+      {
+       "id": "l19s5430",
+       "title": "Feedback people can use",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1bwnxxh",
+       "title": "Recognition that motivates",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lsayf32",
+       "title": "Running a fair appraisal",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lqzso88",
+       "title": "Diagnosing underperformance",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lzm5jqp",
+       "title": "Working with HR on discipline",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lismzou",
+       "title": "The conversations you are avoiding",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-stepup-6",
+     "title": "Module 6: Building and Developing Your Team",
+     "lessons": [
+      {
+       "id": "l1qma37i",
+       "title": "Knowing your people",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lkuo6y8",
+       "title": "Coaching on the job",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1qatqpm",
+       "title": "Building trust and safety",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1phvta",
+       "title": "Team norms and culture",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lpff58",
+       "title": "Hiring and onboarding into your team",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l2mruye",
+       "title": "Keeping your best people",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-stepup-7",
+     "title": "Module 7: Managing Up, Across and Yourself",
+     "lessons": [
+      {
+       "id": "l15vvb69",
+       "title": "Managing your boss",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l27vkt1",
+       "title": "Speaking for your team in senior meetings",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lgj5278",
+       "title": "Working across departments",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1s1z7u",
+       "title": "Carrying decisions you did not make",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l16lqtm8",
+       "title": "Managing your time, energy and stress",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lobglhx",
+       "title": "Integrity under pressure",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-stepup-8",
+     "title": "Module 8: Proving the Promotion — Results and the Road Ahead",
+     "lessons": [
+      {
+       "id": "l14hpopk",
+       "title": "Knowing how your team is measured",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l17i4imu",
+       "title": "Basic numbers every manager should understand",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lzxedwv",
+       "title": "Solving problems and deciding with your team",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l583irh",
+       "title": "Leading change your team did not ask for",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l23l6ye",
+       "title": "Your development plan and next step",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1rho8tb",
+       "title": "Capstone: your 90-day results presentation",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "space": "courses",
+   "track": "t-lead",
+   "title": "Now Run It: Management Foundations for Founders and New Leaders",
+   "headline": "Turn a good business model into a well-run enterprise",
+   "sub": "For founders starting from scratch and leaders rebuilding after getting things wrong. Newly promoted employees should start with Stepping Up.",
+   "desc": "Now Run It is the bridge from Business Model Development to running the enterprise. Across 8 modules and 48 lessons you move from doing everything yourself to managing: setting the business up properly with the right legal structure and board, preparing the workplace, winning your first customers, bootstrapping on customer money, building the team and its rhythm, making decisions under uncertainty, and writing the business plan and pitch that raise money.\n\nZuri Kitchens, a Lagos cloud kitchen founded by Adaeze, runs through every module. Kofi, a top engineer in Accra newly promoted to lead six people, leads Modules 1, 6 and 7. Each lesson adds a short global or pan-African story.",
+   "icon": "🏁",
+   "price": 50,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
+   "amld": "",
+   "mode": "paid",
    "downloads": [],
    "modules": [
     {
-     "id": "mi138g5",
-     "title": "Module 1: Where opportunities hide",
+     "id": "m-run-1",
+     "title": "Module 1: From Doing to Managing — The Shift No One Prepares You For",
      "lessons": [
       {
-       "id": "lpehla2",
-       "title": "Problems, frustrations and workarounds",
+       "id": "l1fmqtvx",
+       "title": "What management really is, and why good business models still fail",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "l1r363mk",
-       "title": "Changes in technology, policy and lifestyle",
+       "id": "l1k1hxho",
+       "title": "The founder's trap: when doing everything stops working",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "l55gjo6",
-       "title": "Gaps your competitors leave open",
+       "id": "l1rf72s3",
+       "title": "From individual contributor to leader of others",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lavblod",
+       "title": "Leaders who got it wrong, and what they rebuilt",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1wpj80w",
+       "title": "Managing yourself first: time, energy and attention",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l2l1xdk",
+       "title": "Your management baseline: an honest readiness check",
        "kind": "video",
        "mins": 0
       }
      ]
     },
     {
-     "id": "iw8i7w0",
-     "title": "Module 2: Testing before you invest",
+     "id": "m-run-2",
+     "title": "Module 2: Setting Up Properly — Legal Foundations and Your Board",
      "lessons": [
       {
-       "id": "ln14dp4",
-       "title": "Asking customers the right questions",
+       "id": "l1qlc8l0",
+       "title": "Choosing and registering the right legal structure",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "l1r0mtjx",
-       "title": "Quick, low-cost experiments",
+       "id": "lmr416r",
+       "title": "Co-founders: roles, equity splits, vesting and the agreement you'll be glad you signed",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "lu1t5sp",
-       "title": "Reading the results honestly",
+       "id": "ln0tevs",
+       "title": "Contracts that protect you, and protecting your brand and ideas",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1pyv93i",
+       "title": "Tax and compliance: staying on the right side of the regulators",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l11ynbmc",
+       "title": "Forming your board: advisory or statutory, who to invite, and when",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1l6nzkl",
+       "title": "Running the board well: meetings, board packs, a clean cap table and trustworthy books",
        "kind": "video",
        "mins": 0
       }
      ]
     },
     {
-     "id": "wx9wr2x",
-     "title": "Module 3: Choosing what to pursue",
+     "id": "m-run-3",
+     "title": "Module 3: Setting Up the Workplace — Space, Layout, Equipment and Systems",
      "lessons": [
       {
-       "id": "ld3gves",
-       "title": "Scoring opportunities against your strengths",
+       "id": "lifoyx3",
+       "title": "Do you need an office yet? Home, shared, remote or your own premises",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "lby7qe5",
-       "title": "Timing: now, later or never",
+       "id": "l199tc0",
+       "title": "Finding and negotiating the space: location, lease terms and fit-out costs",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "ltb0yrg",
-       "title": "Your opportunity pipeline",
-       "kind": "quiz",
+       "id": "lnt5qfx",
+       "title": "A layout that works: designing around how work actually flows",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l172s6z4",
+       "title": "Furniture and equipment: buy, lease or share, and keeping an asset register",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lxlsc3a",
+       "title": "The digital workplace: tools, systems and data security",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lmqzwo1",
+       "title": "Power, connectivity and safety: keeping the workplace running",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-run-4",
+     "title": "Module 4: Founder-Led Selling — Winning and Keeping Your First Customers",
+     "lessons": [
+      {
+       "id": "luwst77",
+       "title": "Why the founder must be the first salesperson",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1lqeb1q",
+       "title": "A simple sales pipeline you'll actually use",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ljhenv8",
+       "title": "Discovery conversations that lead to \"yes\"",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lagw0dl",
+       "title": "Handling objections and negotiating without giving away your margin",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lk4nqkc",
+       "title": "Keeping customers: onboarding, service and loyalty",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ewlggf",
+       "title": "From founder-led sales to a sales system you can hand over",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-run-5",
+     "title": "Module 5: Bootstrapping — Building on Customer Money",
+     "lessons": [
+      {
+       "id": "l1d5texp",
+       "title": "Bootstrapping: what it is, and when it's the smartest choice",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lo6o5jk",
+       "title": "Customer-funded growth: deposits, pre-orders and subscriptions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1tgdn12",
+       "title": "Lean operations: spend only where it earns",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1iez0te",
+       "title": "The bootstrapper's cash discipline: collect fast, pay smart, stay liquid",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lqbibfo",
+       "title": "Creative resources: partnerships, barter, grants, competitions and shared assets",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l184kj57",
+       "title": "When bootstrapping has done its job: signals to keep going or to raise",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-run-6",
+     "title": "Module 6: People and Execution — Building the Team and the Rhythm",
+     "lessons": [
+      {
+       "id": "l118e8r8",
+       "title": "Your first hires and clear roles",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lj1xkp9",
+       "title": "Onboarding: making the first 90 days count",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lph0jou",
+       "title": "Training and building skills on a small budget",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1u821zd",
+       "title": "Delegation without abdication, backed by simple processes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1n0io0i",
+       "title": "The weekly operating rhythm and accountability",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1heacbn",
+       "title": "Feedback, difficult conversations and culture from day one",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-run-7",
+     "title": "Module 7: Judgement — Making Decisions Under Uncertainty",
+     "lessons": [
+      {
+       "id": "l1l3ier",
+       "title": "How you decide today, and a better way to decide",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lexzrsq",
+       "title": "Surfacing and testing your key assumptions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l9vyfdu",
+       "title": "One-way and two-way doors: reversible and irreversible decisions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l4ihlrf",
+       "title": "Deciding under pressure and in a crisis",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1oxjnxi",
+       "title": "Deciding with others: co-founders, teams and advisors",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lff6gca",
+       "title": "Learning from decisions: the decision journal",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-run-8",
+     "title": "Module 8: Raising Money — The Business Plan and the Pitch",
+     "lessons": [
+      {
+       "id": "l19d2iwb",
+       "title": "From bootstrapping to raising: funding options and what each one costs you",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1kv1czb",
+       "title": "The business plan that gets read",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1hftaby",
+       "title": "The numbers investors trust: forecast, use of funds, valuation and dilution",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1f06t8r",
+       "title": "The pitch: story, audience and deck",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l9sz3w5",
+       "title": "Delivering the pitch, handling questions, and learning from \"no\"",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1vffkck",
+       "title": "Capstone: your business plan, and the manager you're becoming",
+       "kind": "video",
        "mins": 0
       }
      ]
@@ -1082,43 +2344,312 @@
    ]
   },
   {
-   "id": "lead",
+   "id": "plan",
    "space": "courses",
    "track": "t-lead",
-   "title": "Leading Yourself First",
-   "headline": "Discipline, decisions and character",
-   "sub": "For people who lead others, or soon will.",
-   "desc": "Great leadership starts with how you lead yourself when no one is watching. Build the habits, judgement and character that make people want to follow you.",
-   "icon": "🧭",
-   "price": 40000,
-   "instN": 2,
-   "instAmt": 21000,
+   "title": "Plans That Perform: Strategic Planning That Turns Choices into Results",
+   "headline": "Turn strategic choices into priorities, targets, money and owners",
+   "sub": "For leaders who need a plan that runs the business every month. Best taken after Winning Choices.",
+   "desc": "A self-paced video course of seven modules, six lessons each, about nine to ten minutes per lesson. It follows Winning Choices: a strategy session makes the choices; strategic planning turns them into priorities, targets, money, owners and a way to run the business every month.\n\nChromaCoat is a Nigerian paint manufacturer with about ₦298 million in annual revenue and three business lines: retail decorative paint sold through hardware stores, contractor and trade supply, and industrial protective coatings. The course follows ChromaCoat through all six planning layers, from strategic intent to the monthly dashboard, with its figures in naira. Other lessons add new pan-African and global stories, and well-known real cases where they help.",
+   "icon": "🗺️",
+   "price": 100,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
    "amld": "",
    "mode": "paid",
-   "downloads": [
-    "Daily leadership journal"
-   ],
+   "downloads": [],
    "modules": [
     {
-     "id": "czfwsr5",
-     "title": "Module 1: Self-leadership",
+     "id": "m-plan-1",
+     "title": "Module 1: Strategy Session or Strategic Plan? Getting the Difference Right",
      "lessons": [
       {
-       "id": "l1ef8xmk",
-       "title": "Leading when no one is watching",
+       "id": "l1liw896",
+       "title": "Why most strategic plans stay on paper",
        "kind": "video",
-       "mins": 10
+       "mins": 0
       },
       {
-       "id": "l1gwqpxy",
-       "title": "Decisions under pressure",
+       "id": "l1us8wj3",
+       "title": "Strategy session vs strategic planning: what each is for, and when",
        "kind": "video",
-       "mins": 11
+       "mins": 0
       },
       {
-       "id": "l5m7qts",
-       "title": "Your leadership commitments",
-       "kind": "quiz",
+       "id": "l1r4nkrd",
+       "title": "The percentage trap: budgeting last year's mediocrity forward",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l89li9n",
+       "title": "The right sequence: business model, choices, value drivers, then numbers",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lzipgjd",
+       "title": "The six-layer planning model, and meeting ChromaCoat",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l5xay4s",
+       "title": "Designing your planning process: who leads, who takes part, and the calendar",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-plan-2",
+     "title": "Module 2: Layers 1 and 2 — Strategic Intent and the Business Model",
+     "lessons": [
+      {
+       "id": "l6eg2je",
+       "title": "Writing strategic intent that guides decisions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lko6r71",
+       "title": "Interrogating the business model: create, deliver, capture",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ldnb3xn",
+       "title": "One organisation, several business models",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lboojmm",
+       "title": "Where you really make money: profit by product, channel and customer",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1lmd8dg",
+       "title": "Three hidden problems no growth percentage can fix",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "la08s1a",
+       "title": "Grounding ambition in the market: how much room there really is to grow",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-plan-3",
+     "title": "Module 3: Layer 3 — Strategic Priorities",
+     "lessons": [
+      {
+       "id": "l1ujvd2",
+       "title": "From strategic choices to three to five planning priorities",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1bnpw1a",
+       "title": "The stop-doing decision",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lgpbawi",
+       "title": "Portfolio choices: defend, grow, fix or exit",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1nw062u",
+       "title": "Balancing today's business and tomorrow's: three planning horizons",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6dalr3",
+       "title": "Assumptions, risks and contingencies",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1sw5fh6",
+       "title": "Pressure-testing the priorities before approval",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-plan-4",
+     "title": "Module 4: Layer 4 — Value Drivers",
+     "lessons": [
+      {
+       "id": "lj77i27",
+       "title": "Why value drivers beat line items",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1brevxb",
+       "title": "Choosing your four to six value drivers",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1wq539j",
+       "title": "Building a driver tree, from profit to the front line",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "llnwn7w",
+       "title": "Connecting operational and technical results to commercial results",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l193teec",
+       "title": "Setting targets: baselines, stretch and realism",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l18rxudp",
+       "title": "Your value driver map",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-plan-5",
+     "title": "Module 5: Layers 5 and 6 — Initiatives and the Financial Forecast",
+     "lessons": [
+      {
+       "id": "l1rwjrrv",
+       "title": "Turning priorities into funded initiatives",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6extra",
+       "title": "Owners, milestones and resources",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l16hx260",
+       "title": "Building the forecast from the drivers up",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1g3egmq",
+       "title": "Can we afford our plan? Cash and working capital",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1knddta",
+       "title": "Scenarios and sensitivities in the financial plan",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1dqjoxn",
+       "title": "The plan on a page: all six layers together",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-plan-6",
+     "title": "Module 6: Aligning the Organisation to the Plan",
+     "lessons": [
+      {
+       "id": "lq4snlw",
+       "title": "Getting the plan approved: board, stakeholders and buy-in",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ladm15w",
+       "title": "Cascading the plan into department and team plans",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1a1qquw",
+       "title": "Making sure the organisation can deliver: capability planning",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1h1tbee",
+       "title": "Aligning incentives and performance management with the plan",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l86nr1k",
+       "title": "Strategy fails in the middle: communicating the plan",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1f7u5bg",
+       "title": "Turning the plan into the annual budget, not the other way round",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-plan-7",
+     "title": "Module 7: Running the Plan — Scorecards, Reviews and Renewal",
+     "lessons": [
+      {
+       "id": "l16v8spu",
+       "title": "The strategy map and balanced scorecard",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1w3iyc",
+       "title": "The one-page executive dashboard",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l185u1fx",
+       "title": "The monthly and quarterly performance review",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l13m73eu",
+       "title": "Rolling forecasts: re-planning when reality changes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l644jjp",
+       "title": "The annual planning cycle: learning and renewal",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lwtvlik",
+       "title": "Capstone: your strategic plan, and the leader the plan deserves",
+       "kind": "video",
        "mins": 0
       }
      ]
@@ -1216,6 +2747,277 @@
    ]
   },
   {
+   "id": "systems",
+   "space": "courses",
+   "track": "t-exec",
+   "title": "Systems Thinking for Leaders and Policymakers",
+   "headline": "See the whole system before you act, so your fixes stop creating new problems",
+   "sub": "For senior managers, C-suite executives and government policymakers.",
+   "desc": "A six-module, 36-lesson self-paced video course. It teaches leaders to see the whole system before they act, so their fixes stop creating new problems somewhere else. Each lesson is about 12 minutes of video, with two pause-the-video workshops and a one-page worksheet.\n\nBy the last lesson, every learner has mapped one real problem they own, found where to intervene, redesigned the organisation around it, and written a Systems Change Brief they can present.\n\nThe Live Challenge: In Lesson 1.1 each learner picks one stubborn problem they are responsible for. Every workshop applies that lesson's tool to the same problem, and the pages build up into the capstone brief in Lesson 6.6.",
+   "icon": "🕸️",
+   "price": 150,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
+   "amld": "",
+   "mode": "paid",
+   "downloads": [],
+   "modules": [
+    {
+     "id": "m-systems-1",
+     "title": "Module 1: Seeing Systems — Why Smart Fixes Fail",
+     "lessons": [
+      {
+       "id": "l1qv8v76",
+       "title": "Why linear thinking fails leaders",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lwzbc0v",
+       "title": "What is a system? Parts, connections and purpose",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lugmoxk",
+       "title": "The iceberg: what lies beneath the problem",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lpk6bq2",
+       "title": "Stocks and flows: why change takes time",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lr25o3p",
+       "title": "Feedback loops and delays",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lnzf5nu",
+       "title": "Boundaries, ripples and unintended consequences",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-systems-2",
+     "title": "Module 2: Mapping the System — Tools You Can Use on Monday Morning",
+     "lessons": [
+      {
+       "id": "l21yf8n",
+       "title": "Trend graphs: reading the shape of a problem",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1hzfm33",
+       "title": "Causal loop diagrams: the grammar",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "llwoxyb",
+       "title": "Mapping a real problem and finding the engine",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l17ga3sk",
+       "title": "Mapping the actors: interests, influence and incentives",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l120gj7q",
+       "title": "Rich pictures: seeing the problem through many eyes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ls5pueg",
+       "title": "Running a systems mapping session with your team",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-systems-3",
+     "title": "Module 3: System Traps — The Patterns Behind Recurring Problems",
+     "lessons": [
+      {
+       "id": "l1ca1wmy",
+       "title": "Fixes that fail",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lhnj5wd",
+       "title": "Shifting the burden",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ljkorhg",
+       "title": "Limits to growth",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l10md8ey",
+       "title": "Tragedy of the commons",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l17gd6fx",
+       "title": "Escalation and success to the successful",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lqizzpz",
+       "title": "Drifting goals and policy resistance",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-systems-4",
+     "title": "Module 4: Leverage Points — Where to Intervene",
+     "lessons": [
+      {
+       "id": "lf5hq5a",
+       "title": "The leverage ladder",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1yv7jlr",
+       "title": "Information flows: getting feedback to the right people",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lrloik9",
+       "title": "Rules and incentives: making the right way the easy way",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1r1y2r4",
+       "title": "Goals and mindsets: the deepest levers",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lg1w5th",
+       "title": "Stress-testing an intervention before launch",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "laumzt8",
+       "title": "Safe-to-fail pilots: probe, learn, then scale",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-systems-5",
+     "title": "Module 5: Redesigning the Organisation as a System",
+     "lessons": [
+      {
+       "id": "lzeibun",
+       "title": "Structure, process, culture: the three levels that must align",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lj59vo9",
+       "title": "The hidden barriers that protect the status quo",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l7mb5rz",
+       "title": "Designing the new operating model",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1gb54a4",
+       "title": "Breaking silos by redesigning what creates them",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ah2u3i",
+       "title": "Beyond your walls: building coalitions for shared problems",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lziei9u",
+       "title": "Making the case: turning systems insight into a decision",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-systems-6",
+     "title": "Module 6: Leading Change That Lasts",
+     "lessons": [
+      {
+       "id": "la8soqc",
+       "title": "The systems leader",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lvo6ok1",
+       "title": "Adaptive management: steering as you learn",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lb4f8qj",
+       "title": "Measuring what matters",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lz9jr7j",
+       "title": "Scaling what works",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lbylu04",
+       "title": "Making it stick: building change into how the place works",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l137v3ui",
+       "title": "Capstone: your Systems Change Brief",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "visual",
    "space": "courses",
    "track": "t-exec",
@@ -1306,89 +3108,938 @@
    ]
   },
   {
-   "id": "change",
+   "id": "design",
    "space": "courses",
    "track": "t-exec",
-   "title": "Driving Change",
-   "headline": "Lead people through change so it sticks",
-   "sub": "For leaders introducing new systems, structures or ways of working.",
-   "desc": "Most change efforts fail not because the idea was wrong but because people were not brought along. Resistance, rumours and old habits quietly pull things back to the way they were.\n\nThis course shows you how to make the case for change, plan it in stages, communicate it honestly, handle resistance with respect and keep momentum until the new way becomes normal.",
-   "icon": "🔄",
-   "price": 0,
+   "title": "Design Thinking for Executives",
+   "headline": "Lead discovery, not just efficiency",
+   "sub": "For senior leaders and C-suite executives who want to solve a live strategic challenge with design thinking.",
+   "desc": "A practical, workshop-style course of six modules and 36 lessons. You choose a live strategic challenge in Module 1 and carry it through every stage of design thinking: empathy at the executive level, defining the right problem, ideation and strategic creativity, making ideas real before you commit, and scaling design thinking across the organisation.\n\nEvery module ends with a workshop, and the course closes with your final pitch and a 90-day action plan.",
+   "icon": "💡",
+   "price": 100,
    "instN": 1,
    "instAmt": 0,
+   "currency": "USD",
    "amld": "",
-   "mode": "free",
+   "mode": "paid",
    "downloads": [],
    "modules": [
     {
-     "id": "wp37tmj",
-     "title": "Module 1: Making the case",
+     "id": "m-design-1",
+     "title": "Module 1: Design Thinking Made Simple",
      "lessons": [
       {
-       "id": "l1ervnnz",
-       "title": "Why change efforts fail",
+       "id": "l1h1ui2v",
+       "title": "What is design thinking? A plain-language introduction",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "l1y5ekvt",
-       "title": "Building a clear case for change",
+       "id": "l193axqk",
+       "title": "From efficiency to discovery",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "l1vwj5lg",
-       "title": "Finding your champions",
+       "id": "l1v0rofj",
+       "title": "The design thinking process demystified",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1027xql",
+       "title": "The executive as chief designer",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1v24wy8",
+       "title": "Choosing your live strategic challenge",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l16omlvk",
+       "title": "Workshop: the leadership mindset reset",
        "kind": "video",
        "mins": 0
       }
      ]
     },
     {
-     "id": "p05ahmc",
-     "title": "Module 2: Leading the transition",
+     "id": "m-design-2",
+     "title": "Module 2: Empathy at the Executive Level",
      "lessons": [
       {
-       "id": "l11uodwj",
-       "title": "Planning change in stages",
+       "id": "lrh711q",
+       "title": "Leaving the boardroom: why leaders lose touch",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "l1r6h0xj",
-       "title": "Communicating before, during and after",
+       "id": "ltyjllj",
+       "title": "Empathy interviews: hearing the need behind the words",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "lvwkqfs",
-       "title": "Handling resistance with respect",
+       "id": "lowx1td",
+       "title": "Field immersion: gemba walks, shadowing and mystery shopping",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1hxag55",
+       "title": "Building empathy maps and personas",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lx9f09k",
+       "title": "Mapping the customer and employee journey",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "llpav74",
+       "title": "Workshop: from observation to insight",
        "kind": "video",
        "mins": 0
       }
      ]
     },
     {
-     "id": "qkega3j",
-     "title": "Module 3: Making it stick",
+     "id": "m-design-3",
+     "title": "Module 3: Defining the Right Problem",
      "lessons": [
       {
-       "id": "l1s2wf4n",
-       "title": "Quick wins and momentum",
+       "id": "l4myma4",
+       "title": "Problem framing vs solution-jumping",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "l1ulnzss",
-       "title": "Changing habits, not just processes",
+       "id": "lxgtcm6",
+       "title": "Root cause thinking: five whys, fishbone and systems maps",
        "kind": "video",
        "mins": 0
       },
       {
-       "id": "lrdnebw",
-       "title": "Your change plan",
-       "kind": "quiz",
+       "id": "l1dmv4p6",
+       "title": "Writing point-of-view statements",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1bstnme",
+       "title": "Turning problems into “How might we” questions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l5vbuyg",
+       "title": "Linking the problem to strategy and value",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l7zygxa",
+       "title": "Workshop: the board-ready problem statement",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-design-4",
+     "title": "Module 4: Ideation and Strategic Creativity",
+     "lessons": [
+      {
+       "id": "lyt7is9",
+       "title": "Psychological safety and the hierarchy problem",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lzls5d5",
+       "title": "Structured ideation techniques for leadership teams",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1c58oh4",
+       "title": "Constraints as creative fuel: lessons from African frugal innovation",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1lm4npt",
+       "title": "Borrowing ideas from other industries and ecosystems",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lco6qi2",
+       "title": "Converging: desirability, feasibility and viability",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l177e7uj",
+       "title": "Workshop: the executive ideation sprint",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-design-5",
+     "title": "Module 5: Making Ideas Real Before You Commit",
+     "lessons": [
+      {
+       "id": "lm5ed3v",
+       "title": "See it before you fund it: why leaders need prototypes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "llnnfrm",
+       "title": "Rehearsing the future: simulating decisions before they’re made",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lkmu3rp",
+       "title": "Service blueprinting: walking through the experience before it exists",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lx0h2at",
+       "title": "Co-creation: designing with customers, staff and partners",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lf819fn",
+       "title": "When the evidence disagrees with the CEO",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l2xzmfp",
+       "title": "Workshop: the executive walk-through",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-design-6",
+     "title": "Module 6: Scaling and Embedding Design Thinking",
+     "lessons": [
+      {
+       "id": "ly065z2",
+       "title": "From pilot to scale: building the business case",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l16t3hw0",
+       "title": "Running a design sprint in your organisation",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lke9xfw",
+       "title": "Building a design-led culture and capability",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l160xl88",
+       "title": "Ethical and inclusive design: who could this leave out?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lqeoxkn",
+       "title": "Storytelling and leading change",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1poeep1",
+       "title": "Capstone: final pitch and 90-day action plan",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "space": "courses",
+   "track": "t-exec",
+   "title": "Innovation Culture Shift",
+   "headline": "Break the three killers that stop good companies growing",
+   "sub": "For senior and C-suite managers changing how an established organisation innovates.",
+   "desc": "Innovation Culture Shift follows one storyline. Module 1 diagnoses why good companies stop growing. Modules 2 to 4 take the three growth killers one at a time: silos, micro-management and the agility illusion. Module 5 brings in the pod structure as the cure, and Module 6 is about leading the change and making it stick.\n\nEvery module ends with a hands-on workshop lesson, so you leave with something you made about your own company.",
+   "icon": "🔄",
+   "price": 150,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
+   "amld": "",
+   "mode": "paid",
+   "downloads": [],
+   "modules": [
+    {
+     "id": "m-culture-1",
+     "title": "Module 1: Why Good Companies Stop Growing",
+     "lessons": [
+      {
+       "id": "l1m4wmtq",
+       "title": "What innovation culture really is",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lex5ht",
+       "title": "The org chart is cracking",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1rztuz4",
+       "title": "The three killers named: silos, micro-management and the agility illusion",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1strxjt",
+       "title": "Culture is a leadership output",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1vj1659",
+       "title": "The innovation culture audit",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lgzhrjm",
+       "title": "Workshop: trace the decision path",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-culture-2",
+     "title": "Module 2: Killer #1, Silos",
+     "lessons": [
+      {
+       "id": "lfdmsbe",
+       "title": "How silos form",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lpxmlzl",
+       "title": "The real cost of silos",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l11y7ii5",
+       "title": "One source of truth",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l187ozlv",
+       "title": "Communication patterns that build or break walls",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1w2h8lx",
+       "title": "Visual thinking as a silo-breaker",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1712t5u",
+       "title": "Workshop: silo map",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-culture-3",
+     "title": "Module 3: Killer #2, Micro-management",
+     "lessons": [
+      {
+       "id": "l1hcfh8g",
+       "title": "GPS management vs. progress management",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1dzb19v",
+       "title": "Psychological safety, the foundation",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lk870d",
+       "title": "Leader behaviours that build or destroy safety",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l13bb4tg",
+       "title": "The autonomy dividend",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l18la1xn",
+       "title": "Guardrails, not gates",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l124kyud",
+       "title": "Workshop: autonomy audit and psychological safety self-check",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-culture-4",
+     "title": "Module 4: Killer #3, The Agility Illusion",
+     "lessons": [
+      {
+       "id": "l5n07ra",
+       "title": "Innovation vs. innovation theatre",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1gbbtfb",
+       "title": "Renamed, not redesigned",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l10xk5aj",
+       "title": "From ideas to experiments",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1cb194v",
+       "title": "No slack, no innovation",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l13u6wno",
+       "title": "Systems built for stability",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1kzde91",
+       "title": "Workshop: design your first experiment",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-culture-5",
+     "title": "Module 5: The Podular Organization",
+     "lessons": [
+      {
+       "id": "l17w55wk",
+       "title": "Think small, achieve big",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l18bvun6",
+       "title": "Anatomy of a pod",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l3ctftx",
+       "title": "Autonomy and alignment as two dimensions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1lw20wv",
+       "title": "The alignment architecture",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l12isdnn",
+       "title": "Synchronising many pods",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lctwgu3",
+       "title": "Workshop: pod charter and one-page alignment map",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-culture-6",
+     "title": "Module 6: Leading the Shift",
+     "lessons": [
+      {
+       "id": "l1hjce74",
+       "title": "Culture by design: the culture map",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ljcoaw5",
+       "title": "Running a culture-mapping session",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1oowor8",
+       "title": "People for a podular culture",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ly5624x",
+       "title": "Scaling without losing the spark",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lfrb0lf",
+       "title": "Where podular transitions go wrong",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l11kr6zn",
+       "title": "Capstone: your podular operating model",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decide",
+   "space": "courses",
+   "track": "t-exec",
+   "title": "Deciding in the Fog: Head, Heart, Models and Tools for Leaders in Complexity",
+   "headline": "Decide well when the way ahead is not clear",
+   "sub": "For senior managers, C-suite executives and policymakers around the world.",
+   "desc": "A seven-module, 56-lesson self-paced video course. It teaches leaders to decide well in complexity by bringing four things together: the Head (reasoning clearly, thinking from first principles and in probabilities, and guarding against bias), the Heart (values, emotion, intuition, conscience and courage), Models (frameworks for understanding the situation and the people in it, including Lewin, Kotter and ADKAR) and Tools (practical techniques for testing, weighing, committing and learning, including PCRM).\n\nThe Heart gets two full modules: one for the leader's inner life, and one for deciding on behalf of society. That second one is the Policymaker's Pause, the moment before a public decision when a leader must ask who carries its cost, when, and with what dignity.\n\nLocal and international cases run through every module. Two composite anchor cases, The Subsidy Reform and The Currency Redesign, come back again and again, each time through a different part of the course. They are told as design-and-impact studies with no blame or praise, and each ends with the questions any incoming government faces.\n\nThe course ends where most decision courses stop: choosing the right tool for the moment, making the call, carrying people with it, and building a culture where good decisions keep happening after you leave the room. Your capstone is a personal decision charter and a 90-day plan.",
+   "icon": "🌫️",
+   "price": 150,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
+   "amld": "",
+   "mode": "paid",
+   "downloads": [],
+   "modules": [
+    {
+     "id": "m-decide-1",
+     "title": "Module 1: Why Decisions Feel Harder Now",
+     "lessons": [
+      {
+       "id": "ld5g06o",
+       "title": "The anatomy of a decision",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l2sw2mc",
+       "title": "Complicated vs complex",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1rff7de",
+       "title": "One-way and two-way doors",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6xhklr",
+       "title": "The hidden cost of not deciding",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l12ynx3o",
+       "title": "Decision quality vs outcome",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lf0kdms",
+       "title": "Your decision audit",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-decide-2",
+     "title": "Module 2: The Head — Thinking Clearly Under Pressure",
+     "lessons": [
+      {
+       "id": "l10ud6f6",
+       "title": "Fast and slow thinking",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1eybewh",
+       "title": "The biases that hit senior leaders hardest",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lsc32nc",
+       "title": "Thinking in probabilities",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lli7dzv",
+       "title": "Second-order thinking",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1e6eba4",
+       "title": "Enough information",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1cxgisg",
+       "title": "First principles: facts, assumptions and opinions",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-decide-3",
+     "title": "Module 3: The Heart, Part I — The Leader's Inner Life",
+     "lessons": [
+      {
+       "id": "lb57ej4",
+       "title": "Emotions as data",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1jbj7vk",
+       "title": "When to trust your gut",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1gpi3gm",
+       "title": "Fear, pressure and the freeze",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1uqe2vz",
+       "title": "Ego, status and the need to be right",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "likcdbd",
+       "title": "Conscience and conviction",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1dq6lht",
+       "title": "Moral courage",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ls2qunj",
+       "title": "Humility in public",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lmra2f4",
+       "title": "Carrying the weight",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-decide-4",
+     "title": "Module 4: The Heart, Part II — Deciding for Society: The Policymaker's Pause",
+     "lessons": [
+      {
+       "id": "l1g21zz3",
+       "title": "The discipline of the pause",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ocl04c",
+       "title": "The person not in the room",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l15x315",
+       "title": "Stories and statistics",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1bfbk3e",
+       "title": "Who wins, who pays",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1fex295",
+       "title": "Compassion lives in the \"when\" and the \"how\"",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l8w7gij",
+       "title": "Dignity in design",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1podcil",
+       "title": "Right vs right",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lvnovnf",
+       "title": "The next generation in the room",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lctwkfr",
+       "title": "Trust as public capital",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "leer7j7",
+       "title": "When decisions harm",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1e1mlox",
+       "title": "Compassionate hard calls inside organisations",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-decide-5",
+     "title": "Module 5: Models — Making Sense of the Situation",
+     "lessons": [
+      {
+       "id": "l1bzsk66",
+       "title": "Cynefin",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1wvai60",
+       "title": "The OODA loop",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lxkpng2",
+       "title": "Recognition-primed decisions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1bum6ng",
+       "title": "Who should decide?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1m9rush",
+       "title": "Expected value and regret minimization",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l111euj8",
+       "title": "Real options thinking",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l8i3fwb",
+       "title": "Lewin: is the system ready to move?",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l119toht",
+       "title": "Kotter: moving organisations and nations",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l14pxbww",
+       "title": "ADKAR: why good decisions die at adoption",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-decide-6",
+     "title": "Module 6: Tools — Practical Techniques for Better Calls",
+     "lessons": [
+      {
+       "id": "l15vez6t",
+       "title": "The pre-mortem",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1o08bl3",
+       "title": "Red teams and the formal devil's advocate",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l19zee31",
+       "title": "Scenario planning",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1v2ufov",
+       "title": "PCRM: Pros, Cons, Risks, Mitigations",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1x3gynp",
+       "title": "Weighted decision matrices",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l843wlv",
+       "title": "Safe-to-fail probes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1glfysi",
+       "title": "The decision journal",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1okcedk",
+       "title": "The impact scan",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-decide-7",
+     "title": "Module 7: Bringing It Together — Deciding With Others, Under Fire",
+     "lessons": [
+      {
+       "id": "ldx102e",
+       "title": "Group decisions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1k0a3ng",
+       "title": "Making dissent safe",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lz6i2vu",
+       "title": "Crisis decisions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l4nur0r",
+       "title": "Communicating a decision",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "la5gm02",
+       "title": "After-action reviews",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1nyrfu7",
+       "title": "Choosing the right tool for the moment",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lnpnx1x",
+       "title": "Building a decision culture",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ffamqd",
+       "title": "Capstone: your decision charter and 90-day plan",
+       "kind": "video",
        "mins": 0
       }
      ]
@@ -2951,6 +5602,585 @@
        "id": "l3aqoqz",
        "title": "The Presence Dinner: details and dress code",
        "kind": "pdf",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peerc",
+   "space": "courses",
+   "track": "t-adv",
+   "title": "Executive Peer Circle",
+   "headline": "Think together with peers at the top about the issues no single institution can solve",
+   "sub": "For senior CEOs, board members and government policymakers.",
+   "desc": "A course for leaders at the top of business and government who face issues no single institution can solve. Across eight modules you learn how senior leaders think together, exercise judgement in complexity, work where business meets government, govern at the highest level, allocate capital for the long term, build institutions that outlast their founders, and sustain yourself at the summit.\n\nThe final module puts the circle into action on a grand challenge, and ends with the commitments your circle makes together.",
+   "icon": "🧠",
+   "price": 150,
+   "instN": 1,
+   "instAmt": 0,
+   "currency": "USD",
+   "amld": "",
+   "mode": "paid",
+   "downloads": [],
+   "modules": [
+    {
+     "id": "m-peerc-1",
+     "title": "Module 1: The Circle — How Senior Leaders Think Together",
+     "lessons": [
+      {
+       "id": "l1m7ghoy",
+       "title": "Why the top is lonely, and why peers matter more than advisors",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lqkwpwu",
+       "title": "Wicked problems: issues no single institution can solve",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "llj6jae",
+       "title": "The circle method: action learning and peer consulting",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lrccx56",
+       "title": "Candour at the top: trust, confidentiality and psychological safety",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l12p447p",
+       "title": "Thinking across sectors: listening beyond your own institution’s view",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l11zzhyi",
+       "title": "Our circle charter: purpose, rules and commitments",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-peerc-2",
+     "title": "Module 2: Judgement in Complexity",
+     "lessons": [
+      {
+       "id": "lm213n6",
+       "title": "Simple, complicated, complex and chaotic: knowing which world you’re in",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lij8sho",
+       "title": "Decision quality at the top: when the stakes are institutional",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lxomh6",
+       "title": "The biases of powerful people: hubris, groupthink and the echo chamber",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1w8cbsw",
+       "title": "Hard trade-offs: growth, equity, stability and the long term",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l13k4lg5",
+       "title": "Scenario thinking: preparing for futures you can’t predict",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l10gmkz8",
+       "title": "Timing: when to act, when to wait, and when to signal",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-peerc-3",
+     "title": "Module 3: Where Business Meets Government",
+     "lessons": [
+      {
+       "id": "l4uerbk",
+       "title": "How policy is really made, and where business fits in",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l3yku39",
+       "title": "Regulation as strategy: from compliance to co-design",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lt4h8qz",
+       "title": "Public-private partnerships that work, and why many fail",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6pfedl",
+       "title": "Engaging without capture: integrity, lobbying and the public interest",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ks8df6",
+       "title": "When policy shocks the economy: leading through currency, subsidy and fiscal shifts",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1mhgq0",
+       "title": "Speaking for the system: communicating hard decisions to citizens, markets and staff",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-peerc-4",
+     "title": "Module 4: Governance at the Highest Level",
+     "lessons": [
+      {
+       "id": "lnwyjkb",
+       "title": "What great boards do that good boards don’t",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l15rjrqa",
+       "title": "The chair and the CEO: the relationship that makes or breaks governance",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l18dyo2g",
+       "title": "Governing public institutions and state-owned enterprises",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lsqrt5o",
+       "title": "Oversight of risks that keep leaders awake: cyber, climate, geopolitics and reputation",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1yowd1",
+       "title": "Accountability and transparency that build public trust",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1xf5lol",
+       "title": "Succession at the top: the decision every board delays",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-peerc-5",
+     "title": "Module 5: Capital, Value and the Long Term",
+     "lessons": [
+      {
+       "id": "lye2eol",
+       "title": "Capital allocation: the CEO’s most important and least visible job",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ln8lyct",
+       "title": "Capital markets, investors and the cost of trust",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l4rml72",
+       "title": "Mergers, alliances and consolidation: strategy, competition and the public interest",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l6i448",
+       "title": "Where corporate and public finance meet: debt, currency and country risk",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lhmzje1",
+       "title": "Long-term value: sustainability, inclusion and the patient capital question",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "llldy49",
+       "title": "Financing through crisis: liquidity, restructuring and rebuilding confidence",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-peerc-6",
+     "title": "Module 6: Building Institutions That Outlast Us",
+     "lessons": [
+      {
+       "id": "l17lxybx",
+       "title": "From leader-dependent to institution: why great organisations survive their founders",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1rzg9at",
+       "title": "The systems of an enduring institution: governance, talent, culture and knowledge",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lmez2pg",
+       "title": "Reforming institutions from within: lessons from public-sector turnarounds",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lftr1lf",
+       "title": "Culture at scale: values that survive size, distance and time",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ovqigb",
+       "title": "Developing the next generation of leaders",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l12w6sdy",
+       "title": "Legacy: what you build that others will carry",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-peerc-7",
+     "title": "Module 7: Personal Mastery at the Summit",
+     "lessons": [
+      {
+       "id": "l10e9duz",
+       "title": "The weight of the role: isolation, pressure and scrutiny",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ltnibi",
+       "title": "Integrity under pressure: when the right choice costs you",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lhpz31r",
+       "title": "Resilience and renewal: sustaining energy over a long career",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l10h3z3t",
+       "title": "Emotional intelligence with power: how others experience you",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1tfytv4",
+       "title": "Staying curious: learning when everyone expects you to know",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lvixl3o",
+       "title": "Purpose and faith in leadership: the source that sustains you",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "m-peerc-8",
+     "title": "Module 8: The Circle in Action — Tackling Grand Challenges Together",
+     "lessons": [
+      {
+       "id": "lktqm90",
+       "title": "Choosing the issue: where our combined influence can make a difference",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lov2d0w",
+       "title": "Mapping the system: actors, incentives and leverage points",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1i99mon",
+       "title": "Collective impact: aligning business, government and civil society",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1siojoh",
+       "title": "Designing interventions: pilots, policy proposals and shared investments",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1wpfwfb",
+       "title": "Measuring what matters, and holding each other to account",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1myaa6y",
+       "title": "Capstone: our circle’s commitments, and the leaders we must be",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opp",
+   "space": "courses",
+   "track": "t-lead",
+   "title": "Opportunity Recognition",
+   "headline": "Learn to see the opportunities other people walk past",
+   "sub": "For founders and managers who want a steady flow of good ideas for new products, customers and markets.",
+   "desc": "Opportunities rarely arrive labelled. They show up as complaints, workarounds, gaps in a market or changes in how people live and buy. This course trains you to notice them, test them quickly and choose the few worth your time and money.\n\nYou’ll practise on real situations from Nigerian markets and leave with a simple system for finding, scoring and acting on opportunities in your own business.",
+   "icon": "🔭",
+   "price": 0,
+   "instN": 1,
+   "instAmt": 0,
+   "amld": "",
+   "mode": "free",
+   "downloads": [],
+   "modules": [
+    {
+     "id": "mi138g5",
+     "title": "Module 1: Where opportunities hide",
+     "lessons": [
+      {
+       "id": "lpehla2",
+       "title": "Problems, frustrations and workarounds",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1r363mk",
+       "title": "Changes in technology, policy and lifestyle",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l55gjo6",
+       "title": "Gaps your competitors leave open",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "iw8i7w0",
+     "title": "Module 2: Testing before you invest",
+     "lessons": [
+      {
+       "id": "ln14dp4",
+       "title": "Asking customers the right questions",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1r0mtjx",
+       "title": "Quick, low-cost experiments",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lu1t5sp",
+       "title": "Reading the results honestly",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "wx9wr2x",
+     "title": "Module 3: Choosing what to pursue",
+     "lessons": [
+      {
+       "id": "ld3gves",
+       "title": "Scoring opportunities against your strengths",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lby7qe5",
+       "title": "Timing: now, later or never",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "ltb0yrg",
+       "title": "Your opportunity pipeline",
+       "kind": "quiz",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lead",
+   "space": "courses",
+   "track": "t-lead",
+   "title": "Leading Yourself First",
+   "headline": "Discipline, decisions and character",
+   "sub": "For people who lead others, or soon will.",
+   "desc": "Great leadership starts with how you lead yourself when no one is watching. Build the habits, judgement and character that make people want to follow you.",
+   "icon": "🧭",
+   "price": 40000,
+   "instN": 2,
+   "instAmt": 21000,
+   "amld": "",
+   "mode": "paid",
+   "downloads": [
+    "Daily leadership journal"
+   ],
+   "modules": [
+    {
+     "id": "czfwsr5",
+     "title": "Module 1: Self-leadership",
+     "lessons": [
+      {
+       "id": "l1ef8xmk",
+       "title": "Leading when no one is watching",
+       "kind": "video",
+       "mins": 10
+      },
+      {
+       "id": "l1gwqpxy",
+       "title": "Decisions under pressure",
+       "kind": "video",
+       "mins": 11
+      },
+      {
+       "id": "l5m7qts",
+       "title": "Your leadership commitments",
+       "kind": "quiz",
+       "mins": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "space": "courses",
+   "track": "t-exec",
+   "title": "Driving Change",
+   "headline": "Lead people through change so it sticks",
+   "sub": "For leaders introducing new systems, structures or ways of working.",
+   "desc": "Most change efforts fail not because the idea was wrong but because people were not brought along. Resistance, rumours and old habits quietly pull things back to the way they were.\n\nThis course shows you how to make the case for change, plan it in stages, communicate it honestly, handle resistance with respect and keep momentum until the new way becomes normal.",
+   "icon": "🔄",
+   "price": 0,
+   "instN": 1,
+   "instAmt": 0,
+   "amld": "",
+   "mode": "free",
+   "downloads": [],
+   "modules": [
+    {
+     "id": "wp37tmj",
+     "title": "Module 1: Making the case",
+     "lessons": [
+      {
+       "id": "l1ervnnz",
+       "title": "Why change efforts fail",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1y5ekvt",
+       "title": "Building a clear case for change",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1vwj5lg",
+       "title": "Finding your champions",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "p05ahmc",
+     "title": "Module 2: Leading the transition",
+     "lessons": [
+      {
+       "id": "l11uodwj",
+       "title": "Planning change in stages",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1r6h0xj",
+       "title": "Communicating before, during and after",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lvwkqfs",
+       "title": "Handling resistance with respect",
+       "kind": "video",
+       "mins": 0
+      }
+     ]
+    },
+    {
+     "id": "qkega3j",
+     "title": "Module 3: Making it stick",
+     "lessons": [
+      {
+       "id": "l1s2wf4n",
+       "title": "Quick wins and momentum",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "l1ulnzss",
+       "title": "Changing habits, not just processes",
+       "kind": "video",
+       "mins": 0
+      },
+      {
+       "id": "lrdnebw",
+       "title": "Your change plan",
+       "kind": "quiz",
        "mins": 0
       }
      ]

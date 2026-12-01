@@ -13,3 +13,6 @@ export const lessonCount = (c: Course) => flatLessons(c).length;
 export const coursesInTrack = (trackId: string) => site.courses.filter((c) => c.track === trackId);
 
 export const naira = (n: number) => '₦' + Number(n || 0).toLocaleString('en-NG');
+/** A price in the course's own currency: dollars for courses marked USD, naira otherwise. */
+export const money = (n: number, currency?: string) =>
+  currency === 'USD' ? '$' + Number(n || 0).toLocaleString('en-US', { maximumFractionDigits: 2 }) : naira(n);
