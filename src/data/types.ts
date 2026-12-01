@@ -29,10 +29,9 @@ export type Course = {
   sub?: string;
   desc?: string;
   icon?: string;
-  price: number;        // full price, in the course's currency (naira unless currency is USD)
+  price: number;        // full price in naira
   instN: number;        // number of installments (1 = pay in full only)
-  instAmt: number;      // each installment, in the course's currency
-  currency?: 'NGN' | 'USD'; // defaults to naira
+  instAmt: number;      // each installment in naira
   amld?: string;
   mode: 'paid' | 'free' | 'application';
   downloads: string[];
