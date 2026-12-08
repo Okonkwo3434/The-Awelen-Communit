@@ -1,3 +1,7 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/linili", "destination": "/linili/index.html" },
+    { "source": "/linili/(.*)", "destination": "/linili/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }

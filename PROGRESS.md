@@ -2,7 +2,17 @@
 
 This file is the project's memory. Read it at the start of every session and update it at the end.
 
-## Where things stand (20 November 2026)
+## Where things stand (8 December 2026)
+
+**The live site is now the Awelen Community v3** (the single-file build Awele approved, same as `docs/reference/Awelen_Community_Edited_12.html` with passcode sign-in switched off because the repo is public). It lives in `site/index.html`; `npm run build` copies `site/` to `dist/` for Vercel. The earlier React app stays in `src/` and still builds with `npm run build:react`, but it is no longer what Vercel serves.
+
+**Unlock → Linili is wired.** Every paid course and eBook carries its own Linili link (`lnLink`), set by `lnDefaults()` in the v3 file using the codes in `LN_CODES` (they match Linili › Dashboard › Unlock links › Awelen Entrepreneurs). The link sends the amount, currency, item, email, the Awelen reference and the return address. After paying, Linili's "Return to the Awelen Community" button comes back to `#/paid/linpay/<ref>?status=success&reference=<Linili ref>`, which records the payment and unlocks the course. Admin › Money › Payment gateways shows and can change each link.
+
+**Linili test checkout at `/linili/`.** A copy of the Linili prototype (test mode, no real money) is served at `/linili/` so the Unlock links work end to end. When Linili goes live at linili.io, change `LINILI_BASE` in `site/index.html` (or each link in Admin › Money) and delete `site/linili/`.
+
+**Paystack** still shows "Continue to Paystack" with the preview test buttons until its keys or checkout API are added.
+
+## Earlier status (20 November 2026, React app)
 
 **Phase 3 (learning and payments) is built.** Awele needs to: run the Phase 3 SQL, create the `paystack-verify` Edge Function, and add the Paystack keys (see "Payments setup").
 - Course page: full-width course banner, an access box, the current lesson, the course outline with locks and progress, downloads list.
@@ -65,6 +75,7 @@ This file is the project's memory. Read it at the start of every session and upd
 - `vercel.json` sends every address to the app, so links like `/track/t-exec` work on refresh.
 
 ## Session log
+- 2026-12-08: Awele chose to replace the old React app with v3. Live site now serves `site/index.html` (v3, passcode off) with Linili unlock links on every paid course and eBook, and a Linili test checkout at `/linili/`. Tested end to end: Unlock → Continue to Linili → pay → Return → course unlocked. awelen.com Enrol links updated to v3's `#/course/<id>` addresses.
 - 2026-11-30: Welcome page in the React app now opens with the first paragraph and "… read more" / "Show less". New reference build `docs/reference/Awelen_Community_Edited_12.html` (public copy, passcode sign-in switched off) with the read-more welcome, the Four Tracks section after it, and Unlock redirecting to Paystack or Linili with per-Unlock gateway settings in Admin › Money. Next: write the `paystack-checkout` and `linili-checkout` Edge Functions (plus verify) to the contract in `docs/reference/README.md`; bring the new courses into `src/data/seed.json`; then port the Four Tracks section and the gateway redirect into React.
 - 2026-11-24: All courses updated track by track in the single-file app (Edited_11) and saved to `docs/reference/` with a JSON export of tracks and courses. Courses now carry USD fees. Next: bring the new courses into `src/data/seed.json` and the database, and add a currency field to payments and `paystack-verify` (the Phase 3 installment plans for Starting Your New Idea and Leading Yourself First no longer apply; those courses were replaced or removed). See `docs/reference/README.md`.
 - 2026-11-20: Phase 3 learning and payments built and pushed. Awele ran the Phase 3 SQL (step 1). Paystack (steps 2 to 5) postponed to Monday 23 November; until then only bank transfer / LinPay notices show, which works without Paystack.
