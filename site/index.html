@@ -5353,8 +5353,8 @@ function seed(){
   const idea={id:'idea',space:'courses',title:'Idea Discovery',headline:'Find the business idea that fits you',sub:'For anyone thinking about starting something of their own.',
     desc:IDEA_DESC,
     price:25000,instN:1,instAmt:0,modules:IDEA_MODULES(),
-    downloads:['Idea Discovery workbook','Problem-spotting checklist'],pay:{count:1,paid:1,next:0},done:[]};
-  idea.done=idea.modules[0].lessons.map(l=>l.id);
+    downloads:['Idea Discovery workbook','Problem-spotting checklist'],pay:null,done:[]};
+  
   const o={
     role:'learner',
     creator:{name:'Awele Okonkwo',title:'Founder, Awelen Entrepreneurs · Chartered Accountant (ACA)',photo:'',
@@ -6127,8 +6127,11 @@ function center(r){
   const s=spaceOf(r.id); if(!s||!visibleSpace(s))return '<div class="card empty">This space no longer exists. <a href="#/space/welcome">Go to Welcome</a></div>';
   return ({welcome:welcomeView,intro:introView,course:courseSpaceView,post:postSpaceView,event:eventSpaceView,contact:contactView,links:linksView,members:membersView,affiliates:affiliatesView,crucible:crucibleView,ebooks:ebooksView,consult:consultView,announce:announceView,amld:amldView,presence:presenceView,peer:peerView})[s.type](s);
 }
+/* Older saved copies still carry the sample purchase of Idea Discovery; clear it once unless it was really paid here */
+function demoPayFix(){ if(!S||S.demoPayV)return; S.demoPayV=1; const c=(S.courses||[]).find(x=>x.id==='idea');
+  if(c&&c.pay&&c.pay.count===1&&c.pay.paid===1&&c.pay.next===0&&!(S.payments||[]).some(p=>p.refId==='idea'&&p.mine)){c.pay=null;c.done=[];} }
 function render(){
-  gwMigrate(S);
+  gwMigrate(S);demoPayFix();
   if(editing)endEdit(true);
   closePop();hidePen();
   const keep=document.getElementById('compose-text')?.value||'';
