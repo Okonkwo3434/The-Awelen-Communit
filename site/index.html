@@ -4665,8 +4665,242 @@ const TRACK7={
  }
 };
 const T7_DOWNLOADS={"appr": ["Apprenticeship agreement template", "Choosing a master checklist", "Apprentice's learning journal", "Settlement-readiness checklist", "First-year shop plan (one page)", "Apprentice capacity calculator", "Year-by-year training plan", "Settlement fund and package planner", "Dispute resolution guide"], "stepup": ["Transition baseline self-assessment", "Team pulse survey", "Role-clarity worksheet (with your boss)", "One-to-one listening tour guide", "30-60-90 day plan template", "Delegation planner (five levels)", "Team rhythm calendar", "Feedback and hard conversation planner", "Team development profile", "Stay conversation guide", "90-day results presentation template", "Manager's Manager Guide (for your boss)"]};
-const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7};
-const OUTLINE_V=cid=>cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
+/* ---------- v23: Protecting What You Build (Track 2, after Financial Intelligence for Leaders), 15 Dec 2026. 43 lessons in seven modules. ---------- */
+const TRACK8_V='track8-2026-12-15';
+const TRACK8={"risk": {
+ "title": "Protecting What You Build: Risk and Insurance for Founders and Leaders",
+ "icon": "🛡️",
+ "track": "t-lead",
+ "headline": "See your risks clearly, insure the right things, and get paid when something goes wrong",
+ "sub": "For founders, SME owners, executives who sign off on insurance budgets, and family heads protecting income, property and parents back home.",
+ "desc": "Protecting What You Build is a self-paced video course of 7 modules and 43 lessons, taught by a chartered insurer who has also sat in the CFO and MD chair, so it speaks from both sides of the policy. It teaches business owners and leaders to see their risks clearly, insure the right things, and get paid when something goes wrong.\n\nYou walk away with five things you built yourself: a risk map of your business, a right-sized insurance programme, a claims playbook, a family protection plan, and a recovery and rebuild plan. Each lesson opens with a story, carries examples from across Africa and the wider world, and closes with a coach's workshop.\n\nThe course teaches; it does not sell. It recommends no insurer or policy. Rules differ by country, so each lesson teaches the principle and shows you what to check with your own insurance regulator.",
+ "modules": [
+  {
+   "title": "Module 1: Seeing Risk Clearly",
+   "about": "Change how you look at your business: from what could go right to what could take it all away. Insurance comes later; first you learn to see.",
+   "worksheet": "Build Your Risk Map.",
+   "lessons": [
+    {
+     "title": "The Day Everything Changed",
+     "sum": "A trader loses twenty years of stock in one night's market fire, with no cover. Why one uninsured event ends more businesses than bad sales ever do."
+    },
+    {
+     "title": "What Insurance Really Is",
+     "sum": "Pooling, premiums and the promise to pay, explained in plain words. The myths: \"insurers never pay\", \"it's a waste of money\", \"God will protect me\", and what faith and prudence say together."
+    },
+    {
+     "title": "Finding Your Risks",
+     "sum": "The six places risk hides: people, property, liability, revenue, reputation and technology. A walk through one real business to find them all."
+    },
+    {
+     "title": "How Big Is the Danger?",
+     "sum": "Likelihood times impact. Sorting risks into the ones that hurt and the ones that kill, using a simple risk matrix."
+    },
+    {
+     "title": "The Four Choices",
+     "sum": "Avoid, reduce, keep or transfer. Insurance is only one of four answers, and often not the first."
+    },
+    {
+     "title": "Workshop: Build Your Risk Map",
+     "sum": "Map your own business on the worksheet and rank your top ten risks. This map is the foundation for the rest of the course."
+    }
+   ]
+  },
+  {
+   "title": "Module 2: Insuring the Business Itself",
+   "about": "The things a business owns and earns, and the covers that protect them. You finish knowing which policies you truly need and which you are being sold.",
+   "worksheet": "Match Your Covers.",
+   "lessons": [
+    {
+     "title": "Bricks, Stock and Machines",
+     "sum": "Fire and property cover. Why \"insured for ₦50 million\" can still pay only half, explained through underinsurance and the average clause."
+    },
+    {
+     "title": "When the Doors Close",
+     "sum": "Business interruption cover. The building gets rebuilt, but who pays salaries and rent for the six months you can't trade?"
+    },
+    {
+     "title": "Goods on the Move",
+     "sum": "Goods-in-transit and marine cargo cover, and how Incoterms decide whose risk the goods are at each point of the journey."
+    },
+    {
+     "title": "Wheels on the Road",
+     "sum": "Motor cover from third party to comprehensive, managing a fleet, and the special risks of renting vehicles out or driving for hire."
+    },
+    {
+     "title": "Money and Trust",
+     "sum": "Cash in transit, burglary and fidelity guarantee. What happens when the threat comes from inside the business."
+    },
+    {
+     "title": "Workshop: Match Your Covers",
+     "sum": "Lay your risk map beside a list of covers, then mark what you have, what you need and what you can safely skip."
+    }
+   ]
+  },
+  {
+   "title": "Module 3: Protecting People and Facing Blame",
+   "about": "From things to people: the team who run the business, and the outsiders who can sue it. These are the risks founders most often forget until a crisis.",
+   "worksheet": "The People and Liability Audit.",
+   "lessons": [
+    {
+     "title": "Your People, Your Promise",
+     "sum": "Group life cover and workplace injury cover. Several countries make these a legal duty for employers, and good staff notice which employers care."
+    },
+    {
+     "title": "Keeping the Team Well",
+     "sum": "Health insurance and HMOs: how they work, what they leave out, and how to choose a plan that staff will actually use."
+    },
+    {
+     "title": "The Person You Can't Replace",
+     "sum": "Key-person cover and protection between shareholders. What happens to the business, and to your partner's family, if a co-founder dies?"
+    },
+    {
+     "title": "When Someone Blames You",
+     "sum": "Public liability, product liability and employer's liability. A customer slips, a product harms someone, a worker is injured: who pays?"
+    },
+    {
+     "title": "When Advice Goes Wrong",
+     "sum": "Professional indemnity for consultants and service firms, and cover for directors and officers. Why board members should ask about this before they accept a seat."
+    },
+    {
+     "title": "Workshop: The People and Liability Audit",
+     "sum": "List every person whose loss would hurt the business and every way the business could be sued, then check them against your current cover."
+    }
+   ]
+  },
+  {
+   "title": "Module 4: The New Risks",
+   "about": "Risks that older insurance thinking ignores: digital attacks, a changing climate, small print in contracts, and the informal economy where most Africans earn a living.",
+   "worksheet": "The Stress Test.",
+   "lessons": [
+    {
+     "title": "The Attack You Can't See",
+     "sum": "Cyber risk: data breaches, ransomware and payment fraud. What cyber cover pays for, and the basic habits insurers expect before they will cover you."
+    },
+    {
+     "title": "When the Weather Turns",
+     "sum": "Floods, drought and heat. How index-based (parametric) insurance pays farmers and governments quickly from rainfall data, without a loss adjuster visiting."
+    },
+    {
+     "title": "Risk Hiding in Your Contracts",
+     "sum": "Indemnity clauses, insurance requirements in contracts, and bid and performance bonds. How to stop signing away risk you can't afford to carry."
+    },
+    {
+     "title": "Trading Across Borders",
+     "sum": "Credit risk when buyers abroad don't pay, and political risk when governments change the rules. An introduction to trade credit and political risk insurance."
+    },
+    {
+     "title": "Cover for the Market Woman",
+     "sum": "Micro-insurance for traders, artisans and informal workers: small premiums paid daily or weekly by mobile money, plus cooperative and takaful models."
+    },
+    {
+     "title": "Workshop: The Stress Test",
+     "sum": "Run three disaster scenarios (a fire, a cyber attack and a key customer going bust) through your business and see where the money would run out."
+    }
+   ]
+  },
+  {
+   "title": "Module 5: Buying Well and Getting Paid",
+   "about": "The insider module: how to read the policy, choose the right people, and make a claim that gets paid.",
+   "worksheet": "Your Claims Playbook.",
+   "lessons": [
+    {
+     "title": "Reading the Policy Like an Insider",
+     "sum": "The schedule, insuring clause, exclusions, conditions and warranties. Where the promise is made, and where it is quietly taken back."
+    },
+    {
+     "title": "Tell the Whole Truth",
+     "sum": "Utmost good faith and disclosure. Why most rejected claims were really lost on the proposal form, years before the loss."
+    },
+    {
+     "title": "Who Works for You?",
+     "sum": "Brokers, agents and insurers, and whose side each one is on. How to check an insurer's claims record, financial strength and licence with the regulator."
+    },
+    {
+     "title": "Paying the Right Price",
+     "sum": "Sums insured, deductibles, bundling and renewals. How to cut premium without cutting protection, and when cheap cover is the most expensive choice."
+    },
+    {
+     "title": "When the Loss Happens",
+     "sum": "The claims journey step by step: the first 24 hours, evidence, loss adjusters, negotiation and settlement, and what to do when a claim is refused. Module 7 goes deeper for major losses."
+    },
+    {
+     "title": "Workshop: Your Claims Playbook",
+     "sum": "Write a one-page playbook for your business: who to call, what to photograph, which documents to keep, and the deadlines that apply."
+    }
+   ]
+  },
+  {
+   "title": "Module 6: Protecting Family and Legacy",
+   "about": "A business owner's family is often the least protected part of everything they have built. This module fixes that.",
+   "worksheet": "Your Family Protection Plan.",
+   "lessons": [
+    {
+     "title": "If Your Income Stopped Tomorrow",
+     "sum": "Life and income protection. How much cover a family actually needs, worked out simply from income, debts and years of school fees still to pay."
+    },
+    {
+     "title": "Health for the Whole Family",
+     "sum": "Family health plans, and the diaspora question: how to cover parents back home so a hospital emergency doesn't become a family crisis."
+    },
+    {
+     "title": "The Roof Over Your Head",
+     "sum": "Home and contents cover for owners, tenants and landlords, including property managed for owners who live abroad."
+    },
+    {
+     "title": "Insurance in Your Wealth Plan",
+     "sum": "Savings-linked life policies, education plans and annuities, with an honest look at their charges compared with insuring and investing separately."
+    },
+    {
+     "title": "Passing It On Safely",
+     "sum": "Life cover that pays estate costs and keeps the business running, alongside wills and succession planning, so heirs inherit assets and not problems."
+    },
+    {
+     "title": "Workshop: Your Family Protection Plan",
+     "sum": "Work out the life cover your family needs, list health cover for every dependant, and note what each heir would inherit and how."
+    }
+   ]
+  },
+  {
+   "title": "Module 7: Handling Claims and Rebuilding Damaged Infrastructure",
+   "about": "Starts where the disaster ends: follow a major loss from the first morning after, through the claim, to a rebuilt business that is stronger than before.",
+   "worksheet": "Your Protection Plan on One Page.",
+   "lessons": [
+    {
+     "title": "The First 72 Hours",
+     "sum": "A warehouse floods overnight. What to do first: keep people safe, secure the site, tell the insurer, stop the damage spreading, and record everything before anything is moved."
+    },
+    {
+     "title": "The Adjuster at Your Door",
+     "sum": "Loss adjusters work for the insurer; loss assessors can work for you. How to prepare your claim file, what adjusters look for, and how to work with them without being pushed around."
+    },
+    {
+     "title": "Proving and Valuing Your Loss",
+     "sum": "Rebuilding cost versus present value, wear and tear, stock records, and how to calculate lost profit for a business interruption claim. Why good accounting records are your strongest evidence."
+    },
+    {
+     "title": "Staying Alive While You Wait",
+     "sum": "Interim payments, partial settlements, temporary premises, and keeping customers, staff, suppliers and lenders on your side while the claim runs."
+    },
+    {
+     "title": "Rebuilding Better",
+     "sum": "Restoring buildings, plant and infrastructure such as power, water, roads and equipment. Choosing contractors, insuring the works during construction, performance bonds, building to standard, and adding resilience so the same loss can't happen twice."
+    },
+    {
+     "title": "When the Answer Is No",
+     "sum": "Disputed and refused claims: negotiating, escalating within the insurer, complaining to the regulator, and arbitration or court as the last resort."
+    },
+    {
+     "title": "Capstone: Your Protection Plan on One Page",
+     "sum": "Combine your risk map, business covers, claims playbook, family plan, and a new recovery and rebuild plan into one protection plan. This becomes the certificate assessment."
+    }
+   ]
+  }
+ ]
+}};
+const T8_DOWNLOADS=["Module 1 worksheet: Build Your Risk Map", "Module 2 worksheet: Match Your Covers", "Module 3 worksheet: The People and Liability Audit", "Module 4 worksheet: The Stress Test", "Module 5 worksheet: Your Claims Playbook", "Module 6 worksheet: Your Family Protection Plan", "Module 7 worksheet: Your Protection Plan on One Page"];
+const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8};
+const OUTLINE_V=cid=>cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
 const t1Id=(cid,title)=>cid==='idea'?hash(title):hash(cid+'|'+title);
 const t1Mods=cid=>OUTLINES[cid].modules.map((m,i)=>({...m,id:'m-'+cid+'-'+(i+1),lessons:m.lessons.map(l=>({...L(l.title,'video',0),id:t1Id(cid,l.title),...(l.sum?{sum:l.sum}:{})}))}));
 const t1Downloads=cid=>{const d=OUTLINES[cid].modules.map((m,i)=>m.worksheet?`Module ${i+1} worksheet: ${m.worksheet.split(' (')[0].split('. ')[0].replace(/\.$/,'')}`:'').filter(Boolean);
@@ -5299,7 +5533,7 @@ function migrate11(o){
   const snb=o.courses.find(c=>c.id==='snb');
   if(snb&&snb.title==='Starting a New Business'){snb.title='Starting Your New Idea';o.members.forEach(m=>{if(Array.isArray(m.courses))m.courses=m.courses.map(x=>x==='Starting a New Business'?snb.title:x)})}
   NEW_COURSES(cs).forEach(c=>{if(!o.courses.some(x=>x.id===c.id))o.courses.push(c)});
-  const rank=['idea','snb','bmd2','econ','run','fin','strat','plan','scale','systems','visual','design','culture','decide','wealth'], rk=(c,i)=>{const r=rank.indexOf(c.id);return r<0?100+i:r};
+  const rank=['idea','snb','bmd2','econ','run','fin','risk','strat','plan','scale','systems','visual','design','culture','decide','wealth'], rk=(c,i)=>{const r=rank.indexOf(c.id);return r<0?100+i:r};
   o.courses=o.courses.map((c,i)=>[c,rk(c,i)]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
   if(ep){if(!ep.track)ep.track='t-adv';if(!ep.navSub)ep.navSub='The finishing place'}
   if(!o.spaces.some(x=>x.type==='peer')){
@@ -7505,6 +7739,13 @@ function migrate14(o){
     if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:'+cid)){const i=ref?t.order.indexOf('c:'+ref.id):-1;if(i>-1)t.order.splice(i+(side==='after'?1:0),0,'c:'+cid);else t.order.push('c:'+cid)}
     if(cid==='stepup'){const run=cs.find(x=>x.id==='run');if(run&&run.sub===RUN_SUB_OLD)run.sub=RUN_SUB_NEW}
   });
+  /* Track 2 addition: Protecting What You Build, placed once after Financial Intelligence for Leaders (c.t8 marks it), after which it can be moved freely. */
+  const rk=refresh('risk',()=>({id:'risk',space,track:'t-lead',price:0,instN:1,instAmt:0,modules:[],downloads:T8_DOWNLOADS.slice(),pay:null,done:[]}));
+  if(rk&&!rk.t8){rk.t8=1;
+    const ref=['fin','run','stepup'].map(id=>cs.find(x=>x.id===id&&x.track===rk.track)).find(Boolean);
+    if(ref){cs.splice(cs.indexOf(rk),1);cs.splice(cs.indexOf(ref)+1,0,rk)}
+    const t=(o.tracks||[]).find(x=>x.id===rk.track);
+    if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:risk')){const i=ref?t.order.indexOf('c:'+ref.id):-1;if(i>-1)t.order.splice(i+1,0,'c:risk');else t.order.push('c:risk')}}
   /* Track 4: AMLD. Executive Peer Circle course added, Executive Presence Foundation updated, The Crucible Circle moved in from Solve. */
   const epf=cs.find(c=>c.id==='ep-found'), epWas=epf&&epf.outlineV;
   refresh('ep-found');
@@ -7527,7 +7768,7 @@ function migrate14(o){
    any price set in Admin › Prices sticks. Old naira installment plans are
    switched off for these courses, since their amounts no longer fit. */
 function migrate16(o){
-  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,'ep-found':150,peerc:150,appr:25,stepup:100};
+  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,'ep-found':150,peerc:150,appr:25,stepup:100};
   (o.courses||[]).forEach(c=>{if(c.usdV||!(c.id in USD_FEES))return;Object.assign(c,{price:USD_FEES[c.id],currency:'USD',instN:1,instAmt:0,usdV:1})});
   return o;
 }
@@ -7975,7 +8216,7 @@ function gwItem(kind,id){
    The codes match Linili › Dashboard › Unlock links for Awelen Entrepreneurs. Linili sends the learner back to
    #/paid/linpay/<ref>?status=success&reference=<Linili ref>. Change LINILI_BASE when Linili moves to linili.io. */
 const LINILI_BASE='/linili/';
-const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
+const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
 const LN_Q='?amount={amount}&currency={currency}&item={item}&email={email}&ref={ref}&cb={callback}';
 function lnDefaults(){ if(!S)return; (S.courses||[]).concat(S.ebooks||[]).forEach(it=>{ if(it&&it.price>0&&!it.lnLink&&!it.lnApi) it.lnLink=LINILI_BASE+'#unlock-'+(LN_CODES[it.id]||'awl-any')+LN_Q; });
   S.payLinks=S.payLinks||{}; if(!S.payLinks.linpay) S.payLinks.linpay=LINILI_BASE+'#unlock-awl-any'+LN_Q; }
