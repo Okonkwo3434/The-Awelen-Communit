@@ -4899,8 +4899,313 @@ const TRACK8={"risk": {
  ]
 }};
 const T8_DOWNLOADS=["Module 1 worksheet: Build Your Risk Map", "Module 2 worksheet: Match Your Covers", "Module 3 worksheet: The People and Liability Audit", "Module 4 worksheet: The Stress Test", "Module 5 worksheet: Your Claims Playbook", "Module 6 worksheet: Your Family Protection Plan", "Module 7 worksheet: Your Protection Plan on One Page"];
-const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8};
-const OUTLINE_V=cid=>cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
+/* ---------- v24: The Sponsor’s CFO (Track 4 AMLD, third course after Executive Peer Circle), 16 Dec 2026. 54 lessons in nine modules, plus a capstone. ---------- */
+const TRACK9_V='track9-2026-12-16';
+const TRACK9={
+ "pecfo": {
+  "title": "The Sponsor’s CFO: From Steward to Value Creator",
+  "icon": "💼",
+  "track": "t-adv",
+  "headline": "Step up from public-company CFO to the A-level CFO that private equity and growth funds want",
+  "sub": "For sitting CFOs, finance directors and group financial controllers moving into PE-backed or growth-stage businesses, and CFOs whose company has just been bought by a fund.",
+  "desc": "The Sponsor’s CFO is a self-paced video course of 9 modules and 54 lessons, plus a capstone. It takes a strong public-company CFO and trains them to perform under a private equity or growth equity owner, by living through one full holding period, from deal close to exit, and doing the real work at every stage.\n\nThe whole course follows Adaeze Nwosu, Group CFO of Sahel Foods, from the day a fund takes the company private to the day it is sold, with a second case on PayRoute, a Lagos payments company raising a growth round. You learn to think the way a sponsor thinks, run the business on cash, drive a value creation plan, handle lenders and a demanding board, buy and integrate an add-on, and get a company ready to sell. Every module ends with a deliverable you build and keep, and the capstone puts you in front of a tough year-four board.\n\nIt sits above Financial Intelligence for Leaders and assumes strong technical finance.",
+  "modules": [
+   {
+    "title": "Module 0: Know the terrain: CFO types and the private capital world",
+    "about": "Before the real work starts, the participant learns the different kinds of CFO, the different seats a CFO can sit in, and the world of private capital they are stepping into. They finish by deciding honestly whether this seat suits them.",
+    "deliverable": "A CFO self-profile, a career map across the seven seats and a personal readiness scorecard.",
+    "lessons": [
+     {
+      "title": "The Four Faces of a CFO",
+      "sum": "The four faces of a CFO: steward, operator, strategist, catalyst. Hands-on: Log how you spent your last four working weeks and see which face dominates your week."
+     },
+     {
+      "title": "Seven CFO Seats",
+      "sum": "Seven CFO seats: listed company, PE-backed, growth-backed, venture-backed startup, family business, state-owned enterprise, multinational subsidiary. Hands-on: Compare the seven on owner, time horizon, scorecard and pace, then mark where you have sat and where you want to go."
+     },
+     {
+      "title": "The Private Capital Family",
+      "sum": "The private capital family: buyout, growth equity, venture, private credit, infrastructure funds. Hands-on: Match five short deal stories to the type of fund that would do each one, and explain why."
+     },
+     {
+      "title": "Private Capital in Africa and Nigeria",
+      "sum": "Private capital in Africa and Nigeria: dollar funds, development finance backers, currency risk, family-owned targets, thin exit routes. Hands-on: Read a mock fund’s portfolio page and explain its strategy and its biggest risk in five sentences."
+     },
+     {
+      "title": "What Funds Look For in a CFO",
+      "sum": "What funds look for when they hire a CFO, and why they replace one. Hands-on: Score your track record against a fund’s CFO hiring checklist and list your three biggest gaps."
+     },
+     {
+      "title": "Is This Seat for You?",
+      "sum": "Is this seat for you? Pace, pressure, pay mix, job security and family. Hands-on: Complete a personal readiness scorecard and write one page on the CFO you want to become."
+     }
+    ]
+   },
+   {
+    "title": "Module 1: How sponsors think and make money",
+    "about": "The participant learns to see the business through the fund’s eyes, so that every later decision is tied to the return the fund needs.",
+    "deliverable": "A one-page “how this deal makes money” brief and a working LBO model you will update through the rest of the course.",
+    "lessons": [
+     {
+      "title": "Inside a Private Equity Fund",
+      "sum": "Inside a PE fund: limited partners, the general partner, fees, carried interest, fund life. Hands-on: Map Ironwood’s fund on one page: who put money in, when they expect it back, and what the partners earn."
+     },
+     {
+      "title": "The Three Engines of Return",
+      "sum": "The three engines of return: EBITDA growth, multiple expansion, debt paydown. Hands-on: Split a sample deal’s return into the three engines and say which one did the work."
+     },
+     {
+      "title": "IRR, Money Multiple and the Cost of Time",
+      "sum": "IRR and money multiple, and why time hurts. Hands-on: Work out how a one-year delay in exit changes Ironwood’s IRR at the same multiple."
+     },
+     {
+      "title": "Reading a Simple LBO Model",
+      "sum": "Reading a simple LBO model. Hands-on: Build a one-tab LBO for Sahel Foods: entry price, debt, five-year plan, exit, returns."
+     },
+     {
+      "title": "Returns in Dollars: The Currency Test",
+      "sum": "Returns in dollars: what naira devaluation does to the deal. Hands-on: Rerun the model with the naira falling 15% a year and find the EBITDA growth needed to still hit 2.5 times."
+     },
+     {
+      "title": "The Promises in the Investment Committee Memo",
+      "sum": "The investment committee memo: what the fund promised its own bosses. Hands-on: Read a mock Ironwood IC memo and list the five promises Adaeze will now be held to."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: Deal close and the first 100 days",
+    "about": "The participant learns to take control of a newly bought business quickly, earn the board’s trust early, and set the reporting rhythm the fund expects.",
+    "deliverable": "A 100-day plan, a compliance calendar and a first sponsor board pack.",
+    "lessons": [
+     {
+      "title": "Day One",
+      "sum": "Day one: what changes the moment the deal closes. Hands-on: Write Adaeze’s day-one checklist: bank mandates, signatories, delisting tasks, lender conditions, payroll."
+     },
+     {
+      "title": "The Documents That Now Bind You",
+      "sum": "Reading the deal documents that now bind you: shareholder agreement, facility agreement, management equity terms. Hands-on: Pull out every reporting duty, consent right and deadline into one compliance calendar."
+     },
+     {
+      "title": "The 100-Day Plan",
+      "sum": "The 100-day plan: quick wins, foundations, early warnings. Hands-on: Draft Sahel Foods’ 100-day plan with owners, dates and the cash or EBITDA value of each item."
+     },
+     {
+      "title": "The First Sponsor Board Pack",
+      "sum": "The first board pack: what a sponsor board actually reads. Hands-on: Turn a 70-page listed-company pack into a 12-page sponsor pack."
+     },
+     {
+      "title": "Serving Two Masters",
+      "sum": "Serving two masters: the CEO and the fund. Hands-on: Role-play: Emeka asks Adaeze to hold back bad news until next month. Handle it."
+     },
+     {
+      "title": "Your Team and Your Seat",
+      "sum": "Assessing your own team and your own seat. Hands-on: Rate Sahel’s finance team against the new pace and decide who stays, who grows and what is missing."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: Cash, debt and covenants",
+    "about": "The participant learns to run a leveraged business on cash, see trouble weeks before it arrives, and keep lenders on side when it does.",
+    "deliverable": "A working 13-week cash template, a covenant headroom tracker and a lender communication plan.",
+    "lessons": [
+     {
+      "title": "Why Profitable Companies Run Out of Cash",
+      "sum": "Why profitable companies run out of cash. Hands-on: Find the three biggest cash leaks in Sahel’s last 12 months of statements."
+     },
+     {
+      "title": "The 13-Week Cash Flow Forecast",
+      "sum": "The 13-week cash flow forecast. Hands-on: Build Sahel’s 13-week forecast from receipts and payments, then test it against actuals."
+     },
+     {
+      "title": "Working Capital as a Weapon",
+      "sum": "Working capital as a weapon: receivables, stock, payables. Hands-on: Set target days for each, value the cash released, and assign owners."
+     },
+     {
+      "title": "Covenants Explained",
+      "sum": "Covenants explained: leverage, interest cover, cash cover, and how they are measured. Hands-on: Calculate Sahel’s covenant headroom for the next four quarters under three scenarios."
+     },
+     {
+      "title": "Talking to Lenders First",
+      "sum": "Talking to lenders before they talk to you. Hands-on: Role-play: the call to Folake at Coastline Bank to ask for a covenant reset."
+     },
+     {
+      "title": "FX and Liquidity in a Naira Business",
+      "sum": "FX and liquidity in a naira business: dollar needs, access, hedging limits. Hands-on: Build a 12-month dollar needs plan for imported wheat and packaging, with fallback options."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: The lean, fast finance function",
+    "about": "The participant learns to rebuild finance so it delivers fewer, faster, more useful numbers with a smaller team.",
+    "deliverable": "A redesigned close calendar, a KPI dictionary and dashboard layout, and a finance team plan.",
+    "lessons": [
+     {
+      "title": "What Sponsor-Grade Finance Looks Like",
+      "sum": "What a sponsor-grade finance function looks like. Hands-on: Compare Sahel’s current finance setup against a lean model and list the gaps."
+     },
+     {
+      "title": "From an 18-Day Close to Five",
+      "sum": "The fast close: from 18 days to 5. Hands-on: Map Sahel’s close process step by step and redesign it to land in 5 working days."
+     },
+     {
+      "title": "One KPI Pack That Runs the Business",
+      "sum": "One KPI pack that runs the business. Hands-on: Choose Sahel’s 12 KPIs, define each one clearly, and set who owns it."
+     },
+     {
+      "title": "The EBITDA Bridge and Adjusted EBITDA",
+      "sum": "The EBITDA bridge and adjusted EBITDA you can defend. Hands-on: Build a budget-to-actual EBITDA bridge and list which adjustments a buyer would accept or reject."
+     },
+     {
+      "title": "Systems and Automation on a Budget",
+      "sum": "Systems, data and automation on a budget. Hands-on: Pick three manual reports to automate first and estimate hours saved."
+     },
+     {
+      "title": "Restructuring the Team With Care",
+      "sum": "Restructuring the team with care. Hands-on: Design the new finance structure, the people plan and the conversations Adaeze must have."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: Driving the value creation plan",
+    "about": "The participant learns to turn the fund’s value creation plan into specific actions, put a naira value on each, and report honestly on what is working and what is not.",
+    "deliverable": "A value driver tree, a value creation tracker and a board recovery paper.",
+    "lessons": [
+     {
+      "title": "The Value Driver Tree",
+      "sum": "The value creation plan and the value driver tree. Hands-on: Build Sahel’s driver tree from equity value down to volume, price, mix, cost and cash."
+     },
+     {
+      "title": "Pricing and Margin",
+      "sum": "Pricing and margin: the fastest lever. Hands-on: Analyse Sahel’s price and mix by product and region, and propose a pricing move with its EBITDA effect."
+     },
+     {
+      "title": "Cost Out Without Cutting Muscle",
+      "sum": "Cost out without cutting muscle. Hands-on: Rank Sahel’s cost lines by size and controllability and set a two-year savings plan."
+     },
+     {
+      "title": "Capital Spending That Pays Back",
+      "sum": "Capital spending that pays back. Hands-on: Rank five capex requests by payback and cash return, and reject two with reasons."
+     },
+     {
+      "title": "Tracking Value, Not Activity",
+      "sum": "Tracking value delivered, not activity. Hands-on: Build a value creation tracker: each initiative, owner, target, actual, naira value, status."
+     },
+     {
+      "title": "Bad News to a Sponsor Board",
+      "sum": "Delivering bad news to a sponsor board. Hands-on: Role-play: present the 6-point EBITDA shortfall with a recovery plan Ngozi can believe."
+     }
+    ]
+   },
+   {
+    "title": "Module 6: Buy-and-build",
+    "about": "The participant learns to find, value, buy and integrate a smaller company so that it adds real value rather than just size.",
+    "deliverable": "A valuation and deal model, a due diligence findings note and a finance integration plan.",
+    "lessons": [
+     {
+      "title": "Why Sponsors Buy Add-Ons",
+      "sum": "Why sponsors buy add-ons: multiple arbitrage and synergies. Hands-on: Show how buying Golden Grain at a lower multiple lifts Sahel’s blended exit value."
+     },
+     {
+      "title": "Valuing the Target",
+      "sum": "Valuing the target and pricing the deal. Hands-on: Value Golden Grain three ways and set a walk-away price."
+     },
+     {
+      "title": "The CFO’s Due Diligence",
+      "sum": "Financial due diligence the CFO must run. Hands-on: Work through a due diligence checklist on a Golden Grain data pack and flag five red issues."
+     },
+     {
+      "title": "Synergies You Can Bank",
+      "sum": "Synergies you can bank and ones you cannot. Hands-on: Split proposed synergies into cost and revenue, put a likelihood on each, and set a realistic figure."
+     },
+     {
+      "title": "Funding the Deal",
+      "sum": "Funding the deal: debt, equity, deferred payments. Hands-on: Compare three funding structures and their effect on covenants and returns."
+     },
+     {
+      "title": "Integration After the Add-On",
+      "sum": "Integration in the first 100 days after the add-on. Hands-on: Write the finance integration plan: reporting, cash, controls, systems, people."
+     }
+    ]
+   },
+   {
+    "title": "Module 7: The growth equity CFO",
+    "about": "The participant learns how the CFO role changes when the investor is a minority growth fund and the goal is efficient growth, not debt paydown.",
+    "deliverable": "A unit economics and cohort model, a cap table with an exit waterfall, and a data room index.",
+    "lessons": [
+     {
+      "title": "Growth Equity Versus Buyout",
+      "sum": "Growth equity versus buyout: what is the same and what is not. Hands-on: Fill a side-by-side comparison of Sahel Foods and PayRoute: owner, debt, goals, metrics, risks."
+     },
+     {
+      "title": "Unit Economics",
+      "sum": "Unit economics: customer acquisition cost, lifetime value, payback. Hands-on: Calculate PayRoute’s unit economics by customer type and find the segment that loses money."
+     },
+     {
+      "title": "Cohorts and the Quality of Growth",
+      "sum": "Cohorts, retention and the quality of growth. Hands-on: Build a monthly cohort table from raw data and explain what it says about retention."
+     },
+     {
+      "title": "Burn, Runway and Efficiency",
+      "sum": "Burn, runway and growth efficiency. Hands-on: Work out PayRoute’s runway and burn multiple, and design a plan to extend runway by six months."
+     },
+     {
+      "title": "Reading a Term Sheet",
+      "sum": "Reading a term sheet: valuation, preferences, anti-dilution, board seats. Hands-on: Mark up a sample term sheet and show who gets what at three different exit values."
+     },
+     {
+      "title": "Running a Fundraise",
+      "sum": "Running a fundraise as CFO. Hands-on: Build PayRoute’s data room index and its investor question log."
+     }
+    ]
+   },
+   {
+    "title": "Module 8: Exit readiness and your own equity story",
+    "about": "The participant learns to get a company ready to sell, defend its numbers in front of buyers, and manage their own career and equity through the exit.",
+    "deliverable": "An exit readiness checklist, a buyer Q&A pack, a management presentation section and a personal equity story.",
+    "lessons": [
+     {
+      "title": "Exit Routes",
+      "sum": "Exit routes: trade sale, secondary buyout, listing, and running two at once. Hands-on: Score each exit route for Sahel Foods on price, certainty, speed and what it means for staff."
+     },
+     {
+      "title": "Quality of Earnings",
+      "sum": "Quality of earnings: what buyers will attack. Hands-on: Run a self-review of Sahel’s adjusted EBITDA and fix the weak adjustments before a buyer finds them."
+     },
+     {
+      "title": "Vendor Due Diligence and the Data Room",
+      "sum": "Vendor due diligence and the data room. Hands-on: Build the full exit data room index and a list of the 20 hardest buyer questions with answers."
+     },
+     {
+      "title": "The Equity Story",
+      "sum": "The equity story and the management presentation. Hands-on: Write and rehearse Adaeze’s 15-minute finance section of the management presentation."
+     },
+     {
+      "title": "Your Management Equity",
+      "sum": "Your management equity: sweet equity, vesting, good and bad leaver terms. Hands-on: Work out what Adaeze’s equity is worth at three exit prices and under good and bad leaver terms."
+     },
+     {
+      "title": "Life After Exit and Your Next Role",
+      "sum": "Life after exit and your next PE role. Hands-on: Write your own PE CFO track record: the value you created, in numbers, as a fund partner would read it."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The Year-Four Board",
+    "about": "Start of year four. You step into Adaeze’s seat and present the year-four board paper to the Ironwood board and Coastline Bank, while the panel throws curveballs: a dividend recap, a key resignation, a cash sweep and a sharp fall in the naira. Pass mark 15 out of 25, with distinction at 20.",
+    "deliverable": "Your year-four board paper and presentation to the panel.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The Year-Four Board",
+      "sum": "What happens in the capstone, the pre-read pack, the panel and how you are marked. Then prepare and present your board paper."
+     }
+    ]
+   }
+  ]
+ }
+};
+const T9_DOWNLOADS=["Module 0: A CFO self-profile, a career map across the seven seats and a personal readiness scorecard", "Module 1: A one-page “how this deal makes money” brief and a working LBO model you will update through the rest of the course", "Module 2: A 100-day plan, a compliance calendar and a first sponsor board pack", "Module 3: A working 13-week cash template, a covenant headroom tracker and a lender communication plan", "Module 4: A redesigned close calendar, a KPI dictionary and dashboard layout, and a finance team plan", "Module 5: A value driver tree, a value creation tracker and a board recovery paper", "Module 6: A valuation and deal model, a due diligence findings note and a finance integration plan", "Module 7: A unit economics and cohort model, a cap table with an exit waterfall, and a data room index", "Module 8: An exit readiness checklist, a buyer Q&A pack, a management presentation section and a personal equity story", "Capstone pack: pre-read, panel brief and marking rubric", "Case Files: Sahel Foods, Golden Grain and PayRoute"];
+const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9};
+const OUTLINE_V=cid=>cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
 const t1Id=(cid,title)=>cid==='idea'?hash(title):hash(cid+'|'+title);
 const t1Mods=cid=>OUTLINES[cid].modules.map((m,i)=>({...m,id:'m-'+cid+'-'+(i+1),lessons:m.lessons.map(l=>({...L(l.title,'video',0),id:t1Id(cid,l.title),...(l.sum?{sum:l.sum}:{})}))}));
 const t1Downloads=cid=>{const d=OUTLINES[cid].modules.map((m,i)=>m.worksheet?`Module ${i+1} worksheet: ${m.worksheet.split(' (')[0].split('. ')[0].replace(/\.$/,'')}`:'').filter(Boolean);
@@ -5492,7 +5797,7 @@ function appForm(kind,space,inline){
 /* ---------- v12: five learning tracks shown in the sidebar ---------- */
 const T4_SOLVE_OLD='Bring a real challenge. Put it before a room of expert practitioners, or get hands-on help for your business.';
 const T4_SOLVE_DESC='Bring a real challenge and get hands-on help for your business from experienced practitioners.';
-const T4_ORDER=['s:presence','c:peerc','s:portfolio','s:crucible'];
+const T4_ORDER=['s:presence','c:peerc','c:pecfo','s:portfolio','s:crucible'];
 const TRACKS_V2=[
  ['t-idea','Idea Discovery & Starters','For people at the very start: find an idea that fits you, understand the economy around it and turn it into a business that pays its way.'],
  ['t-lead','Management Foundation',T2_DESC],
@@ -7750,6 +8055,13 @@ function migrate14(o){
   const epf=cs.find(c=>c.id==='ep-found'), epWas=epf&&epf.outlineV;
   refresh('ep-found');
   refresh('peerc',()=>({id:'peerc',space,track:'t-adv',price:0,instN:1,instAmt:0,modules:[],downloads:[],pay:null,done:[]}));
+  /* Track 4 addition: The Sponsor’s CFO, placed once as AMLD’s third course, after Executive Peer Circle (c.t9 marks it), after which it can be moved freely. */
+  const pf9=refresh('pecfo',()=>({id:'pecfo',space,track:'t-adv',price:0,instN:1,instAmt:0,modules:[],downloads:T9_DOWNLOADS.slice(),pay:null,done:[]}));
+  if(pf9&&!pf9.t9){pf9.t9=1;
+    const ref=['peerc','ep-found'].map(id=>cs.find(x=>x.id===id&&x.track===pf9.track)).find(Boolean);
+    if(ref){cs.splice(cs.indexOf(pf9),1);cs.splice(cs.indexOf(ref)+1,0,pf9)}
+    const t=(o.tracks||[]).find(x=>x.id===pf9.track);
+    if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:pecfo')){const i=t.order.indexOf('c:peerc');if(i>-1)t.order.splice(i+1,0,'c:pecfo');else{const j=t.order.indexOf('s:portfolio');if(j>-1)t.order.splice(j,0,'c:pecfo');else t.order.push('c:pecfo')}}}
   if(applied.has('ep-found')||applied.has('peerc')){
     const co=cs.find(c=>c.id==='ep-cohort'), now=EP_MODS.map(m=>m.title.replace(/^Module \d+: /,''));
     const swap=(x,old,nw)=>x&&x.title&&x.title.endsWith(': '+old)?(x.title=x.title.slice(0,-old.length)+nw):0;
@@ -7768,7 +8080,7 @@ function migrate14(o){
    any price set in Admin › Prices sticks. Old naira installment plans are
    switched off for these courses, since their amounts no longer fit. */
 function migrate16(o){
-  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,'ep-found':150,peerc:150,appr:25,stepup:100};
+  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,'ep-found':150,peerc:150,pecfo:150,appr:25,stepup:100};
   (o.courses||[]).forEach(c=>{if(c.usdV||!(c.id in USD_FEES))return;Object.assign(c,{price:USD_FEES[c.id],currency:'USD',instN:1,instAmt:0,usdV:1})});
   return o;
 }
@@ -8216,7 +8528,7 @@ function gwItem(kind,id){
    The codes match Linili › Dashboard › Unlock links for Awelen Entrepreneurs. Linili sends the learner back to
    #/paid/linpay/<ref>?status=success&reference=<Linili ref>. Change LINILI_BASE when Linili moves to linili.io. */
 const LINILI_BASE='/linili/';
-const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
+const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
 const LN_Q='?amount={amount}&currency={currency}&item={item}&email={email}&ref={ref}&cb={callback}';
 function lnDefaults(){ if(!S)return; (S.courses||[]).concat(S.ebooks||[]).forEach(it=>{ if(it&&it.price>0&&!it.lnLink&&!it.lnApi) it.lnLink=LINILI_BASE+'#unlock-'+(LN_CODES[it.id]||'awl-any')+LN_Q; });
   S.payLinks=S.payLinks||{}; if(!S.payLinks.linpay) S.payLinks.linpay=LINILI_BASE+'#unlock-awl-any'+LN_Q; }
