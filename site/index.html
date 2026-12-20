@@ -5204,8 +5204,896 @@ const TRACK9={
  }
 };
 const T9_DOWNLOADS=["Module 0: A CFO self-profile, a career map across the seven seats and a personal readiness scorecard", "Module 1: A one-page “how this deal makes money” brief and a working LBO model you will update through the rest of the course", "Module 2: A 100-day plan, a compliance calendar and a first sponsor board pack", "Module 3: A working 13-week cash template, a covenant headroom tracker and a lender communication plan", "Module 4: A redesigned close calendar, a KPI dictionary and dashboard layout, and a finance team plan", "Module 5: A value driver tree, a value creation tracker and a board recovery paper", "Module 6: A valuation and deal model, a due diligence findings note and a finance integration plan", "Module 7: A unit economics and cohort model, a cap table with an exit waterfall, and a data room index", "Module 8: An exit readiness checklist, a buyer Q&A pack, a management presentation section and a personal equity story", "Capstone pack: pre-read, panel brief and marking rubric", "Case Files: Sahel Foods, Golden Grain and PayRoute"];
-const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9};
-const OUTLINE_V=cid=>cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
+/* Track 5: CFO Financial Modeling & Strategy (20 Dec 2026). The CFO’s Model and the four industry courses;
+   The Sponsor’s CFO moves here from AMLD. */
+const TRACK10_V='track10-2026-12-20';
+const TRACK10={
+ "cfom": {
+  "title": "The CFO’s Model: Institutional-Grade Financial Modeling for A-Level CFOs",
+  "icon": "📐",
+  "track": "t-cfo",
+  "headline": "Build, govern and defend the models a top CFO owns",
+  "sub": "For CFOs, finance directors and heads of FP&A, treasury and corporate finance who want models that stand up to auditors, lenders, regulators and investors.",
+  "desc": "The CFO’s Model is a self-paced video course of 7 modules and 40 lessons, plus a capstone. It teaches finance leaders to design, build and govern the whole set of models a top CFO owns: the integrated operating model, the rolling forecast, the capital and funding model, the transaction and valuation model, and the 13-week cash model.\n\nYou work on one of four case groups at full scale: Zenvale Foods (manufacturing), Carewell Health (healthcare), BasketHub (retail) or Harbourline Bank (banking), and choose one as your build company. By the end you can design a group model architecture, build a multi-entity, multi-currency three-statement model, run a driver-based rolling forecast, size debt and model covenants, value a business and model a transaction, and defend your numbers before a board. The Sponsor’s CFO teaches the role; this course teaches the craft behind it.",
+  "modules": [
+   {
+    "title": "Module 0: The CFO’s Model Estate",
+    "lessons": [
+     {
+      "title": "From spreadsheet to model estate",
+      "sum": "Why a CFO owns a system of linked models, not one file. Hands-on: Map every model your company uses today, who owns it and what decision it feeds."
+     },
+     {
+      "title": "The five models a top CFO owns",
+      "sum": "Operating model, rolling forecast, capital and funding model, transaction and valuation model, 13-week cash model; how they connect. Hands-on: Draw your company’s model estate and mark the missing links."
+     },
+     {
+      "title": "Model risk and the CFO’s signature",
+      "sum": "Famous spreadsheet failures, model risk policy, ownership and sign-off. Hands-on: Draft a one-page model risk policy."
+     },
+     {
+      "title": "Meet the four groups",
+      "sum": "Zenvale, Carewell, BasketHub and Harbourline at group scale, and the strategic question each faces. Hands-on: Pick your build company and write its decision question."
+     }
+    ]
+   },
+   {
+    "title": "Module 1: Enterprise Model Architecture",
+    "lessons": [
+     {
+      "title": "Design before you build",
+      "sum": "Model specification, scope, granularity and the decisions the model must answer. Hands-on: Write a model specification for your build company."
+     },
+     {
+      "title": "The modular blueprint",
+      "sum": "Inputs, calculation modules and outputs; one flow direction; a single source of truth. Hands-on: Lay out the workbook skeleton: sheets, flows and naming."
+     },
+     {
+      "title": "Timelines, flags and periodicity",
+      "sum": "Monthly to annual roll-ups, period flags, fiscal vs calendar years. Hands-on: Build the master timeline with monthly and annual views."
+     },
+     {
+      "title": "Linking to the ERP and data",
+      "sum": "Actuals feeds, mapping the chart of accounts, data validation. Hands-on: Build a trial-balance import and mapping table."
+     },
+     {
+      "title": "Scenario architecture",
+      "sum": "Scenario manager, live case switches, keeping assumption sets tidy. Hands-on: Build a three-case scenario switch."
+     },
+     {
+      "title": "Integrity, audit trail and documentation",
+      "sum": "Error checks, change logs, version control, a model user guide. Hands-on: Install a checks dashboard and a change log."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: The Group Three-Statement Engine",
+    "lessons": [
+     {
+      "title": "Entity models that roll up",
+      "sum": "Building identical entity modules that consolidate cleanly. Hands-on: Build two entity modules from one template."
+     },
+     {
+      "title": "Consolidation and intercompany",
+      "sum": "Eliminations, minority interests, group adjustments. Hands-on: Build the consolidation sheet with intercompany eliminations."
+     },
+     {
+      "title": "Multi-currency and IAS 21",
+      "sum": "Functional vs presentation currency, translation, transaction exposure. Hands-on: Add naira, cedi and dollar entities and translate to group currency."
+     },
+     {
+      "title": "Inflation and hyperinflation",
+      "sum": "Real vs nominal planning, IAS 29 where it applies, indexation. Hands-on: Build an inflation-adjusted view of one entity."
+     },
+     {
+      "title": "Working capital, capex and leases at group level",
+      "sum": "Working-capital days by entity, the fixed asset register, IFRS 16. Hands-on: Build the group working capital and fixed asset schedules."
+     },
+     {
+      "title": "Tax, debt and the balancing act",
+      "sum": "Group tax, debt schedules, interest circularity, the cash sweep. Hands-on: Close the model: tax, debt and a balance sheet that balances."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: The Forecasting and FP&A Engine",
+    "lessons": [
+     {
+      "title": "Driver-based planning",
+      "sum": "Driver trees that link operations to the profit and loss. Hands-on: Build a driver tree for your build company."
+     },
+     {
+      "title": "The rolling forecast",
+      "sum": "Moving from the annual budget ritual to a rolling 18-month view. Hands-on: Convert the model into a rolling forecast."
+     },
+     {
+      "title": "Actuals vs forecast",
+      "sum": "Loading actuals, reforecasting and keeping history. Hands-on: Load three months of actuals and reforecast."
+     },
+     {
+      "title": "The variance bridge",
+      "sum": "Price, volume, mix, FX and cost bridges that explain results. Hands-on: Build a margin bridge from budget to actual."
+     },
+     {
+      "title": "KPI trees and early warnings",
+      "sum": "Leading indicators, thresholds and triggers. Hands-on: Build a KPI tree with red-amber-green triggers."
+     },
+     {
+      "title": "Scenarios, sensitivity and stress",
+      "sum": "Tornado charts, data tables, stress tests, reverse stress tests. Hands-on: Run a stress test and find the breaking point."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: Capital Structure, Funding and Treasury",
+    "lessons": [
+     {
+      "title": "Debt capacity",
+      "sum": "How lenders size debt: leverage, coverage and cash flow tests. Hands-on: Size the maximum debt your build company can carry."
+     },
+     {
+      "title": "Covenants and headroom",
+      "sum": "Modeling covenants, headroom and cure options. Hands-on: Build a covenant compliance dashboard."
+     },
+     {
+      "title": "Hard-currency debt and hedging",
+      "sum": "Dollar debt on a local-currency business, natural hedges, forwards and swaps. Hands-on: Model a naira devaluation shock on dollar debt."
+     },
+     {
+      "title": "Refinancing and the maturity wall",
+      "sum": "Funding calendars, refinancing risk and liquidity buffers. Hands-on: Build a five-year maturity and refinancing plan."
+     },
+     {
+      "title": "Capital allocation and dividends",
+      "sum": "Return thresholds, dividend capacity and buybacks. Hands-on: Build a capital allocation model with dividend policy."
+     },
+     {
+      "title": "The 13-week cash model as a treasury tool",
+      "sum": "Daily and weekly liquidity, receipts and payments forecasting. Hands-on: Build a 13-week cash model linked to the main model."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: Valuation and Transactions",
+    "lessons": [
+     {
+      "title": "DCF for emerging markets",
+      "sum": "Free cash flow, country risk premium, currency choice, terminal value discipline. Hands-on: Build a DCF for your build company."
+     },
+     {
+      "title": "Cost of capital done honestly",
+      "sum": "WACC build-up, local vs dollar discount rates, beta choices. Hands-on: Build a WACC calculator with sensitivity."
+     },
+     {
+      "title": "Multiples and sum-of-the-parts",
+      "sum": "Trading and transaction comparables; valuing groups by division. Hands-on: Build a sum-of-the-parts valuation."
+     },
+     {
+      "title": "Merger models",
+      "sum": "Accretion and dilution, synergies, integration costs, purchase price allocation. Hands-on: Model an acquisition by your build company."
+     },
+     {
+      "title": "The LBO from the CFO’s chair",
+      "sum": "Sponsor returns, the debt package and the management case (links to The Sponsor’s CFO). Hands-on: Build a simple LBO on your build company."
+     },
+     {
+      "title": "Fundraising and IPO readiness",
+      "sum": "Cap tables, dilution, investor return models, IPO financial readiness. Hands-on: Model a capital raise and its dilution."
+     }
+    ]
+   },
+   {
+    "title": "Module 6: The Board, Governance and the Future of Modeling",
+    "lessons": [
+     {
+      "title": "The one-page output",
+      "sum": "Summary sheets and dashboards a board actually reads. Hands-on: Build a one-page board output."
+     },
+     {
+      "title": "Telling the story with the model",
+      "sum": "Turning numbers into a decision narrative. Hands-on: Write a five-slide decision story from your model."
+     },
+     {
+      "title": "Defending assumptions",
+      "sum": "Handling challenge from boards, lenders and investors. Hands-on: Role-play: defend your three biggest assumptions."
+     },
+     {
+      "title": "Reviewing other people’s models",
+      "sum": "A structured review method and red-flag checklist. Hands-on: Review a flawed model and log every error."
+     },
+     {
+      "title": "Automation and AI",
+      "sum": "Power BI, Python and AI copilots; where human judgement must stay. Hands-on: Automate one report and test an AI-built formula for errors."
+     },
+     {
+      "title": "Building the modeling team",
+      "sum": "Skills, standards, training and succession for the finance function. Hands-on: Draft modeling standards for your finance team."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The Board Defence",
+    "about": "Learners extend their build company’s integrated model to answer its strategic question: Zenvale’s Ghana expansion, Carewell’s imaging acquisition, BasketHub’s South Africa rollout or Harbourline’s capital raise. They submit the model, a one-page output and a stress-test summary, then defend the recommendation before a simulated board, lender and investor panel.",
+    "deliverable": "Your model, your board paper and your defence before the panel.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The Board Defence",
+      "sum": "What the capstone asks of you, what you submit and how you are marked. Then build, write and defend your recommendation."
+     }
+    ]
+   }
+  ]
+ },
+ "cfo-mfg": {
+  "title": "Modeling the Factory: Financial Modeling for Manufacturing CFOs",
+  "icon": "🏭",
+  "track": "t-cfo",
+  "headline": "Model capacity, cost per unit and working capital the way a top manufacturing CFO does",
+  "sub": "For CFOs, finance directors and plant finance leaders in manufacturing and food processing. Best taken after The CFO’s Model.",
+  "desc": "Modeling the Factory is a self-paced video course of 5 modules and 30 lessons, plus a capstone. A manufacturing model lives or dies on capacity, cost per unit and working capital, and this course teaches you to model all three with confidence.\n\nYou build the plant-level operating model of Zenvale Foods, a group with three plants in Nigeria and Ghana making tomato paste and packaged foods for markets across ECOWAS, and connect it to the group model from The CFO’s Model. You find the bottleneck, cost every carton from the bill of materials, fund the tomato season, appraise a new line and a new plant, and stress test input and demand shocks. A European auto-parts plant running lean production gives the global comparison.",
+  "modules": [
+   {
+    "title": "Module 1: Capacity and Production",
+    "lessons": [
+     {
+      "title": "How a factory makes money",
+      "sum": "The manufacturing value chain and where the model must be detailed. Hands-on: Map Zenvale’s value chain from tomato farm to supermarket shelf."
+     },
+     {
+      "title": "Capacity by line and plant",
+      "sum": "Design capacity, effective capacity, shifts and downtime. Hands-on: Build a capacity model for three plants."
+     },
+     {
+      "title": "Finding the bottleneck",
+      "sum": "Constraint-based modeling and throughput. Hands-on: Find Zenvale’s bottleneck and value one extra hour of it."
+     },
+     {
+      "title": "Utilisation, yield and wastage",
+      "sum": "Overall equipment effectiveness, yield loss, rework. Hands-on: Build a yield and wastage module."
+     },
+     {
+      "title": "Seasonality in raw materials",
+      "sum": "Harvest cycles, buying seasons and storage. Hands-on: Model the tomato season and paste build-up."
+     },
+     {
+      "title": "The production plan",
+      "sum": "Linking demand to production and stock. Hands-on: Build a monthly production plan."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: Cost of Production",
+    "lessons": [
+     {
+      "title": "Bill of materials costing",
+      "sum": "Building cost of sales from the bill of materials. Hands-on: Build a BOM-driven cost model for four products."
+     },
+     {
+      "title": "Commodity and FX pass-through",
+      "sum": "Dollar-priced inputs (tin plate, packaging, machinery spares) and pricing response. Hands-on: Model a 30% naira devaluation on cost per carton."
+     },
+     {
+      "title": "Labour and overhead absorption",
+      "sum": "Direct labour, shift premiums, absorbing factory overheads. Hands-on: Build a labour and overhead absorption module."
+     },
+     {
+      "title": "Energy as a strategic cost",
+      "sum": "Grid, diesel, gas and solar; energy cost per unit. Hands-on: Compare diesel vs gas vs solar energy cost per carton."
+     },
+     {
+      "title": "Standard costing and variances",
+      "sum": "Price, usage, efficiency and volume variances. Hands-on: Build a monthly variance report."
+     },
+     {
+      "title": "Price, volume and mix",
+      "sum": "Product mix decisions and the margin bridge. Hands-on: Build a price-volume-mix bridge between two years."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: Working Capital and Trade Finance",
+    "lessons": [
+     {
+      "title": "The manufacturing cash cycle",
+      "sum": "Raw materials, work in progress, finished goods, receivables. Hands-on: Build Zenvale’s cash conversion cycle by plant."
+     },
+     {
+      "title": "Seasonal working capital peaks",
+      "sum": "Funding the season-end stock build. Hands-on: Model the peak working capital month."
+     },
+     {
+      "title": "Letters of credit and import finance",
+      "sum": "LC costs, timing and FX access. Hands-on: Model the cost and timing of an imported machinery LC."
+     },
+     {
+      "title": "Distributor credit and receivables",
+      "sum": "Distributor terms, credit limits and bad debt. Hands-on: Build a distributor credit and ageing module."
+     },
+     {
+      "title": "Export receivables across ECOWAS",
+      "sum": "Currency, payment risk and export finance. Hands-on: Model an export order to Ghana from quote to cash."
+     },
+     {
+      "title": "Inventory optimisation",
+      "sum": "Safety stock, obsolescence and the cost of holding stock. Hands-on: Find the stock level that balances service and cash."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: Capex and Plant Decisions",
+    "lessons": [
+     {
+      "title": "Maintenance vs growth capex",
+      "sum": "Keeping plants running vs building new capacity. Hands-on: Build a five-year capex plan by plant."
+     },
+     {
+      "title": "The new production line case",
+      "sum": "NPV, IRR and payback for a capacity addition. Hands-on: Appraise Zenvale’s second line in Lagos."
+     },
+     {
+      "title": "Greenfield plant modeling",
+      "sum": "Construction phasing, ramp-up and commissioning risk. Hands-on: Model a new plant in Ghana from groundbreaking to full output."
+     },
+     {
+      "title": "Make vs buy",
+      "sum": "Outsourcing, co-packing and backward integration into farming. Hands-on: Compare making cans in-house vs buying them."
+     },
+     {
+      "title": "Equipment finance and leasing",
+      "sum": "Asset finance, leases and supplier credit. Hands-on: Compare buying vs leasing a filling machine."
+     },
+     {
+      "title": "Plant closure and consolidation",
+      "sum": "Exit costs, transfers and stranded assets. Hands-on: Model closing the smallest plant and moving its volume."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: Manufacturing Risk, Performance and the Board",
+    "lessons": [
+     {
+      "title": "Input price shocks",
+      "sum": "Commodity spikes, supply disruption and hedging. Hands-on: Stress test a 50% rise in tomato and tin plate prices."
+     },
+     {
+      "title": "Demand shocks and operating leverage",
+      "sum": "What happens at 50% vs 80% utilisation. Hands-on: Build a breakeven and operating leverage chart."
+     },
+     {
+      "title": "Import substitution and policy shifts",
+      "sum": "Tariffs, import bans and incentives. Hands-on: Model the effect of a tariff change on Zenvale’s margin."
+     },
+     {
+      "title": "Manufacturing KPIs that matter",
+      "sum": "Cost per unit, OEE, yield, days of stock, on-time delivery. Hands-on: Build a plant KPI dashboard."
+     },
+     {
+      "title": "Valuing a manufacturer",
+      "sum": "Replacement cost, cash flow and asset-heavy multiples. Hands-on: Value Zenvale on three methods."
+     },
+     {
+      "title": "The plant review with the board",
+      "sum": "Presenting plant performance and capex asks. Hands-on: Prepare a board paper for the Ghana plant."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The Ghana Decision",
+    "about": "Learners decide whether Zenvale should build a new plant in Ghana, expand Lagos or keep exporting. They submit the plant model, a capex appraisal, a stress test and a board paper with a clear recommendation.",
+    "deliverable": "Your model, your board paper and your defence before the panel.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The Ghana Decision",
+      "sum": "What the capstone asks of you, what you submit and how you are marked. Then build, write and defend your recommendation."
+     }
+    ]
+   }
+  ]
+ },
+ "cfo-hosp": {
+  "title": "Modeling the Hospital: Financial Modeling for Healthcare CFOs",
+  "icon": "🏥",
+  "track": "t-cfo",
+  "headline": "Model capacity, clinicians and who pays, from the bedside to the bank",
+  "sub": "For CFOs, finance directors and finance leaders in hospitals, diagnostics and healthcare groups. Best taken after The CFO’s Model.",
+  "desc": "Modeling the Hospital is a self-paced video course of 5 modules and 30 lessons, plus a capstone. A healthcare model is driven by capacity, clinicians and who pays. Revenue is earned at the bedside but collected from insurers months later, and this course teaches you to model that gap.\n\nYou build the service-line model of Carewell Health, a hospital and diagnostics group in Kenya, Ghana and Nigeria with a regional imaging network, and connect it to the group model. You model service-line profit, payer mix and the revenue cycle, beds, theatres and scanners, clinician costs and big equipment decisions. A UK private hospital group working alongside a national health service gives the global comparison.",
+  "modules": [
+   {
+    "title": "Module 1: Service Lines and Volumes",
+    "lessons": [
+     {
+      "title": "How a hospital makes money",
+      "sum": "Service lines, the patient journey and where margin is made. Hands-on: Map Carewell’s patient journeys and revenue points."
+     },
+     {
+      "title": "Service-line profit and loss",
+      "sum": "Imaging, laboratory, theatre, inpatient, outpatient and pharmacy. Hands-on: Build a service-line P&L template."
+     },
+     {
+      "title": "Patient volume drivers",
+      "sum": "Referrals, catchment population, conversion and repeat visits. Hands-on: Build a volume forecast for the imaging service line."
+     },
+     {
+      "title": "Tariffs and case mix",
+      "sum": "Price per procedure, case mix and acuity. Hands-on: Build a tariff and case-mix module."
+     },
+     {
+      "title": "Bed and theatre capacity",
+      "sum": "Bed days, occupancy, length of stay, theatre hours. Hands-on: Build a bed and theatre capacity model."
+     },
+     {
+      "title": "Equipment slots and utilisation",
+      "sum": "Scanner hours, slot length, no-shows and downtime. Hands-on: Find how many MRI scans per day Carewell needs to break even."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: Payers and the Revenue Cycle",
+    "lessons": [
+     {
+      "title": "Payer mix",
+      "sum": "HMOs, national insurance schemes, corporate contracts, cash patients. Hands-on: Build a payer-mix module across three countries."
+     },
+     {
+      "title": "The revenue cycle",
+      "sum": "From registration to claim to cash. Hands-on: Map and model Carewell’s revenue cycle stages."
+     },
+     {
+      "title": "Claims, denials and write-offs",
+      "sum": "Rejection rates, appeals and bad debt. Hands-on: Model the cash lost to claim denials."
+     },
+     {
+      "title": "Days to cash by payer",
+      "sum": "Receivable days by payer and the working capital they absorb. Hands-on: Build a receivables ageing model by payer."
+     },
+     {
+      "title": "Payer contract negotiation",
+      "sum": "Modeling a tariff renegotiation or capitation deal. Hands-on: Compare fee-for-service vs capitation for a corporate client."
+     },
+     {
+      "title": "Cash patients and affordability",
+      "sum": "Pricing, payment plans and charity care. Hands-on: Model a payment-plan offer for cash patients."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: Clinicians, Staff and Operating Costs",
+    "lessons": [
+     {
+      "title": "Clinician productivity",
+      "sum": "Patients per doctor, sessions, and revenue per clinician. Hands-on: Build a clinician productivity model."
+     },
+     {
+      "title": "Staffing models",
+      "sum": "Nurse ratios, shifts, locums and the cost of vacancies. Hands-on: Build a staffing model linked to bed occupancy."
+     },
+     {
+      "title": "Doctor pay structures",
+      "sum": "Salary, sessional pay and revenue-sharing. Hands-on: Compare salaried vs revenue-share for specialists."
+     },
+     {
+      "title": "Consumables and pharmacy",
+      "sum": "Cost per procedure, drug margins and stock control. Hands-on: Build cost-per-procedure for five common procedures."
+     },
+     {
+      "title": "Quality, compliance and regulation",
+      "sum": "Accreditation, licensing and the cost of quality. Hands-on: Cost an accreditation programme."
+     },
+     {
+      "title": "Brain drain and talent risk",
+      "sum": "Clinician emigration and its financial effect. Hands-on: Stress test losing 20% of specialists in a year."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: Capital Decisions in Healthcare",
+    "lessons": [
+     {
+      "title": "Medical equipment economics",
+      "sum": "Purchase cost, maintenance contracts, useful life and obsolescence. Hands-on: Build a lifetime cost model for a CT scanner."
+     },
+     {
+      "title": "Buy vs lease under IFRS 16",
+      "sum": "Leasing equipment and premises, and the accounting effect. Hands-on: Compare buying vs leasing an MRI under IFRS 16."
+     },
+     {
+      "title": "Greenfield hospital or diagnostic centre",
+      "sum": "Construction, licensing, ramp-up and breakeven. Hands-on: Model a new diagnostic centre in Accra."
+     },
+     {
+      "title": "Hub-and-spoke networks",
+      "sum": "Central imaging hubs, satellite sites and teleradiology. Hands-on: Model a hub-and-spoke imaging network."
+     },
+     {
+      "title": "Acquiring a clinic",
+      "sum": "Due diligence, valuation and integration. Hands-on: Value and model the acquisition of a specialist clinic."
+     },
+     {
+      "title": "Public-private partnerships",
+      "sum": "PPP structures, availability payments and risk sharing. Hands-on: Model a PPP to run a public hospital’s imaging unit."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: Healthcare Risk, Performance and the Board",
+    "lessons": [
+     {
+      "title": "Pandemic and surge stress tests",
+      "sum": "Elective cancellations, surge costs and recovery. Hands-on: Stress test a three-month pandemic surge."
+     },
+     {
+      "title": "Payer default and policy shocks",
+      "sum": "An insurer failing, tariff caps and scheme changes. Hands-on: Model a major HMO failing to pay for six months."
+     },
+     {
+      "title": "Currency and imported equipment",
+      "sum": "Dollar-priced equipment and consumables on local-currency revenue. Hands-on: Model a cedi devaluation on equipment and consumables."
+     },
+     {
+      "title": "Healthcare KPIs that matter",
+      "sum": "Occupancy, length of stay, revenue per bed, days to cash, cost per procedure. Hands-on: Build a hospital KPI dashboard."
+     },
+     {
+      "title": "Valuing a healthcare group",
+      "sum": "EBITDA multiples, DCF and the value of a licence and reputation. Hands-on: Value Carewell on three methods."
+     },
+     {
+      "title": "The investment case to the board",
+      "sum": "Presenting a capital request with clinical and financial logic. Hands-on: Prepare a board paper for the imaging network expansion."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The Imaging Network Decision",
+    "about": "Learners decide whether Carewell should acquire a rival imaging chain, build its own hub-and-spoke network, or partner through a PPP. They submit the service-line model, a revenue-cycle analysis, a stress test and a board paper.",
+    "deliverable": "Your model, your board paper and your defence before the panel.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The Imaging Network Decision",
+      "sum": "What the capstone asks of you, what you submit and how you are marked. Then build, write and defend your recommendation."
+     }
+    ]
+   }
+  ]
+ },
+ "cfo-retail": {
+  "title": "Modeling the Store: Financial Modeling for Retail CFOs",
+  "icon": "🛒",
+  "track": "t-cfo",
+  "headline": "Build the retail model store by store, and see how small changes multiply across hundreds of stores",
+  "sub": "For CFOs, finance directors and finance leaders in retail, grocery, pharmacy and e-commerce. Best taken after The CFO’s Model.",
+  "desc": "Modeling the Store is a self-paced video course of 5 modules and 30 lessons, plus a capstone. A retail model is built store by store. Small changes in footfall, basket size and shrinkage multiply across hundreds of stores, and suppliers often fund the growth.\n\nYou build the store-level model of BasketHub, about 180 grocery and pharmacy stores across Nigeria and South Africa with an online platform, and roll it up into the group model. You model four-wall profit, new-store cohorts, inventory and supplier funding, property and omnichannel, and the risks that hit retailers hardest. A US big-box retailer and its rollout discipline gives the global comparison.",
+  "modules": [
+   {
+    "title": "Module 1: The Store as the Unit of Value",
+    "lessons": [
+     {
+      "title": "How a retailer makes money",
+      "sum": "Gross margin, operating costs, rebates and supplier income. Hands-on: Map BasketHub’s income streams beyond the till."
+     },
+     {
+      "title": "The store-level P&L",
+      "sum": "Sales, gross margin, staff, rent, utilities and four-wall EBITDA. Hands-on: Build a store P&L template."
+     },
+     {
+      "title": "Footfall, conversion and basket",
+      "sum": "The sales equation and what moves each part. Hands-on: Build a sales driver model for one store."
+     },
+     {
+      "title": "Store formats and catchments",
+      "sum": "Hypermarket, supermarket, convenience and pharmacy formats. Hands-on: Compare the economics of three store formats."
+     },
+     {
+      "title": "Category management",
+      "sum": "Category margins, space allocation and mix. Hands-on: Build a category margin and space model."
+     },
+     {
+      "title": "Rolling up 180 stores",
+      "sum": "Store databases, clusters and group roll-ups. Hands-on: Roll 180 store P&Ls into one group view."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: Growth and the Store Pipeline",
+    "lessons": [
+     {
+      "title": "Like-for-like growth",
+      "sum": "Separating mature-store growth from new-store growth. Hands-on: Build a like-for-like analysis."
+     },
+     {
+      "title": "New-store cohorts and ramp-up",
+      "sum": "Opening curves by cohort year. Hands-on: Build a cohort model of new-store ramp-up."
+     },
+     {
+      "title": "Cannibalisation",
+      "sum": "When a new store steals from an old one. Hands-on: Model the cannibalisation from a new Lekki store."
+     },
+     {
+      "title": "The rollout plan",
+      "sum": "Opening pipeline, pre-opening costs and capex per store. Hands-on: Build a three-year rollout plan."
+     },
+     {
+      "title": "Entering a new country",
+      "sum": "South Africa vs Nigeria: costs, competition, currency. Hands-on: Model BasketHub’s first ten stores in Johannesburg."
+     },
+     {
+      "title": "Store closures and refits",
+      "sum": "When to close, relocate or refurbish. Hands-on: Build a store review model with close or refit triggers."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: Inventory, Margin and Working Capital",
+    "lessons": [
+     {
+      "title": "Inventory days and stock turns",
+      "sum": "Stock levels by category and the cash they hold. Hands-on: Build an inventory days model by category."
+     },
+     {
+      "title": "Shrinkage and waste",
+      "sum": "Theft, damage, expiry and fresh-food waste. Hands-on: Model the profit effect of cutting shrinkage by one point."
+     },
+     {
+      "title": "Markdowns and promotions",
+      "sum": "Promotional uplift, margin cost and post-promotion dips. Hands-on: Model a promotion’s true return."
+     },
+     {
+      "title": "Supplier terms and negative working capital",
+      "sum": "How paying suppliers after selling stock funds growth. Hands-on: Build the negative working capital engine."
+     },
+     {
+      "title": "Supplier rebates and listing fees",
+      "sum": "Back margin and its risks. Hands-on: Model rebate income and its sensitivity."
+     },
+     {
+      "title": "Pharmacy economics",
+      "sum": "Regulated pricing, expiry risk and prescription volumes. Hands-on: Build the pharmacy arm’s P&L."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: Property, Omnichannel and Capital",
+    "lessons": [
+     {
+      "title": "Rent as a strategic variable",
+      "sum": "Fixed vs turnover rent, escalations, rent-to-sales. Hands-on: Compare fixed vs turnover rent for a mall store."
+     },
+     {
+      "title": "Leases under IFRS 16",
+      "sum": "Right-of-use assets, lease liabilities and their effect on EBITDA and debt. Hands-on: Restate the store portfolio under IFRS 16."
+     },
+     {
+      "title": "Own vs lease property",
+      "sum": "Sale-and-leaseback and property ownership. Hands-on: Model a sale-and-leaseback of five stores."
+     },
+     {
+      "title": "Online unit economics",
+      "sum": "Order value, picking, delivery cost and returns. Hands-on: Build the online order P&L."
+     },
+     {
+      "title": "Store vs online fulfilment",
+      "sum": "Dark stores, store picking and last-mile delivery. Hands-on: Compare dark store vs store-picking for Lagos."
+     },
+     {
+      "title": "Technology and loyalty",
+      "sum": "Loyalty programmes, data value and system capex. Hands-on: Model a loyalty programme’s cost and payback."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: Retail Risk, Performance and the Board",
+    "lessons": [
+     {
+      "title": "Consumer demand shocks",
+      "sum": "Inflation, fuel prices and spending squeezes. Hands-on: Stress test a 15% fall in basket size."
+     },
+     {
+      "title": "Supplier and FX shocks",
+      "sum": "Imported goods, price rises and supply gaps. Hands-on: Model a naira and rand devaluation on imported lines."
+     },
+     {
+      "title": "Competitive entry",
+      "sum": "A new rival opening next door. Hands-on: Model a competitor opening near five key stores."
+     },
+     {
+      "title": "Retail KPIs that matter",
+      "sum": "Like-for-like, sales per square metre, gross margin, shrinkage, stock turns. Hands-on: Build a retail KPI dashboard."
+     },
+     {
+      "title": "Valuing a retailer",
+      "sum": "EV/EBITDA before and after IFRS 16, DCF, sum-of-the-parts. Hands-on: Value BasketHub on three methods."
+     },
+     {
+      "title": "The rollout case to the board",
+      "sum": "Presenting growth plans with discipline. Hands-on: Prepare a board paper for the South Africa rollout."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The South Africa Rollout",
+    "about": "Learners decide how fast BasketHub should grow in South Africa: 10, 25 or 50 stores over three years, or a pause. They submit the store-level model, the rollout plan, a stress test and a board paper.",
+    "deliverable": "Your model, your board paper and your defence before the panel.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The South Africa Rollout",
+      "sum": "What the capstone asks of you, what you submit and how you are marked. Then build, write and defend your recommendation."
+     }
+    ]
+   }
+  ]
+ },
+ "cfo-bank": {
+  "title": "Modeling the Bank: Financial Modeling for Bank CFOs",
+  "icon": "🏦",
+  "track": "t-cfo",
+  "headline": "Build the bank model balance sheet first, with capital and liquidity setting the limits",
+  "sub": "For bank CFOs, treasurers and finance leaders in ALM, risk finance and regulatory reporting. Best taken after The CFO’s Model.",
+  "desc": "Modeling the Bank is a self-paced video course of 5 modules and 30 lessons, plus a capstone. A bank model is built the other way round from other industries: the balance sheet comes first, income flows from it, and capital and liquidity set the limits on growth.\n\nYou build the balance-sheet-driven model of Harbourline Bank, a tier-2 commercial bank with corporate, SME and retail books and a growing digital channel, together with its credit loss engine and capital plan. You model interest rates and ALM, credit risk under IFRS 9, capital and liquidity, stress tests and valuation. A European mid-sized bank under Basel III gives the global comparison.",
+  "modules": [
+   {
+    "title": "Module 1: The Balance-Sheet-First Model",
+    "lessons": [
+     {
+      "title": "Why banks are different",
+      "sum": "Money as the raw material; why EBITDA means nothing here. Hands-on: Compare Harbourline’s statements with Zenvale’s."
+     },
+     {
+      "title": "Building the balance sheet",
+      "sum": "Loans, securities, deposits, borrowings and equity by segment. Hands-on: Build a five-year balance sheet driven by growth assumptions."
+     },
+     {
+      "title": "Loan book drivers",
+      "sum": "Origination, repayment, prepayment and segment mix. Hands-on: Build loan book roll-forwards for corporate, SME and retail."
+     },
+     {
+      "title": "Deposit drivers",
+      "sum": "Current, savings and term deposits; stickiness and cost. Hands-on: Build deposit roll-forwards by product."
+     },
+     {
+      "title": "The income statement from the balance sheet",
+      "sum": "Interest income, interest expense, fees and operating costs. Hands-on: Derive the income statement from average balances."
+     },
+     {
+      "title": "Fees, digital income and costs",
+      "sum": "Fee lines, digital channel economics and cost-to-income. Hands-on: Model the digital channel’s revenue and cost."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: Interest Rates and Asset-Liability Management",
+    "lessons": [
+     {
+      "title": "Net interest margin",
+      "sum": "Yield, cost of funds and spread by segment. Hands-on: Build a NIM analysis by segment."
+     },
+     {
+      "title": "Repricing gaps",
+      "sum": "Fixed vs floating, repricing buckets and gap analysis. Hands-on: Build a repricing gap table."
+     },
+     {
+      "title": "Interest rate sensitivity",
+      "sum": "Earnings sensitivity and economic value sensitivity. Hands-on: Model a 300 basis point rate rise and fall."
+     },
+     {
+      "title": "Funds transfer pricing",
+      "sum": "Charging and crediting funds between business lines. Hands-on: Build an FTP curve and apply it."
+     },
+     {
+      "title": "Segment and product profitability",
+      "sum": "True profit by business line after FTP and capital charges. Hands-on: Build a segment profitability report."
+     },
+     {
+      "title": "Pricing a loan",
+      "sum": "Cost of funds, credit cost, capital charge and target return. Hands-on: Build a loan pricing calculator."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: Credit Risk and IFRS 9",
+    "lessons": [
+     {
+      "title": "The credit cycle",
+      "sum": "How loan losses rise and fall with the economy. Hands-on: Chart Harbourline’s loss history against GDP."
+     },
+     {
+      "title": "PD, LGD and EAD",
+      "sum": "The three building blocks of expected loss. Hands-on: Build a simple expected loss calculator."
+     },
+     {
+      "title": "IFRS 9 staging",
+      "sum": "Stage 1, 2 and 3 and the significant increase in credit risk. Hands-on: Build a staging model for the SME book."
+     },
+     {
+      "title": "Forward-looking scenarios",
+      "sum": "Macro overlays and probability-weighted provisions. Hands-on: Build a three-scenario ECL with macro overlays."
+     },
+     {
+      "title": "Concentration risk",
+      "sum": "Single-obligor and sector concentrations (oil and gas, government). Hands-on: Model the loss from the top five borrowers defaulting."
+     },
+     {
+      "title": "Cost of risk in the plan",
+      "sum": "Linking provisions back to the income statement and capital. Hands-on: Connect the ECL engine to the main model."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: Capital and Liquidity",
+    "lessons": [
+     {
+      "title": "Risk-weighted assets",
+      "sum": "Credit, market and operational risk weights. Hands-on: Build an RWA calculator."
+     },
+     {
+      "title": "Capital adequacy",
+      "sum": "Tier 1, Tier 2, ratios and buffers. Hands-on: Build a five-year capital adequacy projection."
+     },
+     {
+      "title": "Growth eats capital",
+      "sum": "How fast the bank can grow on its own profits. Hands-on: Find Harbourline’s maximum self-funded growth rate."
+     },
+     {
+      "title": "Raising capital",
+      "sum": "Rights issues, private placements, Tier 2 debt and recapitalisation. Hands-on: Model a capital raise to meet a new minimum."
+     },
+     {
+      "title": "Liquidity requirements",
+      "sum": "Cash reserve ratio, liquidity ratio, LCR and NSFR. Hands-on: Build a liquidity dashboard."
+     },
+     {
+      "title": "ICAAP and capital planning",
+      "sum": "The internal capital adequacy assessment and the capital plan. Hands-on: Draft Harbourline’s capital plan summary."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: Stress Testing, Valuation and the Board",
+    "lessons": [
+     {
+      "title": "Regulatory stress tests",
+      "sum": "Combined credit, rate, FX and liquidity scenarios. Hands-on: Run a severe combined stress test."
+     },
+     {
+      "title": "Deposit runs and liquidity crises",
+      "sum": "Behaviour under stress and the survival horizon. Hands-on: Model a 25% deposit outflow over 30 days."
+     },
+     {
+      "title": "FX exposure in a bank",
+      "sum": "Net open position, dollar deposits and FX loans. Hands-on: Model a 40% devaluation on the FX book."
+     },
+     {
+      "title": "Banking KPIs that matter",
+      "sum": "NIM, cost-to-income, cost of risk, ROE, NPL ratio, CAR, LCR. Hands-on: Build a bank KPI dashboard."
+     },
+     {
+      "title": "Valuing a bank",
+      "sum": "Price-to-book, ROE vs cost of equity, dividend discount. Hands-on: Value Harbourline on three methods."
+     },
+     {
+      "title": "The capital plan to the board",
+      "sum": "Presenting growth, capital and risk appetite together. Hands-on: Prepare a board paper on the capital raise."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The Capital Decision",
+    "about": "Learners decide how Harbourline should meet a higher capital minimum: raise new equity, merge with a smaller bank, or slow growth and retain profits. They submit the balance-sheet model, the ECL and capital projections, a combined stress test and a board paper.",
+    "deliverable": "Your model, your board paper and your defence before the panel.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The Capital Decision",
+      "sum": "What the capstone asks of you, what you submit and how you are marked. Then build, write and defend your recommendation."
+     }
+    ]
+   }
+  ]
+ }
+};
+const T10_ORDER=['pecfo','cfom','cfo-mfg','cfo-hosp','cfo-retail','cfo-bank'];
+const T10_TITLE="CFO Financial Modeling & Strategy";
+const T10_DESC="For CFOs, finance directors and senior finance leaders: lead in the private equity seat, build and govern the models a top CFO owns, and master the numbers of your own industry.";
+const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9,...TRACK10};
+const OUTLINE_V=cid=>cid in TRACK10?TRACK10_V:cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
 const t1Id=(cid,title)=>cid==='idea'?hash(title):hash(cid+'|'+title);
 const t1Mods=cid=>OUTLINES[cid].modules.map((m,i)=>({...m,id:'m-'+cid+'-'+(i+1),lessons:m.lessons.map(l=>({...L(l.title,'video',0),id:t1Id(cid,l.title),...(l.sum?{sum:l.sum}:{})}))}));
 const t1Downloads=cid=>{const d=OUTLINES[cid].modules.map((m,i)=>m.worksheet?`Module ${i+1} worksheet: ${m.worksheet.split(' (')[0].split('. ')[0].replace(/\.$/,'')}`:'').filter(Boolean);
@@ -5797,7 +6685,7 @@ function appForm(kind,space,inline){
 /* ---------- v12: five learning tracks shown in the sidebar ---------- */
 const T4_SOLVE_OLD='Bring a real challenge. Put it before a room of expert practitioners, or get hands-on help for your business.';
 const T4_SOLVE_DESC='Bring a real challenge and get hands-on help for your business from experienced practitioners.';
-const T4_ORDER=['s:presence','c:peerc','c:pecfo','s:portfolio','s:crucible'];
+const T4_ORDER=['s:presence','c:peerc','s:portfolio','s:crucible'];
 const TRACKS_V2=[
  ['t-idea','Idea Discovery & Starters','For people at the very start: find an idea that fits you, understand the economy around it and turn it into a business that pays its way.'],
  ['t-lead','Management Foundation',T2_DESC],
@@ -5867,7 +6755,7 @@ function migrate(o){
     idea.modules=IDEA_MODULES();idea.desc=IDEA_DESC;
     idea.done=idea.pay&&idea.pay.paid>0?idea.modules[0].lessons.map(l=>l.id):[];
   }
-  return ensureIds(migrate19(migrate18(migrate17(migrate16(migrate15(migrate14(migrate13(migrate12(migrate11(migrate10(migrate9(migrate8(migrate7(migrate6(o)))))))))))))));
+  return ensureIds(migrate20(migrate19(migrate18(migrate17(migrate16(migrate15(migrate14(migrate13(migrate12(migrate11(migrate10(migrate9(migrate8(migrate7(migrate6(o))))))))))))))));
 }
 /* ---------- v13: sidebar categories, text corrections, team ---------- */
 function migrate12(o){
@@ -6056,6 +6944,22 @@ function libraryStrip(){
   const bs=(S.ebooks||[]).filter(b=>b.img).slice(0,7); if(!bs.length)return '';
   return `<section class="lib" aria-labelledby="lib-h"><div class="spread"><div><span class="eyebrow">From the Awelen library</span><h2 id="lib-h">Read further, at your own pace</h2></div><a class="btn quiet sm" href="#/space/ebooks">See all eBooks →</a></div>
   <div class="librow">${bs.map(b=>`<button type="button" class="libb" data-a="bookRead" data-id="${b.id}" aria-label="${esc(b.title)}: view details"><img src="${b.img}" alt=""><span>${esc(b.title)}</span></button>`).join('')}</div></section>`;
+}
+/* ---------- v23: Track 5, CFO Financial Modeling & Strategy (20 Dec 2026) ----------
+   One heading for every CFO course: The Sponsor’s CFO (moved from AMLD), The CFO’s Model and the four industry courses.
+   The track goes after AMLD and before Solve. Runs once (o.cfoV marks it), after which tracks and courses can be moved freely. */
+function migrate20(o){
+  if(o.cfoV)return o;o.cfoV=1;
+  o.tracks=o.tracks||[];const cs=o.courses=o.courses||[];
+  let t=o.tracks.find(x=>x.id==='t-cfo');
+  if(!t){const adv=o.tracks.find(x=>x.id==='t-adv'),sp=(adv&&adv.space)||((o.spaces||[]).find(x=>x.type==='course')||{}).id||'courses';
+    t={id:'t-cfo',space:sp,title:T10_TITLE,desc:T10_DESC};
+    const i=adv?o.tracks.indexOf(adv):-1;if(i>-1)o.tracks.splice(i+1,0,t);else{const j=o.tracks.findIndex(x=>x.id==='t-solve');if(j>-1)o.tracks.splice(j,0,t);else o.tracks.push(t)}}
+  const ta=o.tracks.find(x=>x.id==='t-adv');if(ta&&Array.isArray(ta.order))ta.order=ta.order.filter(k=>k!=='c:pecfo');
+  const list=T10_ORDER.map(id=>cs.find(c=>c.id===id)).filter(Boolean);
+  if(list.length){list.forEach(c=>{c.track='t-cfo';cs.splice(cs.indexOf(c),1)});
+    const last=[...cs].reverse().find(c=>c.track==='t-adv'),at=last?cs.indexOf(last)+1:cs.length;cs.splice(at,0,...list)}
+  return o;
 }
 function migrate19(o){
   if(o.vipV)return o;o.vipV=1;
@@ -8062,6 +8966,8 @@ function migrate14(o){
     if(ref){cs.splice(cs.indexOf(pf9),1);cs.splice(cs.indexOf(ref)+1,0,pf9)}
     const t=(o.tracks||[]).find(x=>x.id===pf9.track);
     if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:pecfo')){const i=t.order.indexOf('c:peerc');if(i>-1)t.order.splice(i+1,0,'c:pecfo');else{const j=t.order.indexOf('s:portfolio');if(j>-1)t.order.splice(j,0,'c:pecfo');else t.order.push('c:pecfo')}}}
+  /* Track 5: CFO Financial Modeling & Strategy. The CFO’s Model and the four industry courses (placed by migrate20). */
+  T10_ORDER.slice(1).forEach(cid=>refresh(cid,()=>({id:cid,space,track:'t-cfo',price:0,instN:1,instAmt:0,modules:[],downloads:[],pay:null,done:[]})));
   if(applied.has('ep-found')||applied.has('peerc')){
     const co=cs.find(c=>c.id==='ep-cohort'), now=EP_MODS.map(m=>m.title.replace(/^Module \d+: /,''));
     const swap=(x,old,nw)=>x&&x.title&&x.title.endsWith(': '+old)?(x.title=x.title.slice(0,-old.length)+nw):0;
@@ -8080,7 +8986,7 @@ function migrate14(o){
    any price set in Admin › Prices sticks. Old naira installment plans are
    switched off for these courses, since their amounts no longer fit. */
 function migrate16(o){
-  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,'ep-found':150,peerc:150,pecfo:150,appr:25,stepup:100};
+  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,'ep-found':150,peerc:150,pecfo:150,'cfom':150,'cfo-mfg':100,'cfo-hosp':100,'cfo-retail':100,'cfo-bank':100,appr:25,stepup:100};
   (o.courses||[]).forEach(c=>{if(c.usdV||!(c.id in USD_FEES))return;Object.assign(c,{price:USD_FEES[c.id],currency:'USD',instN:1,instAmt:0,usdV:1})});
   return o;
 }
@@ -8528,7 +9434,7 @@ function gwItem(kind,id){
    The codes match Linili › Dashboard › Unlock links for Awelen Entrepreneurs. Linili sends the learner back to
    #/paid/linpay/<ref>?status=success&reference=<Linili ref>. Change LINILI_BASE when Linili moves to linili.io. */
 const LINILI_BASE='/linili/';
-const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
+const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','cfom':'awl-t5-01','cfo-mfg':'awl-t5-02','cfo-hosp':'awl-t5-03','cfo-retail':'awl-t5-04','cfo-bank':'awl-t5-05','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
 const LN_Q='?amount={amount}&currency={currency}&item={item}&email={email}&ref={ref}&cb={callback}';
 function lnDefaults(){ if(!S)return; (S.courses||[]).concat(S.ebooks||[]).forEach(it=>{ if(it&&it.price>0&&!it.lnLink&&!it.lnApi) it.lnLink=LINILI_BASE+'#unlock-'+(LN_CODES[it.id]||'awl-any')+LN_Q; });
   S.payLinks=S.payLinks||{}; if(!S.payLinks.linpay) S.payLinks.linpay=LINILI_BASE+'#unlock-awl-any'+LN_Q; }

@@ -1163,13 +1163,14 @@ const transferFee = k => PRICING.transfer.find(b=>k<=b[0])[1];
    Each item has an unlock code. The Awelen Community's Unlock button opens https://linili.io/#unlock-<code> */
 const AWL_URL = 'https://the-awelen-communit.vercel.app/';
 /* The Awelen Community's own id for each item, in the same order as the list below */
-const AWL_CIDS = ['idea','appr','snb','bmd2','econ','stepup','run','fin','strat','plan','scale','risk','systems','visual','design','culture','decide','wealth','ep-found','peerc','pecfo','eb-idea','eb-journey','eb-service','eb-walls','eb-comms','eb-legacy'];
-const AWL_TRACKS = {T1:'Track 1 · Idea Discovery & Starter Kits', T2:'Track 2 · Management Foundation', T3:'Track 3 · Driving Change: Transformation & Innovation', T4:'Track 4 · Advanced Management & Leadership Development', EB:'eBooks'};
+const AWL_CIDS = ['idea','appr','snb','bmd2','econ','stepup','run','fin','strat','plan','scale','risk','systems','visual','design','culture','decide','wealth','ep-found','peerc','pecfo','cfom','cfo-mfg','cfo-hosp','cfo-retail','cfo-bank','eb-idea','eb-journey','eb-service','eb-walls','eb-comms','eb-legacy'];
+const AWL_TRACKS = {T1:'Track 1 · Idea Discovery & Starter Kits', T2:'Track 2 · Management Foundation', T3:'Track 3 · Driving Change: Transformation & Innovation', T4:'Track 4 · Advanced Management & Leadership Development', T5:'Track 5 · CFO Financial Modeling & Strategy', EB:'eBooks'};
 const AWELEN_COURSES = [
   ['T1','Idea Discovery',50],['T1','Apprenticeship Road: From Apprentice to Master Trader',25],['T1','Business Model Development 1: Designing Your Business Model',100],['T1','Business Model Development 2: Testing and Evolving Your Business Model',75],['T1','Understanding Economic Outlook',75],
   ['T2','Stepping Up: From Great at the Work to Great at Leading It',100],['T2','Now Run It: Management Foundations for Founders and New Leaders',50],['T2','Financial Intelligence for Leaders',100],['T2','Winning Choices: Strategy for Leaders Who Want to Stand Out',100],['T2','Plans That Perform: Strategic Planning That Turns Choices into Results',150],['T2','Built to Scale: Structure, Systems and People for Growing Organizations',150],['T2','Protecting What You Build: Risk and Insurance for Founders and Leaders',150],
   ['T3','Systems Thinking for Leaders and Policymakers',150],['T3','Visual Thinking for Leaders',150],['T3','Design Thinking for Executives',100],['T3','Innovation Culture Shift',150],['T3','Deciding in the Fog: Head, Heart, Models and Tools for Leaders in Complexity',150],['T3','Building Sustainable Wealth',100],
   ['T4','Executive Presence & Influence',150],['T4','Executive Peer Circle',150],['T4','The Sponsor’s CFO: From Steward to Value Creator',150],
+  ['T5','The CFO’s Model: Institutional-Grade Financial Modeling for A-Level CFOs',150],['T5','Modeling the Factory: Financial Modeling for Manufacturing CFOs',100],['T5','Modeling the Hospital: Financial Modeling for Healthcare CFOs',100],['T5','Modeling the Store: Financial Modeling for Retail CFOs',100],['T5','Modeling the Bank: Financial Modeling for Bank CFOs',100],
   ['EB','The Desire to Become: How to Discover the Right Idea to Start Your Own Business',15],['EB','New Entrepreneurs Journey',15],['EB','The Ultimate Service Experience: The Human Touch',15],['EB','Breaking Down the Walls: An Executive’s Guide to Building Innovation Culture',15],['EB','The Communication Style of a Learned CEO, Business Leader and Policymaker',15],['EB','Legacy: Building Enduring Impact Beyond the Boardroom',15]
 ].map((c,i,a)=>{ const n=a.slice(0,i+1).filter(x=>x[0]===c[0]).length, code='AWL-'+c[0]+'-'+String(n).padStart(2,'0');
   return {track:c[0], name:c[1], usd:c[2], confirm:c[3]||'', code, id:code.toLowerCase(), cid:AWL_CIDS[i], slug:c[1].toLowerCase().split(':')[0].replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}; });
@@ -1185,7 +1186,7 @@ const MERCHANTS = {
       {id:'wt1',name:'Home water plan · Family',kind:'Subscription',price:1850000,interval:'monthly',art:'LinWat',note:'Four deliveries a month.'},
       {id:'es1',name:'Estate levy · Q4',kind:'Service',price:4500000,art:'LinEst',note:'Security and waste for the quarter.'},
       {id:'sl1',name:'Solar 3kVA plan',kind:'Subscription',price:6500000,interval:'monthly',art:'Solar',note:'Panels, inverter, batteries and upkeep.'}]},
-  awelen:{name:'Awelen Entrepreneurs', handle:'awelen', color:'#24314F', blurb:'Courses and eBooks for founders, managers and leaders, in four tracks.',
+  awelen:{name:'Awelen Entrepreneurs', handle:'awelen', color:'#24314F', blurb:'Courses and eBooks for founders, managers and leaders, in five tracks.',
     products:AWELEN_COURSES.map(awlProd)},
   everfreshly:{name:'Everfreshly Africa', handle:'everfreshly', color:'#11643A', blurb:'Fresh produce from smallholder farmers to buyers.',
     products:[
