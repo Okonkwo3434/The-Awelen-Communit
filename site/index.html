@@ -6092,8 +6092,236 @@ const TRACK10={
 const T10_ORDER=['pecfo','cfom','cfo-mfg','cfo-hosp','cfo-retail','cfo-bank'];
 const T10_TITLE="CFO Financial Modeling & Strategy";
 const T10_DESC="For CFOs, finance directors and senior finance leaders: lead in the private equity seat, build and govern the models a top CFO owns, and master the numbers of your own industry.";
-const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9,...TRACK10};
-const OUTLINE_V=cid=>cid in TRACK10?TRACK10_V:cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
+/* ---------- v26: The Model Behind the Decision (Track 2, after Financial Intelligence for Leaders), 20 Dec 2026. 40 lessons in seven modules, plus a capstone. ---------- */
+const TRACK11_V='track11-2026-12-20';
+const TRACK11={
+ "mbtd": {
+  "title": "The Model Behind the Decision: Financial Modeling for Founders and Business Leaders",
+  "icon": "🧮",
+  "track": "t-lead",
+  "headline": "Build enough to own it, read enough to challenge it",
+  "sub": "For founders, CEOs, MDs, business unit heads and board members who must build, own or challenge a financial model, without becoming analysts.",
+  "desc": "The Model Behind the Decision is a self-paced video course of 7 modules and 40 lessons, plus a capstone. It teaches business leaders to build a financial model they can own, and to read and challenge the models other people bring them.\n\nYou practise on one of four young companies that run through every lesson: Zenvale Foods (a tomato paste plant), Carewell Health (a diagnostics centre), BasketHub (eight grocery stores) or Harbourline Microfinance Bank. You pick one and build its model lesson by lesson. By the end you can build a clean three-statement model from business drivers, forecast cash and funding needs, test scenarios and stress, appraise an investment, read an investor’s model, and present a decision on one page.\n\nEvery lesson opens with a story, shows the same idea at a business elsewhere in the world, gives you questions to put to your analyst, and ends with a hands-on build and a coach’s workshop. It follows Financial Intelligence for Leaders, and the CFO courses in Track 5 take the same four companies further, years later.",
+  "modules": [
+   {
+    "title": "Module 0: Before You Build",
+    "about": "You see why models decide fortunes, meet the model family, find your own role around a model, and choose the practice company you will build with.",
+    "lessons": [
+     {
+      "title": "Why Models Decide Fortunes",
+      "sum": "Two founders with the same idea, and the spreadsheet that saved one and sank the other; the three things that sink good ideas: timing, cash and currency. Hands-on: My Big Decision, the biggest decision their business faces this year, with its size, deadline and three risks."
+     },
+     {
+      "title": "The Model Family",
+      "sum": "Budgets and forecasts, three-statement models, project models, valuation models and cap tables, and the lender’s model; each answers a different person’s question. Hands-on: My Model Match, five business questions matched to the right model type, with a reason for each."
+     },
+     {
+      "title": "Builder, Owner or Challenger",
+      "sum": "The three roles around every model, and why a leader can hand over the building but never the owning or the challenging. Hands-on: My Modeling Scorecard, fifteen statements scored from 1 to 5, to be repeated at the end of the course."
+     },
+     {
+      "title": "Meet the Four Companies",
+      "sum": "Zenvale, Carewell, BasketHub and Harbourline at their early stage, and the engine that drives each industry’s money. Hands-on: My Practice Company, the chosen company’s engine, decision question and three biggest risks."
+     }
+    ]
+   },
+   {
+    "title": "Module 1: Model Structure and Discipline",
+    "about": "You set up a model the way professionals do: brief first, then a clean skeleton, a clock, an honest assumptions book, automatic checks and good hygiene.",
+    "lessons": [
+     {
+      "title": "Start from the Decision",
+      "sum": "Why the question comes before the spreadsheet; the five lines of a model brief: decision, who decides and by when, options, outputs, horizon and detail. Hands-on: My Model Brief, a one-paragraph brief for your practice company, with “do nothing” as one option."
+     },
+     {
+      "title": "Anatomy of a Good Model",
+      "sum": "Inputs, calculations and outputs kept apart; one-way flow; why numbers typed inside formulas are dangerous. Hands-on: My Workbook Skeleton, six sheets (Cover, Brief, Inputs, Calcs, Outputs, Checks), colour-coded."
+     },
+     {
+      "title": "Timelines and Switches",
+      "sum": "Monthly versus annual periods, start dates, flags that switch costs and revenue on, and on/off switches for options. Hands-on: My Five-Year Timeline, sixty months with year labels, a project start flag and a project switch."
+     },
+     {
+      "title": "The Assumptions Book",
+      "sum": "Every number with its value and unit, source, owner, date checked and confidence. Hands-on: My Assumptions Book, fifteen to twenty assumptions with sources, shaded green, amber or red."
+     },
+     {
+      "title": "Checks That Catch Mistakes",
+      "sum": "Balance, cash, sum and sign checks, gathered into one master check on the cover sheet. Hands-on: My Checks Panel, four check rows across sixty months and a master check showing OK or ERROR."
+     },
+     {
+      "title": "Model Hygiene",
+      "sum": "The colour code, labels with units, dated versions and a change log, and locking the calculation sheets. Hands-on: My Model, Professionally Formatted, with a change log and a dated file name."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: Drivers: How the Business Makes Money",
+    "about": "You replace “growth percentages” with the real drivers of each business: one lesson per industry, then costs and unit economics.",
+    "lessons": [
+     {
+      "title": "Drivers, Not Percentages",
+      "sum": "Why “revenue grows 15%” is a wish, not a forecast; driver trees that link revenue to things managers can count and change. Hands-on: My Driver Tree, a percentage forecast rewritten as volume, price and their own drivers."
+     },
+     {
+      "title": "Manufacturing Drivers",
+      "sum": "Capacity, utilisation, yield, price and product mix at Zenvale. Hands-on: Zenvale’s revenue from capacity, by product, month by month."
+     },
+     {
+      "title": "Healthcare Drivers",
+      "sum": "Patient volumes, payer mix, tariffs and equipment slots at Carewell. Hands-on: Carewell’s revenue from scans per day, split by payer."
+     },
+     {
+      "title": "Retail Drivers",
+      "sum": "Stores, footfall, conversion and basket size at BasketHub. Hands-on: BasketHub’s revenue from footfall, conversion and basket, for existing and new stores."
+     },
+     {
+      "title": "Banking Drivers",
+      "sum": "Loans, deposits, interest yields, cost of funds and fees at Harbourline. Hands-on: Harbourline’s interest and fee income from its loan and deposit books."
+     },
+     {
+      "title": "Costs and Unit Economics",
+      "sum": "Fixed, variable and step costs, and contribution per unit (per carton, scan, basket or loan). Hands-on: Cost drivers and contribution per unit for your practice company."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: The Three-Statement Model",
+    "about": "You wire your drivers into an income statement, balance sheet and cash flow that link and balance, and see why a bank’s model is built the other way round.",
+    "lessons": [
+     {
+      "title": "The Income Statement from Drivers",
+      "sum": "Wiring revenue and cost drivers into a profit and loss that explains itself, line by line. Hands-on: The income statement, monthly and yearly, from your practice company’s drivers."
+     },
+     {
+      "title": "Working Capital: Where Cash Hides",
+      "sum": "Receivables, stock and payables, and how each industry ties up or frees cash: the tomato season, insurer claims, supplier credit. Hands-on: The working capital schedule, using days of receivables, stock and payables."
+     },
+     {
+      "title": "Assets and Depreciation",
+      "sum": "Capital spending, the fixed asset schedule and depreciation. Hands-on: The fixed asset schedule, with capex, depreciation and closing values."
+     },
+     {
+      "title": "Loans and Interest",
+      "sum": "Debt schedules, repayments, interest, and handling the circular reference between interest and cash. Hands-on: The debt schedule, linked to the cash flow."
+     },
+     {
+      "title": "Cash Flow and the Balancing Balance Sheet",
+      "sum": "The indirect cash flow, the balance sheet, and why the balance check must show zero. Hands-on: All three statements completed and balanced, with the checks panel showing OK."
+     },
+     {
+      "title": "Banking Is Different",
+      "sum": "Why a bank’s model starts with the balance sheet: loans and deposits first, income from them, capital as the limit. Hands-on: A sketch of Harbourline’s balance-sheet-first model."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: Cash, Funding and Stress",
+    "about": "You turn the model into a survival tool: weekly cash, runway, currency shocks, scenarios, breakeven and early warnings.",
+    "lessons": [
+     {
+      "title": "The 13-Week Cash Forecast",
+      "sum": "The founder’s survival tool: receipts and payments week by week for the next quarter. Hands-on: A 13-week cash forecast for your practice company."
+     },
+     {
+      "title": "Runway and the Funding Gap",
+      "sum": "How much money is needed, when, and what happens if it arrives late. Hands-on: Runway and the funding gap, tested with the money arriving three months late."
+     },
+     {
+      "title": "FX and Inflation",
+      "sum": "Devaluation, dollar-priced inputs, dollar debt and how much of a cost rise can be passed on in prices. Hands-on: A 30% devaluation modeled on your practice company."
+     },
+     {
+      "title": "Scenarios and Sensitivities",
+      "sum": "Base, upside and downside cases, and finding the few assumptions that really move the answer. Hands-on: A scenario switch and a sensitivity table."
+     },
+     {
+      "title": "Breakeven and Operating Leverage",
+      "sum": "Fixed costs, contribution, breakeven volume, and why volume matters more than most founders think. Hands-on: A breakeven chart for your practice company."
+     },
+     {
+      "title": "Stress Tests and Early Warnings",
+      "sum": "Industry shocks (a bad harvest, an insurer that pays late, a fall in footfall, a rise in bad loans) and the monthly KPIs that warn early. Hands-on: A stress test of your practice company and five warning KPIs with trigger levels."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: Investment and Valuation Decisions",
+    "about": "You use the model to decide whether an investment is worth it, what the business is worth, how to fund it, and what investors will see in your numbers.",
+    "lessons": [
+     {
+      "title": "Appraising a Project",
+      "sum": "NPV, IRR and payback, and what each one hides. Hands-on: An appraisal of your practice company’s big decision."
+     },
+     {
+      "title": "Discount Rates in African Markets",
+      "sum": "Why a Lagos business can’t be discounted like a London one: country risk, currency and inflation in the rate. Hands-on: A simple discount rate with country risk."
+     },
+     {
+      "title": "Valuing Your Business",
+      "sum": "A simple discounted cash flow and a cross-check against market multiples. Hands-on: The practice company valued two ways."
+     },
+     {
+      "title": "Debt or Equity?",
+      "sum": "Loans and their covenants, equity and its dilution, and the right funding mix for the business. Hands-on: A bank loan compared with an equity raise for the same need."
+     },
+     {
+      "title": "The Cap Table and Dilution",
+      "sum": "Pre-money and post-money value, share options and future rounds. Hands-on: A cap table across two funding rounds."
+     },
+     {
+      "title": "Reading the Investor’s Model",
+      "sum": "What investors need from a founder’s model, and how they test the numbers and their own return. Hands-on: A review of an investor’s returns model on your practice company."
+     }
+    ]
+   },
+   {
+    "title": "Module 6: From Model to Decision",
+    "about": "You turn the model into a decision: one page, a clear story, a fast review of other people’s models, a forecast that stays alive, careful use of AI, and a leader’s mindset.",
+    "lessons": [
+     {
+      "title": "One Page That Decides",
+      "sum": "The summary sheet a board or investor actually reads: the ask, the answer, three numbers and the risks. Hands-on: A one-page output for your practice company’s decision."
+     },
+     {
+      "title": "Telling the Story with the Numbers",
+      "sum": "Presenting to boards, investors and bankers: lead with the decision, prove it with a few numbers, be honest about the risks. Hands-on: A three-minute pitch written from the model."
+     },
+     {
+      "title": "Reviewing Someone Else’s Model",
+      "sum": "A 20-minute red-flag check any leader can run: checks, hard-codes, sources, cash, and the assumptions that carry the answer. Hands-on: The errors found and logged in a flawed model."
+     },
+     {
+      "title": "Living Models",
+      "sum": "Loading actuals each month, comparing them with the forecast, and updating the outlook. Hands-on: Three months of actuals loaded and the forecast updated."
+     },
+     {
+      "title": "Tools and AI",
+      "sum": "Excel, Google Sheets and AI helpers: where they save time and where they invent things. Hands-on: One schedule built with AI help, then checked line by line."
+     },
+     {
+      "title": "The Leader’s Modeling Mindset",
+      "sum": "Humility about the future, discipline in the build, courage in the decision. Hands-on: My Modeling Rules, plus the scorecard from Lesson 0.3 scored again."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The Decision Room",
+    "about": "Take your practice company’s decision to a simulated decision room: Zenvale’s second line, Carewell’s first MRI, BasketHub’s Abuja rollout or Harbourline’s licence upgrade. Build or review the full model, stress test it and present one recommendation.",
+    "deliverable": "Your model with its checks showing OK, a one-page output, a stress test and a five-minute recommendation, answered under a coach’s board-style questions.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The Decision Room",
+      "sum": "What the capstone asks of you, what you submit and how a coach reviews it. Then build, stress test and defend your recommendation."
+     }
+    ]
+   }
+  ]
+ }
+};
+const T11_DOWNLOADS=["Course workbook: your practice company’s model (starter version)", "Case files: Zenvale, Carewell, BasketHub and Harbourline"];
+const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9,...TRACK10,...TRACK11};
+const OUTLINE_V=cid=>cid in TRACK11?TRACK11_V:cid in TRACK10?TRACK10_V:cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
 const t1Id=(cid,title)=>cid==='idea'?hash(title):hash(cid+'|'+title);
 const t1Mods=cid=>OUTLINES[cid].modules.map((m,i)=>({...m,id:'m-'+cid+'-'+(i+1),lessons:m.lessons.map(l=>({...L(l.title,'video',0),id:t1Id(cid,l.title),...(l.sum?{sum:l.sum}:{})}))}));
 const t1Downloads=cid=>{const d=OUTLINES[cid].modules.map((m,i)=>m.worksheet?`Module ${i+1} worksheet: ${m.worksheet.split(' (')[0].split('. ')[0].replace(/\.$/,'')}`:'').filter(Boolean);
@@ -6726,7 +6954,7 @@ function migrate11(o){
   const snb=o.courses.find(c=>c.id==='snb');
   if(snb&&snb.title==='Starting a New Business'){snb.title='Starting Your New Idea';o.members.forEach(m=>{if(Array.isArray(m.courses))m.courses=m.courses.map(x=>x==='Starting a New Business'?snb.title:x)})}
   NEW_COURSES(cs).forEach(c=>{if(!o.courses.some(x=>x.id===c.id))o.courses.push(c)});
-  const rank=['idea','snb','bmd2','econ','run','fin','risk','strat','plan','scale','systems','visual','design','culture','decide','wealth'], rk=(c,i)=>{const r=rank.indexOf(c.id);return r<0?100+i:r};
+  const rank=['idea','snb','bmd2','econ','run','fin','mbtd','risk','strat','plan','scale','systems','visual','design','culture','decide','wealth'], rk=(c,i)=>{const r=rank.indexOf(c.id);return r<0?100+i:r};
   o.courses=o.courses.map((c,i)=>[c,rk(c,i)]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
   if(ep){if(!ep.track)ep.track='t-adv';if(!ep.navSub)ep.navSub='The finishing place'}
   if(!o.spaces.some(x=>x.type==='peer')){
@@ -8955,6 +9183,13 @@ function migrate14(o){
     if(ref){cs.splice(cs.indexOf(rk),1);cs.splice(cs.indexOf(ref)+1,0,rk)}
     const t=(o.tracks||[]).find(x=>x.id===rk.track);
     if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:risk')){const i=ref?t.order.indexOf('c:'+ref.id):-1;if(i>-1)t.order.splice(i+1,0,'c:risk');else t.order.push('c:risk')}}
+  /* Track 2 addition: The Model Behind the Decision, placed once straight after Financial Intelligence for Leaders (c.t11 marks it), after which it can be moved freely. */
+  const mb=refresh('mbtd',()=>({id:'mbtd',space,track:'t-lead',price:0,instN:1,instAmt:0,modules:[],downloads:T11_DOWNLOADS.slice(),pay:null,done:[]}));
+  if(mb&&!mb.t11){mb.t11=1;
+    const ref=['fin','run','stepup'].map(id=>cs.find(x=>x.id===id&&x.track===mb.track)).find(Boolean);
+    if(ref){cs.splice(cs.indexOf(mb),1);cs.splice(cs.indexOf(ref)+1,0,mb)}
+    const t=(o.tracks||[]).find(x=>x.id===mb.track);
+    if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:mbtd')){const i=ref?t.order.indexOf('c:'+ref.id):-1;if(i>-1)t.order.splice(i+1,0,'c:mbtd');else t.order.push('c:mbtd')}}
   /* Track 4: AMLD. Executive Peer Circle course added, Executive Presence Foundation updated, The Crucible Circle moved in from Solve. */
   const epf=cs.find(c=>c.id==='ep-found'), epWas=epf&&epf.outlineV;
   refresh('ep-found');
@@ -8986,7 +9221,7 @@ function migrate14(o){
    any price set in Admin › Prices sticks. Old naira installment plans are
    switched off for these courses, since their amounts no longer fit. */
 function migrate16(o){
-  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,'ep-found':150,peerc:150,pecfo:150,'cfom':150,'cfo-mfg':100,'cfo-hosp':100,'cfo-retail':100,'cfo-bank':100,appr:25,stepup:100};
+  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,mbtd:100,'ep-found':150,peerc:150,pecfo:150,'cfom':150,'cfo-mfg':100,'cfo-hosp':100,'cfo-retail':100,'cfo-bank':100,appr:25,stepup:100};
   (o.courses||[]).forEach(c=>{if(c.usdV||!(c.id in USD_FEES))return;Object.assign(c,{price:USD_FEES[c.id],currency:'USD',instN:1,instAmt:0,usdV:1})});
   return o;
 }
@@ -9434,7 +9669,7 @@ function gwItem(kind,id){
    The codes match Linili › Dashboard › Unlock links for Awelen Entrepreneurs. Linili sends the learner back to
    #/paid/linpay/<ref>?status=success&reference=<Linili ref>. Change LINILI_BASE when Linili moves to linili.io. */
 const LINILI_BASE='/linili/';
-const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','cfom':'awl-t5-01','cfo-mfg':'awl-t5-02','cfo-hosp':'awl-t5-03','cfo-retail':'awl-t5-04','cfo-bank':'awl-t5-05','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
+const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',mbtd:'awl-t2-08',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','cfom':'awl-t5-01','cfo-mfg':'awl-t5-02','cfo-hosp':'awl-t5-03','cfo-retail':'awl-t5-04','cfo-bank':'awl-t5-05','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
 const LN_Q='?amount={amount}&currency={currency}&item={item}&email={email}&ref={ref}&cb={callback}';
 function lnDefaults(){ if(!S)return; (S.courses||[]).concat(S.ebooks||[]).forEach(it=>{ if(it&&it.price>0&&!it.lnLink&&!it.lnApi) it.lnLink=LINILI_BASE+'#unlock-'+(LN_CODES[it.id]||'awl-any')+LN_Q; });
   S.payLinks=S.payLinks||{}; if(!S.payLinks.linpay) S.payLinks.linpay=LINILI_BASE+'#unlock-awl-any'+LN_Q; }
