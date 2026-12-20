@@ -6089,9 +6089,10 @@ const TRACK10={
   ]
  }
 };
-const T10_ORDER=['pecfo','cfom','cfo-mfg','cfo-hosp','cfo-retail','cfo-bank'];
+const T10_ORDER=['pecfo','cfom','ncfo','cfo-mfg','cfo-hosp','cfo-retail','cfo-bank'];
 const T10_TITLE="CFO Financial Modeling & Strategy";
-const T10_DESC="For CFOs, finance directors and senior finance leaders: lead in the private equity seat, build and govern the models a top CFO owns, and master the numbers of your own industry.";
+const T10_DESC_OLD="For CFOs, finance directors and senior finance leaders: lead in the private equity seat, build and govern the models a top CFO owns, and master the numbers of your own industry.";
+const T10_DESC="For CFOs, finance directors and senior finance leaders, in business and in government: lead in the private equity seat, build and govern the models a top CFO owns, run public money like a well-run enterprise, and master the numbers of your own industry.";
 /* ---------- v26: The Model Behind the Decision (Track 2, after Financial Intelligence for Leaders), 20 Dec 2026. 40 lessons in seven modules, plus a capstone. ---------- */
 const TRACK11_V='track11-2026-12-20';
 const TRACK11={
@@ -6320,8 +6321,274 @@ const TRACK11={
  }
 };
 const T11_DOWNLOADS=["Course workbook: your practice company’s model (starter version)", "Case files: Zenvale, Carewell, BasketHub and Harbourline"];
-const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9,...TRACK10,...TRACK11};
-const OUTLINE_V=cid=>cid in TRACK11?TRACK11_V:cid in TRACK10?TRACK10_V:cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
+/* ---------- v27: The Nation’s CFO (Track 5, after The CFO’s Model), 20 Dec 2026. 48 lessons in eight modules, plus a capstone. ---------- */
+const TRACK12_V='track12-2026-12-20';
+const TRACK12={
+ "ncfo": {
+  "title": "The Nation’s CFO: Running Government Finances Like a Well-Run Enterprise",
+  "icon": "🏛️",
+  "track": "t-cfo",
+  "headline": "Run public money with the discipline of a well-run enterprise",
+  "sub": "For ministers and commissioners of finance, accountants-general, budget and debt office leaders, incoming political appointees, and the finance staff and advisers who support them.",
+  "desc": "The Nation’s CFO is a self-paced video course of 8 modules and 48 lessons, plus a capstone. It is built around one idea: an Office of the Government CFO, placed in the Finance Ministry, that owns one integrated set of financial models for the whole government, at federal or state level.\n\nYou follow Chioma Usman as she builds that Office in Ndiora State, a fictional Nigerian state with very real problems: a budget that promises far more than it collects, half-built projects, arrears, a leaking payroll and heavy dependence on FAAC. You learn to forecast revenue from its drivers, plan debt and cash, close revenue leaks fairly, build the state’s balance sheet, manage its enterprises, rank projects, set budget ceilings and report honestly. Leaders learn to read, challenge and act on the models. Finance staff build every one of them in the hands-on workbook.",
+  "modules": [
+   {
+    "title": "Module 0: Why This Course Is Necessary",
+    "about": "You learn the core ideas of public financial management, face the hard truths and repeated setbacks honestly, and see why a new way of running public money is needed.",
+    "lessons": [
+     {
+      "title": "Whose Money Is It?",
+      "sum": "Public money, appropriation, revenue, expenditure, deficit and debt, and the trust behind them. Hands-on: Start Here, your own role and the public money you touch."
+     },
+     {
+      "title": "How Public Money Moves",
+      "sum": "The public finance cycle: plan, budget, approve, release, spend, account, audit and oversee. Hands-on: Cycle Map, where the cycle breaks in your own government."
+     },
+     {
+      "title": "The Hard Truths",
+      "sum": "The gap between the budget and reality: revenue shortfalls, partial releases, overlapping budgets and borrowing to pay running costs. Hands-on: Truth Test on Ndiora State’s budget against what actually happened."
+     },
+     {
+      "title": "The Setbacks We Keep Repeating",
+      "sum": "Abandoned projects, arrears, payroll leakages, oil dependence and a heavy debt service burden. Hands-on: Setback Log, the cost of the setback loop in naira."
+     },
+     {
+      "title": "Reforms That Helped, and the Gap They Left",
+      "sum": "The Fiscal Responsibility Act, TSA, IPPIS, GIFMIS and IPSAS: what they fixed, and why nobody yet owns the whole picture. Hands-on: Reform Gap map."
+     },
+     {
+      "title": "Why This Course, and Why Now",
+      "sum": "The prize of getting it right, what you will be able to do, and a first look at Ndiora State. Hands-on: Starting Point, a profile of the government you serve."
+     }
+    ]
+   },
+   {
+    "title": "Module 1: Why Government Needs a CFO",
+    "about": "You see why public money needs one owner of the full financial picture, and what that role should and should not do.",
+    "lessons": [
+     {
+      "title": "The Money Behind Every Promise",
+      "sum": "A road abandoned halfway, and why good policies fail on financial grounds. Hands-on: Promise Costing, the full cost of a campaign promise."
+     },
+     {
+      "title": "Government Is Not a Company, but It Can Learn from One",
+      "sum": "What transfers from private-sector finance, and what never will: politics, appropriation and the public interest. Hands-on: Transfer Test."
+     },
+     {
+      "title": "Who Holds the Purse Today",
+      "sum": "Finance, Budget and National Planning, the Accountant-General, DMO, FAAC, CBN and the legislature, plus the state equivalents. Hands-on: Purse Map."
+     },
+     {
+      "title": "Cash Books and Real Books",
+      "sum": "Cash versus accrual accounting, IPSAS, and why a government can look fine in cash and be sinking on its balance sheet. Hands-on: Cash-to-Accrual Bridge for Ndiora State."
+     },
+     {
+      "title": "What Good Looks Like",
+      "sum": "How New Zealand, the UK and Australia run their treasuries as enterprise finance functions, and what Nigeria can borrow. Hands-on: Good Practice scorecard."
+     },
+     {
+      "title": "The Government CFO Mandate",
+      "sum": "Writing the role charter for the Office of the Government CFO in the Finance Ministry. Hands-on: a one-page Mandate."
+     }
+    ]
+   },
+   {
+    "title": "Module 2: Building the Office and the Single Source of Truth",
+    "about": "You design the Office inside the Finance Ministry and get every agency working from one reconciled set of numbers.",
+    "lessons": [
+     {
+      "title": "Placing the Office in the Finance Ministry",
+      "sum": "Structure, reporting lines and working links to Budget, the Accountant-General and the debt office, at federal and state level. Hands-on: Office Design, a RACI for ten core processes."
+     },
+     {
+      "title": "The Assumption Book",
+      "sum": "One set of numbers for everyone: oil price, FX, growth and tax yield; who proposes, who signs off and how changes are logged. Hands-on: Ndiora’s signed-off Assumption Book."
+     },
+     {
+      "title": "Mapping the Data Estate",
+      "sum": "GIFMIS, TSA, IPPIS, revenue platforms, debt and FAAC records, and state IGR systems; what each holds and where the gaps are. Hands-on: Data Estate scoring."
+     },
+     {
+      "title": "Reconciling the Truth",
+      "sum": "Matching budget to release to spend to payroll, and finding the leaks and the missing lines. Hands-on: Ndiora State reconciliation of revenue, debt, arrears and payroll."
+     },
+     {
+      "title": "Model Standards and Controls",
+      "sum": "Version control, review, audit trail and model risk, so the numbers survive the Auditor-General and the legislature. Hands-on: find five planted errors in a draft forecast."
+     },
+     {
+      "title": "The Team That Outlasts Ministers",
+      "sum": "The skills mix, hiring and retention, and keeping the Office working through political change. Hands-on: Team Plan with a backup for every model."
+     }
+    ]
+   },
+   {
+    "title": "Module 3: The Macro-Fiscal and Cash Models",
+    "about": "You build the two models that give the quickest wins: the revenue and debt outlook, and the rolling cash forecast that controls releases.",
+    "lessons": [
+     {
+      "title": "Driver-Based Revenue",
+      "sum": "Turning oil price, production, FX, tax yield and FAAC sharing into a revenue forecast instead of last year plus a percentage. Hands-on: Ndiora’s FAAC forecast."
+     },
+     {
+      "title": "Deficit, Debt and Sustainability",
+      "sum": "The deficit path, debt service to revenue and a basic debt sustainability check. Hands-on: Debt Path 2026–2030, reform against no reform, and a new-loan test."
+     },
+     {
+      "title": "Scenarios and Stress Tests",
+      "sum": "Oil shocks, naira moves and policy what-ifs, with triggers agreed in advance. Hands-on: five scenarios and a one-page brief to the Governor."
+     },
+     {
+      "title": "The State Version",
+      "sum": "Modelling a state that lives on FAAC plus its own IGR, month by month. Hands-on: Ndiora’s monthly revenue profile and reserve rule."
+     },
+     {
+      "title": "The Rolling Cash Forecast",
+      "sum": "A 13-week and 12-month cash view built on the TSA, updated weekly. Hands-on: Ndiora’s 13-week forecast and the week-9 squeeze."
+     },
+     {
+      "title": "Release Discipline",
+      "sum": "Turning the cash forecast into clear release rules, so the budget promise and the cash reality match. Hands-on: a tiered Release Plan for the quarter."
+     }
+    ]
+   },
+   {
+    "title": "Module 4: Revenue Mobilisation",
+    "about": "You grow government revenue fairly and sustainably, so the budget rests on money that actually arrives.",
+    "lessons": [
+     {
+      "title": "Where the Money Really Comes From",
+      "sum": "Mapping the revenue base and how dependent each level of government is on FAAC. Hands-on: Revenue Base map and a FAAC shock test."
+     },
+     {
+      "title": "The Revenue Gap",
+      "sum": "Measuring what should be collected against what is, and separating the policy gap from the compliance gap. Hands-on: Ndiora’s ₦62bn IGR gap."
+     },
+     {
+      "title": "Broadening the Base Without Breaking Backs",
+      "sum": "The informal sector, property and land charges and the digital economy, keeping the burden fair. Hands-on: a single trader levy and a wider property roll."
+     },
+     {
+      "title": "Collection Systems and Leakages",
+      "sum": "E-payment, the TSA, unified revenue platforms, agents and daily reconciliation that closes the leaks. Hands-on: Collection Leak map."
+     },
+     {
+      "title": "Non-Tax Revenue and Public Assets",
+      "sum": "Fees, royalties, SOE dividends and putting idle assets to work. Hands-on: Idle Asset Plan."
+     },
+     {
+      "title": "Revenue and the Social Contract",
+      "sum": "Why people pay when they see results. Hands-on: a three-year plan to grow Ndiora State’s IGR to ₦130bn."
+     }
+    ]
+   },
+   {
+    "title": "Module 5: The Balance Sheet and the SOE Portfolio",
+    "about": "You look past the annual budget to what government owns, what it owes and how its enterprises perform.",
+    "lessons": [
+     {
+      "title": "The Nation’s Net Worth",
+      "sum": "Building a whole-of-government balance sheet, and why net worth matters more than a balanced budget. Hands-on: Ndiora’s first balance sheet."
+     },
+     {
+      "title": "The Liabilities Nobody Counts",
+      "sum": "Pensions, arrears, guarantees, PPP commitments and other contingent liabilities. Hands-on: a Fiscal Risk Statement."
+     },
+     {
+      "title": "Asset Registers That Work",
+      "sum": "Land, buildings, roads and equipment: finding, valuing and maintaining them. Hands-on: Asset and Roads Register and the cost of skipped maintenance."
+     },
+     {
+      "title": "Government as Shareholder",
+      "sum": "Treating state-owned enterprises as a portfolio, the way an investment manager would. Hands-on: SOE Portfolio view with the full cost to the state."
+     },
+     {
+      "title": "Measuring SOE Performance",
+      "sum": "Returns, dividends, subsidies and risk. Hands-on: score five Ndiora State enterprises."
+     },
+     {
+      "title": "Hold, Fix, Concession or Sell",
+      "sum": "Using the balance sheet and portfolio view to decide on privatisation, concessions and turnarounds. Hands-on: SOE Decision Matrix."
+     }
+    ]
+   },
+   {
+    "title": "Module 6: Capital Projects and Outcome Unit Costs",
+    "about": "You stop projects from dying halfway and start measuring what each naira actually delivers to citizens.",
+    "lessons": [
+     {
+      "title": "Why Projects Get Abandoned",
+      "sum": "The lifecycle cost trap, poor cash phasing and too many projects started at once. Hands-on: Portfolio Clearance Test."
+     },
+     {
+      "title": "Appraising a Public Project",
+      "sum": "NPV, social cost-benefit analysis and choosing a discount rate, without jargon. Hands-on: appraise the Akpa–Ibeku Road."
+     },
+     {
+      "title": "PPPs and Value for Money",
+      "sum": "When a PPP beats public delivery, and the long-term commitments it hides. Hands-on: PPP value-for-money test for diagnostic centres."
+     },
+     {
+      "title": "Stage Gates and the Project Pipeline",
+      "sum": "A gated pipeline so no project is funded until it is ready, and none is starved once started. Hands-on: rank Ndiora’s twelve-project pipeline."
+     },
+     {
+      "title": "Unit Costs",
+      "sum": "Cost per pupil, per kilometre and per patient, and how to compare them fairly. Hands-on: Unit Cost Comparison by zone and hospital."
+     },
+     {
+      "title": "Linking Money to Outcomes",
+      "sum": "Performance budgeting and the citizen’s view of public spending. Hands-on: an Outcome Budget for three programmes."
+     }
+    ]
+   },
+   {
+    "title": "Module 7: Making It Stick",
+    "about": "You turn the models into budgets, releases and reports people trust, and lead the change through the politics.",
+    "lessons": [
+     {
+      "title": "From Model to Budget",
+      "sum": "Setting MTEF ceilings and the budget call circular from the models, not last year’s lines. Hands-on: FY2028 envelope and ministry ceilings."
+     },
+     {
+      "title": "Working with the Legislature",
+      "sum": "Defending numbers through appropriation and building trust with budget committees. Hands-on: Assembly Briefing and change calculator."
+     },
+     {
+      "title": "Reporting That Builds Trust",
+      "sum": "Monthly reports, dashboards and open budget data that show the gaps honestly. Hands-on: CFO Dashboard of ten measures."
+     },
+     {
+      "title": "When Politics Meets the Model",
+      "sum": "What to do when leaders override the numbers; the CFO’s integrity, independence and duty to advise. Hands-on: Advice and Decision Log."
+     },
+     {
+      "title": "The First 18 Months",
+      "sum": "The phased build of the Office and its models, with 100-day wins. Hands-on: 18-Month Roadmap."
+     },
+     {
+      "title": "Leading the Change",
+      "sum": "Winning over ministries, handling resistance and keeping the reform alive after the next election. Hands-on: Change and Handover Plan."
+     }
+    ]
+   },
+   {
+    "title": "Capstone: The First 100 Days in Ndiora State",
+    "about": "A new Governor has just taken office and you are the state’s new CFO. With the case file and the workbook you produce a fiscal diagnostic, an assumption book with two stress scenarios, a three-year revenue plan, an 18-month build plan, a CFO dashboard and a 10-minute briefing to the Governor. On day 60, oil falls to $52 and a bank calls ₦7.5bn of a state guarantee.",
+    "deliverable": "Your diagnostic, plan and dashboard, and your 10-minute briefing to the Governor.",
+    "lessons": [
+     {
+      "title": "Capstone briefing: The First 100 Days",
+      "sum": "What the capstone asks of you, the day-60 surprise, what you submit and how you are marked. Then build your plan and brief the Governor."
+     }
+    ]
+   }
+  ]
+ }
+};
+const T12_DOWNLOADS=["Course workbook: The Nation’s CFO Workbook (starter version, 48 tabs)", "Case file: Ndiora State (budget, revenue, debt, payroll, projects and state companies)"];
+const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9,...TRACK10,...TRACK11,...TRACK12};
+const OUTLINE_V=cid=>cid in TRACK12?TRACK12_V:cid in TRACK11?TRACK11_V:cid in TRACK10?TRACK10_V:cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
 const t1Id=(cid,title)=>cid==='idea'?hash(title):hash(cid+'|'+title);
 const t1Mods=cid=>OUTLINES[cid].modules.map((m,i)=>({...m,id:'m-'+cid+'-'+(i+1),lessons:m.lessons.map(l=>({...L(l.title,'video',0),id:t1Id(cid,l.title),...(l.sum?{sum:l.sum}:{})}))}));
 const t1Downloads=cid=>{const d=OUTLINES[cid].modules.map((m,i)=>m.worksheet?`Module ${i+1} worksheet: ${m.worksheet.split(' (')[0].split('. ')[0].replace(/\.$/,'')}`:'').filter(Boolean);
@@ -9202,7 +9469,15 @@ function migrate14(o){
     const t=(o.tracks||[]).find(x=>x.id===pf9.track);
     if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:pecfo')){const i=t.order.indexOf('c:peerc');if(i>-1)t.order.splice(i+1,0,'c:pecfo');else{const j=t.order.indexOf('s:portfolio');if(j>-1)t.order.splice(j,0,'c:pecfo');else t.order.push('c:pecfo')}}}
   /* Track 5: CFO Financial Modeling & Strategy. The CFO’s Model and the four industry courses (placed by migrate20). */
-  T10_ORDER.slice(1).forEach(cid=>refresh(cid,()=>({id:cid,space,track:'t-cfo',price:0,instN:1,instAmt:0,modules:[],downloads:[],pay:null,done:[]})));
+  T10_ORDER.slice(1).filter(cid=>cid!=='ncfo').forEach(cid=>refresh(cid,()=>({id:cid,space,track:'t-cfo',price:0,instN:1,instAmt:0,modules:[],downloads:[],pay:null,done:[]})));
+  /* Track 5 addition: The Nation’s CFO, placed once straight after The CFO’s Model (c.t12 marks it), after which it can be moved freely. */
+  const nc=refresh('ncfo',()=>({id:'ncfo',space,track:'t-cfo',price:0,instN:1,instAmt:0,modules:[],downloads:T12_DOWNLOADS.slice(),pay:null,done:[]}));
+  if(nc&&!nc.t12){nc.t12=1;
+    const ref=['cfom','pecfo'].map(id=>cs.find(x=>x.id===id&&x.track===nc.track)).find(Boolean);
+    if(ref){cs.splice(cs.indexOf(nc),1);cs.splice(cs.indexOf(ref)+1,0,nc)}
+    const t=(o.tracks||[]).find(x=>x.id===nc.track);
+    if(t&&t.desc===T10_DESC_OLD)t.desc=T10_DESC;
+    if(t&&Array.isArray(t.order)&&t.order.length&&!t.order.includes('c:ncfo')){const i=ref?t.order.indexOf('c:'+ref.id):-1;if(i>-1)t.order.splice(i+1,0,'c:ncfo');else t.order.push('c:ncfo')}}
   if(applied.has('ep-found')||applied.has('peerc')){
     const co=cs.find(c=>c.id==='ep-cohort'), now=EP_MODS.map(m=>m.title.replace(/^Module \d+: /,''));
     const swap=(x,old,nw)=>x&&x.title&&x.title.endsWith(': '+old)?(x.title=x.title.slice(0,-old.length)+nw):0;
@@ -9221,7 +9496,7 @@ function migrate14(o){
    any price set in Admin › Prices sticks. Old naira installment plans are
    switched off for these courses, since their amounts no longer fit. */
 function migrate16(o){
-  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,mbtd:100,'ep-found':150,peerc:150,pecfo:150,'cfom':150,'cfo-mfg':100,'cfo-hosp':100,'cfo-retail':100,'cfo-bank':100,appr:25,stepup:100};
+  const USD_FEES={idea:50,snb:100,bmd2:75,econ:75,run:50,fin:100,strat:100,plan:100,scale:150,systems:150,visual:150,design:100,culture:150,decide:150,wealth:100,risk:150,mbtd:100,'ep-found':150,peerc:150,pecfo:150,'cfom':150,ncfo:150,'cfo-mfg':100,'cfo-hosp':100,'cfo-retail':100,'cfo-bank':100,appr:25,stepup:100};
   (o.courses||[]).forEach(c=>{if(c.usdV||!(c.id in USD_FEES))return;Object.assign(c,{price:USD_FEES[c.id],currency:'USD',instN:1,instAmt:0,usdV:1})});
   return o;
 }
@@ -9669,7 +9944,7 @@ function gwItem(kind,id){
    The codes match Linili › Dashboard › Unlock links for Awelen Entrepreneurs. Linili sends the learner back to
    #/paid/linpay/<ref>?status=success&reference=<Linili ref>. Change LINILI_BASE when Linili moves to linili.io. */
 const LINILI_BASE='/linili/';
-const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',mbtd:'awl-t2-08',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','cfom':'awl-t5-01','cfo-mfg':'awl-t5-02','cfo-hosp':'awl-t5-03','cfo-retail':'awl-t5-04','cfo-bank':'awl-t5-05','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
+const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',mbtd:'awl-t2-08',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','cfom':'awl-t5-01','cfo-mfg':'awl-t5-02','cfo-hosp':'awl-t5-03','cfo-retail':'awl-t5-04','cfo-bank':'awl-t5-05',ncfo:'awl-t5-06','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
 const LN_Q='?amount={amount}&currency={currency}&item={item}&email={email}&ref={ref}&cb={callback}';
 function lnDefaults(){ if(!S)return; (S.courses||[]).concat(S.ebooks||[]).forEach(it=>{ if(it&&it.price>0&&!it.lnLink&&!it.lnApi) it.lnLink=LINILI_BASE+'#unlock-'+(LN_CODES[it.id]||'awl-any')+LN_Q; });
   S.payLinks=S.payLinks||{}; if(!S.payLinks.linpay) S.payLinks.linpay=LINILI_BASE+'#unlock-awl-any'+LN_Q; }
