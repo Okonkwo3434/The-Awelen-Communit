@@ -6322,7 +6322,7 @@ const TRACK11={
 };
 const T11_DOWNLOADS=["Course workbook: your practice company’s model (starter version)", "Case files: Zenvale, Carewell, BasketHub and Harbourline"];
 /* ---------- v27: The Nation’s CFO (Track 5, after The CFO’s Model), 20 Dec 2026. 48 lessons in eight modules, plus a capstone. ---------- */
-const TRACK12_V='track12-2026-12-21';
+const TRACK12_V='track12-2026-12-21b';
 const TRACK12={
  "ncfo": {
   "title": "The Nation’s CFO: Running Government Finances Like a Well-Run Enterprise",
@@ -6330,7 +6330,7 @@ const TRACK12={
   "track": "t-cfo",
   "headline": "Run public money with the discipline of a well-run enterprise",
   "sub": "For ministers and commissioners of finance, accountants-general, budget and debt office leaders, incoming political appointees, and the finance staff and advisers who support them.",
-  "desc": "The Nation’s CFO is a self-paced video course of 9 modules and 58 lessons, plus a capstone. It is built around one idea: an Office of the Government CFO, placed in the Finance Ministry, that owns one integrated set of financial models for the whole government, at federal or state level.\n\nYou follow Chioma Usman as she builds that Office in Ndiora State, a fictional Nigerian state with very real problems: a budget that promises far more than it collects, half-built projects, arrears, a leaking payroll and heavy dependence on FAAC. You learn to forecast revenue from its drivers, plan debt and cash, close revenue leaks fairly, build the state’s balance sheet, manage its enterprises, rank projects, set budget ceilings, report honestly, and cut the cost of governance by shortening the race public money runs. Leaders learn to read, challenge and act on the models. Finance staff build every one of them in the hands-on workbook.",
+  "desc": "The Nation’s CFO is a self-paced video course of 10 modules and 66 lessons, plus a capstone. It is built around one idea: an Office of the Government CFO, placed in the Finance Ministry, that owns one integrated set of financial models for the whole government, at federal or state level.\n\nYou follow Chioma Usman as she builds that Office in Ndiora State, a fictional Nigerian state with very real problems: a budget that promises far more than it collects, half-built projects, arrears, a leaking payroll and heavy dependence on FAAC. You learn to forecast revenue from its drivers, plan debt and cash, close revenue leaks fairly, build the state’s balance sheet, manage its enterprises, rank projects, set budget ceilings, report honestly, and cut the cost of governance by shortening the race public money runs, and price every project honestly before it is approved. Leaders learn to read, challenge and act on the models. Finance staff build every one of them in the hands-on workbook.",
   "modules": [
    {
     "title": "Module 0: Why This Course Is Necessary",
@@ -6619,6 +6619,44 @@ const TRACK12={
     ]
    },
    {
+    "title": "Module 9: Honest Numbers — Budgets That Neither Pad Nor Pretend",
+    "about": "You catch project costs that are overstated (padding, duplicates, repeats, insertions with no basis) or understated (lowballs, token allocations, running costs nobody budgeted), replace them with honest estimates, and test the whole capital budget before it goes to the Assembly.",
+    "lessons": [
+     {
+      "title": "Two Ways a Budget Misleads",
+      "sum": "How one budget can be too big on paper and too small in reality, and what it really commits the state to. Hands-on: Budget Distortion Map."
+     },
+     {
+      "title": "Padding",
+      "sum": "A unit cost library, the 30% flag rule, and testing the reason before cutting. Hands-on: Unit Cost Check."
+     },
+     {
+      "title": "Duplicates, Repeats and Insertions",
+      "sum": "One project ID for every line, and four tests applied to every line, from the executive and the legislature alike. Hands-on: Line Integrity Check."
+     },
+     {
+      "title": "The Lowball",
+      "sum": "Optimism, strategic misrepresentation, token allocations and the state's own overrun history. Hands-on: Overrun History."
+     },
+     {
+      "title": "The Hidden Tail",
+      "sum": "Running costs that start when the ribbon is cut, and the rule: no ribbon without a running budget. Hands-on: Lifecycle Cost."
+     },
+     {
+      "title": "Honest Estimates",
+      "sum": "Base estimate, priced risks, the state's track record, P50 and P80, and one central reserve. Hands-on: Honest Estimate."
+     },
+     {
+      "title": "The Budget Credibility Test",
+      "sum": "Five tests the capital budget must pass, and a one-page Budget Scrutiny Note for the Assembly. Hands-on: Budget Scrutiny Note."
+     },
+     {
+      "title": "Keeping Them Honest",
+      "sum": "An estimate accuracy register, open project data, citizen reports and one rule for every capital line. Hands-on: Estimate Accuracy Register."
+     }
+    ]
+   },
+   {
     "title": "Capstone: The First 100 Days in Ndiora State",
     "about": "A new Governor has just taken office and you are the state’s new CFO. With the case file and the workbook you produce a fiscal diagnostic, an assumption book with two stress scenarios, a three-year revenue plan, an 18-month build plan, a CFO dashboard and a 10-minute briefing to the Governor. On day 60, oil falls to $52 and a bank calls ₦7.5bn of a state guarantee.",
     "deliverable": "Your diagnostic, plan and dashboard, and your 10-minute briefing to the Governor.",
@@ -6633,7 +6671,8 @@ const TRACK12={
  }
 };
 const T12_M8_DL="Module 8 workbook: Shortening the Race (starter version, 10 tabs)";
-const T12_DOWNLOADS=["Course workbook: The Nation’s CFO Workbook (starter version, 48 tabs)", T12_M8_DL, "Case file: Ndiora State (budget, revenue, debt, payroll, projects and state companies)"];
+const T12_M9_DL="Module 9 workbook: Honest Numbers (starter version, 8 tabs)";
+const T12_DOWNLOADS=["Course workbook: The Nation’s CFO Workbook (starter version, 48 tabs)", T12_M8_DL, T12_M9_DL, "Case file: Ndiora State (budget, revenue, debt, payroll, projects and state companies)"];
 const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9,...TRACK10,...TRACK11,...TRACK12};
 const OUTLINE_V=cid=>cid in TRACK12?TRACK12_V:cid in TRACK11?TRACK11_V:cid in TRACK10?TRACK10_V:cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
 const t1Id=(cid,title)=>cid==='idea'?hash(title):hash(cid+'|'+title);
@@ -9520,6 +9559,7 @@ function migrate14(o){
   /* Track 5 addition: The Nation’s CFO, placed once straight after The CFO’s Model (c.t12 marks it), after which it can be moved freely. */
   const nc=refresh('ncfo',()=>({id:'ncfo',space,track:'t-cfo',price:0,instN:1,instAmt:0,modules:[],downloads:T12_DOWNLOADS.slice(),pay:null,done:[]}));
   if(nc&&!(nc.downloads||[]).includes(T12_M8_DL))nc.downloads=(nc.downloads||[]).concat([T12_M8_DL]);
+  if(nc&&!(nc.downloads||[]).includes(T12_M9_DL))nc.downloads=(nc.downloads||[]).concat([T12_M9_DL]);
   if(nc&&!nc.t12){nc.t12=1;
     const ref=['cfom','pecfo'].map(id=>cs.find(x=>x.id===id&&x.track===nc.track)).find(Boolean);
     if(ref){cs.splice(cs.indexOf(nc),1);cs.splice(cs.indexOf(ref)+1,0,nc)}
