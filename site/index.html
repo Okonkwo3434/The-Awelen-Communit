@@ -6322,7 +6322,7 @@ const TRACK11={
 };
 const T11_DOWNLOADS=["Course workbook: your practice company’s model (starter version)", "Case files: Zenvale, Carewell, BasketHub and Harbourline"];
 /* ---------- v27: The Nation’s CFO (Track 5, after The CFO’s Model), 20 Dec 2026. 48 lessons in eight modules, plus a capstone. ---------- */
-const TRACK12_V='track12-2026-12-20';
+const TRACK12_V='track12-2026-12-21';
 const TRACK12={
  "ncfo": {
   "title": "The Nation’s CFO: Running Government Finances Like a Well-Run Enterprise",
@@ -6330,7 +6330,7 @@ const TRACK12={
   "track": "t-cfo",
   "headline": "Run public money with the discipline of a well-run enterprise",
   "sub": "For ministers and commissioners of finance, accountants-general, budget and debt office leaders, incoming political appointees, and the finance staff and advisers who support them.",
-  "desc": "The Nation’s CFO is a self-paced video course of 8 modules and 48 lessons, plus a capstone. It is built around one idea: an Office of the Government CFO, placed in the Finance Ministry, that owns one integrated set of financial models for the whole government, at federal or state level.\n\nYou follow Chioma Usman as she builds that Office in Ndiora State, a fictional Nigerian state with very real problems: a budget that promises far more than it collects, half-built projects, arrears, a leaking payroll and heavy dependence on FAAC. You learn to forecast revenue from its drivers, plan debt and cash, close revenue leaks fairly, build the state’s balance sheet, manage its enterprises, rank projects, set budget ceilings and report honestly. Leaders learn to read, challenge and act on the models. Finance staff build every one of them in the hands-on workbook.",
+  "desc": "The Nation’s CFO is a self-paced video course of 9 modules and 58 lessons, plus a capstone. It is built around one idea: an Office of the Government CFO, placed in the Finance Ministry, that owns one integrated set of financial models for the whole government, at federal or state level.\n\nYou follow Chioma Usman as she builds that Office in Ndiora State, a fictional Nigerian state with very real problems: a budget that promises far more than it collects, half-built projects, arrears, a leaking payroll and heavy dependence on FAAC. You learn to forecast revenue from its drivers, plan debt and cash, close revenue leaks fairly, build the state’s balance sheet, manage its enterprises, rank projects, set budget ceilings, report honestly, and cut the cost of governance by shortening the race public money runs. Leaders learn to read, challenge and act on the models. Finance staff build every one of them in the hands-on workbook.",
   "modules": [
    {
     "title": "Module 0: Why This Course Is Necessary",
@@ -6573,6 +6573,52 @@ const TRACK12={
     ]
    },
    {
+    "title": "Module 8: Shortening the Race — Cutting the Cost of Governance",
+    "about": "You measure what it costs to run government and what it costs to move money slowly through too many hands, then cut both: fewer offices, release rules, finishing projects, a joined-up digital backbone, and a published price on every measure before it passes.",
+    "lessons": [
+     {
+      "title": "Two Bills",
+      "sum": "The cost of running government and the cost of the race, and why the second is rarely measured. Hands-on: Two Bills sheet."
+     },
+     {
+      "title": "Timing the Naira",
+      "sum": "Follow one payment desk to desk: 78 days, 9 handoffs, about 4 days of real work. Hands-on: Naira Journey Map."
+     },
+     {
+      "title": "Pricing the Delay",
+      "sum": "Put a naira figure on idle cash, delay, arrears, stalled projects and processing, and on what a shorter race saves. Hands-on: Race Cost Calculator."
+     },
+     {
+      "title": "Fewer Runners",
+      "sum": "One treasury account, one ledger, and merging overlapping agencies with five tests and a people plan. Hands-on: Agency Overlap Review."
+     },
+     {
+      "title": "Rules, Not Permissions",
+      "sum": "Release money on a published calendar, approve at the right level, check side by side and report only exceptions. Hands-on: Release Rulebook."
+     },
+     {
+      "title": "Shorter Distance",
+      "sum": "Finish before you start: four doors for every stalled project and a rule on new starts. Hands-on: Finish-First Rule."
+     },
+     {
+      "title": "The Digital Backbone",
+      "sum": "Five layers joined up: digital front doors, one core ledger, payroll linked to ID, projects and assets, and a data layer. Hands-on: System Map."
+     },
+     {
+      "title": "Building It Right",
+      "sum": "Power, hosting, security, shared codes, buying so the state owns its systems, phasing, and payback. Hands-on: Digital Build Plan."
+     },
+     {
+      "title": "Price It Before You Pass It",
+      "sum": "A published Fiscal Impact Note for every measure with a cost, flagged when it rewards those voting on it. Hands-on: Fiscal Impact Note."
+     },
+     {
+      "title": "Selling the Shorter Race",
+      "sum": "A yearly Cost of Governance Statement, a savings dividend, leaders going first and a pitch to five audiences. Hands-on: Cost of Governance Statement."
+     }
+    ]
+   },
+   {
     "title": "Capstone: The First 100 Days in Ndiora State",
     "about": "A new Governor has just taken office and you are the state’s new CFO. With the case file and the workbook you produce a fiscal diagnostic, an assumption book with two stress scenarios, a three-year revenue plan, an 18-month build plan, a CFO dashboard and a 10-minute briefing to the Governor. On day 60, oil falls to $52 and a bank calls ₦7.5bn of a state guarantee.",
     "deliverable": "Your diagnostic, plan and dashboard, and your 10-minute briefing to the Governor.",
@@ -6586,7 +6632,8 @@ const TRACK12={
   ]
  }
 };
-const T12_DOWNLOADS=["Course workbook: The Nation’s CFO Workbook (starter version, 48 tabs)", "Case file: Ndiora State (budget, revenue, debt, payroll, projects and state companies)"];
+const T12_M8_DL="Module 8 workbook: Shortening the Race (starter version, 10 tabs)";
+const T12_DOWNLOADS=["Course workbook: The Nation’s CFO Workbook (starter version, 48 tabs)", T12_M8_DL, "Case file: Ndiora State (budget, revenue, debt, payroll, projects and state companies)"];
 const OUTLINES={...TRACK1,...TRACK2,...TRACK3,...TRACK4,...TRACK5,...TRACK6,...TRACK7,...TRACK8,...TRACK9,...TRACK10,...TRACK11,...TRACK12};
 const OUTLINE_V=cid=>cid in TRACK12?TRACK12_V:cid in TRACK11?TRACK11_V:cid in TRACK10?TRACK10_V:cid in TRACK9?TRACK9_V:cid in TRACK8?TRACK8_V:cid in TRACK7?TRACK7_V:cid in TRACK6?TRACK6_V:cid in TRACK5?TRACK5_V:cid in TRACK4?TRACK4_V:cid in TRACK3?TRACK3_V:cid in TRACK2?TRACK2_V:TRACK1_V;
 const t1Id=(cid,title)=>cid==='idea'?hash(title):hash(cid+'|'+title);
@@ -9472,6 +9519,7 @@ function migrate14(o){
   T10_ORDER.slice(1).filter(cid=>cid!=='ncfo').forEach(cid=>refresh(cid,()=>({id:cid,space,track:'t-cfo',price:0,instN:1,instAmt:0,modules:[],downloads:[],pay:null,done:[]})));
   /* Track 5 addition: The Nation’s CFO, placed once straight after The CFO’s Model (c.t12 marks it), after which it can be moved freely. */
   const nc=refresh('ncfo',()=>({id:'ncfo',space,track:'t-cfo',price:0,instN:1,instAmt:0,modules:[],downloads:T12_DOWNLOADS.slice(),pay:null,done:[]}));
+  if(nc&&!(nc.downloads||[]).includes(T12_M8_DL))nc.downloads=(nc.downloads||[]).concat([T12_M8_DL]);
   if(nc&&!nc.t12){nc.t12=1;
     const ref=['cfom','pecfo'].map(id=>cs.find(x=>x.id===id&&x.track===nc.track)).find(Boolean);
     if(ref){cs.splice(cs.indexOf(nc),1);cs.splice(cs.indexOf(ref)+1,0,nc)}
