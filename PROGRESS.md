@@ -2,6 +2,16 @@
 
 This file is the project's memory. Read it at the start of every session and update it at the end.
 
+## Latest: live at www.awelencommunity.com (25 December 2026)
+
+- **Opening banner:** "Awelen Community will commence business on April 1, 2027." shows on every page and removes itself on that date (`OPENS` in `site/index.html`).
+- **No sample people:** `noSamples()` removes the made-up members, posts and requests. Visitors start signed out.
+- **Supabase is connected** (`SUPABASE_CONFIG`). Accounts, visitors, contact messages and request forms go to the database. Admins read messages in Admin › People › Load messages.
+- **Run once:** `supabase/migrations/20261225_live_site.sql`. It adds `member_state` (each member's courses, eBooks and bookings) and `site_content` (what the Admin portal publishes). Until it runs, those stay in the member's own browser.
+- **Still per browser:** community posts, comments and direct messages between members.
+- **Linilis stays on**, by Awele's choice, and still opens the test checkout, which unlocks courses without charging. Real access control needs server-checked payments before 1 April 2027.
+- **Paystack:** waiting for Awele's account.
+
 ## Where things stand (8 December 2026)
 
 **The live site is now the Awelen Community v3** (the single-file build Awele approved, same as `docs/reference/Awelen_Community_Edited_12.html` with passcode sign-in switched off because the repo is public). It lives in `site/index.html`; `npm run build` copies `site/` to `dist/` for Vercel. The earlier React app stays in `src/` and still builds with `npm run build:react`, but it is no longer what Vercel serves.
