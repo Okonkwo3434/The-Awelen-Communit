@@ -7,7 +7,7 @@ This file is the project's memory. Read it at the start of every session and upd
 - **Opening banner:** "Awelen Community will commence business on April 1, 2027." shows on every page and removes itself on that date (`OPENS` in `site/index.html`).
 - **No sample people:** `noSamples()` removes the made-up members, posts and requests. Visitors start signed out.
 - **Supabase is connected** (`SUPABASE_CONFIG`). Accounts, visitors, contact messages and request forms go to the database. Admins read messages in Admin › People › Load messages.
-- **Run once:** `supabase/migrations/20261225_live_site.sql`. It adds `member_state` (each member's courses, eBooks and bookings) and `site_content` (what the Admin portal publishes). Until it runs, those stay in the member's own browser.
+- **Done 25 December 2026:** `supabase/migrations/20261225_live_site.sql` was run, and the Site URL in Supabase is now https://www.awelencommunity.com. The script adds `member_state` (each member's courses, eBooks and bookings) and `site_content` (what the Admin portal publishes).
 - **Still per browser:** community posts, comments and direct messages between members.
 - **Linilis stays on**, by Awele's choice, and still opens the test checkout, which unlocks courses without charging. Real access control needs server-checked payments before 1 April 2027.
 - **Paystack:** waiting for Awele's account.
