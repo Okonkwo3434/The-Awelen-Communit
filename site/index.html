@@ -6703,7 +6703,7 @@ const TIERS=()=>[
 ];
 const PLUGINS=()=>[
  {id:'paystack',name:'Paystack',icon:'💳',cat:'Payments',desc:'Take card, bank transfer and USSD payments for courses and coaching.',tier:'starter',on:true},
- {id:'linpay',name:'Linili',icon:'🪙',cat:'Payments',desc:'Accept payments through the Linili gateway.',tier:'growth',on:false},
+ {id:'linpay',name:'Linilis',icon:'🪙',cat:'Payments',desc:'Accept payments through the Linilis gateway.',tier:'growth',on:false},
  {id:'bunny',name:'Bunny Stream',icon:'🎬',cat:'Video',desc:'Host lesson videos securely so they cannot be downloaded or shared.',tier:'starter',on:true},
  {id:'youtube',name:'YouTube',icon:'▶️',cat:'Video',desc:'Use unlisted YouTube videos for lessons and the welcome video.',tier:'starter',on:false},
  {id:'heygen',name:'HeyGen',icon:'🧑‍💼',cat:'Video',desc:'Send AI-written lesson scripts to HeyGen to produce presenter-led videos.',tier:'pro',on:false},
@@ -6830,7 +6830,7 @@ const paystackPk=()=>plugOn('paystack')&&S.payKeys&&S.payKeys.paystackPk||'';
 function gwLinks(link){
   const out=[], on=plugOn;
   if(on('paystack')&&!paystackPk()&&(link||S.payLinks.paystack))out.push({id:'paystack',name:'Paystack',url:link||S.payLinks.paystack});
-  if(on('linpay')&&S.payLinks.linpay)out.push({id:'linpay',name:'Linili',url:S.payLinks.linpay});
+  if(on('linpay')&&S.payLinks.linpay)out.push({id:'linpay',name:'Linilis',url:S.payLinks.linpay});
   return out;
 }
 const steps=n=>`<div class="paysteps" aria-label="Step ${n} of 3">${['Choose','Pay','Activate'].map((x,i)=>`<span class="${i+1<n?'done':i+1===n?'on':''}">${i+1<n?'✓':i+1} ${x}</span>`).join('')}</div>`;
@@ -6842,7 +6842,7 @@ function openPay(o){
   <label class="f"><span>Your email, for the receipt</span><input type="email" name="payEmail" value="${esc(o.email!=null?o.email:(mr&&mr.email||''))}" autocomplete="email"></label>
   ${o.plans.some(p=>p.amount===0)?'<div style="display:grid;gap:8px"><button type="button" class="btn lemon" data-a="promoFree" style="justify-content:center">🎉 Unlock free with your promo code</button></div>':''}
   <div style="display:grid;gap:8px${o.plans.some(p=>p.amount===0)?';display:none':''}">${gwButtons(pk)}
-  ${gwOn().length?'':isC()?'<div class="notice warn small"><b>No payment gateway is switched on.</b> Turn on Paystack or Linili in <a href="#/admin/money">Admin › Money › Payment gateways</a>.</div>':'<div class="notice warn small">Online payment is being set up. You can pay by bank transfer to Awelen Entrepreneurs, then activate below with your transfer reference.</div>'}
+  ${gwOn().length?'':isC()?'<div class="notice warn small"><b>No payment gateway is switched on.</b> Turn on Paystack or Linilis in <a href="#/admin/money">Admin › Money › Payment gateways</a>.</div>':'<div class="notice warn small">Online payment is being set up. You can pay by bank transfer to Awelen Entrepreneurs, then activate below with your transfer reference.</div>'}
   <button type="button" class="btn quiet" data-a="payActivate" style="justify-content:center">I have paid: activate${payCtx.kind==='consult'?' the engagement':payCtx.kind==='event'?' my booking':payCtx.kind==='ebook'?' my eBook':' my course'}</button></div>
   <p class="small muted" style="margin:0">You go to the gateway's own secure checkout to pay. When the payment goes through you come straight back here and ${payCtx.kind==='consult'?'the engagement starts':payCtx.kind==='event'?'your booking is confirmed':payCtx.kind==='ebook'?'your eBook opens':'your course unlocks'}. Paid another way? Use “I have paid” with your reference.</p>
   </form>`);
@@ -6853,7 +6853,7 @@ function payActivate(gw){
   modal(`<form data-f="payAct" class="stack"><h2>Activate: ${esc(payCtx.title)}</h2>${steps(3)}
   <p style="margin:0">Finished paying <b>${money(p.amount,payCtx.currency)}</b>${gw?' with '+esc(gw):''}? Enter the reference from your receipt or confirmation email.</p>
   <label class="f"><span>Payment reference</span><input name="ref" required minlength="6" placeholder="e.g. T123456789012345" autocomplete="off"><small>Paystack references are on the receipt email. For a bank transfer, use the transaction reference.</small></label>
-  <div class="fg"><label class="f"><span>Name on the payment</span><input name="payer" required value="${me()&&!isC()?esc(me().name):''}"></label><label class="f"><span>Paid with</span><select name="gw">${['Paystack','Linili','Bank transfer'].map(x=>`<option ${x===gw?'selected':''}>${x}</option>`).join('')}</select></label></div>
+  <div class="fg"><label class="f"><span>Name on the payment</span><input name="payer" required value="${me()&&!isC()?esc(me().name):''}"></label><label class="f"><span>Paid with</span><select name="gw">${['Paystack','Linilis','Bank transfer'].map(x=>`<option ${x===gw?'selected':''}>${x}</option>`).join('')}</select></label></div>
   <p class="small muted" style="margin:0">Access opens straight away. Awele then checks the reference against the gateway. If it can't be matched, access is paused and you'll be contacted.</p>
   <div class="row"><button class="btn lemon">Activate now</button><button type="button" class="btn ghost" data-a="payBack">← Back to payment</button></div></form>`);
   setTimeout(()=>document.querySelector('#dlg input[name=ref]')?.focus(),50);
@@ -6872,7 +6872,7 @@ function paymentsModal(){modal(paymentsTable())}
 function paymentsTable(){
   const ps=S.payments.slice().sort((a,b)=>(a.status==='pending'?0:1)-(b.status==='pending'?0:1)||b.t-a.t);
   const st=x=>x.status==='pending'?'<span class="badge lemon">To confirm</span>':x.status==='confirmed'?'<span class="badge">✓ Confirmed</span>':'<span class="badge grey">Rejected</span>';
-  return `<h2>Payments</h2><p class="small muted" style="margin:0 0 10px">Match each reference with your <a href="https://dashboard.paystack.com/#/transactions" target="_blank" rel="noopener">Paystack transactions ↗</a> or bank statement, then confirm it. Rejecting one pauses the access it opened. Paystack and Linili payments arrive here with their gateway reference: check it in that gateway's dashboard, then confirm. Payments checked by your Verify API arrive already confirmed.</p>
+  return `<h2>Payments</h2><p class="small muted" style="margin:0 0 10px">Match each reference with your <a href="https://dashboard.paystack.com/#/transactions" target="_blank" rel="noopener">Paystack transactions ↗</a> or bank statement, then confirm it. Rejecting one pauses the access it opened. Paystack and Linilis payments arrive here with their gateway reference: check it in that gateway's dashboard, then confirm. Payments checked by your Verify API arrive already confirmed.</p>
   <div class="tablewrap"><table class="mtable" style="min-width:640px"><thead><tr><th>Payer</th><th>For</th><th class="num">Amount</th><th>Reference</th><th>Status</th><th><span class="sr">Actions</span></th></tr></thead><tbody>
   ${ps.map(x=>`<tr><td><b>${esc(x.payer)}</b><br><span class="small muted">${fmtD(x.t)}</span></td><td>${esc(x.item)}${x.promo?`<br><span class="small muted">🏷️ ${esc(x.promo)}${x.was?' · was '+money(x.was,x.currency):''}</span>`:''}</td><td class="num">${money(x.amount,x.currency)}</td><td class="small"><code>${esc(x.ref)}</code><br>${esc(x.gw)}</td><td>${st(x)}</td><td style="white-space:nowrap">${x.status==='pending'?`<button class="btn sm" data-a="payConfirm" data-id="${x.id}">Confirm</button> <button class="btn ghost sm" data-a="payReject" data-id="${x.id}">Reject</button>`:''}</td></tr>`).join('')||'<tr><td colspan="6" class="muted">No payments yet.</td></tr>'}</tbody></table></div>`;
 }
@@ -7453,7 +7453,7 @@ function seed(){
 
 function recordPay(p,ref,gw,payer,status){S.payments.push({id:uid(),kind:payCtx.kind,refId:payCtx.refId,item:payCtx.title+(payCtx.kind==='course'&&p.count>1?` (installment 1 of ${p.count})`:'')+(p.rest?' (remaining balance)':''),promo:p.promo?(p.promo.code||p.promo.name):'',n:p.n||1,was:p.was?p.was:0,amount:p.amount,currency:payCtx.currency==='USD'?'USD':'NGN',gw,ref,payer:payer||(me()?me().name:''),t:Date.now(),status,mine:S.role==='learner'})}
 const payLinkForm=p=>`<form data-f="payLink" class="stack" style="margin:12px 0"><input type="hidden" name="id" value="${p.id}">${p.id==='paystack'?`<label class="f"><span>Paystack public key (recommended)</span><input name="pk" value="${esc((S.payKeys||{}).paystackPk||'')}" placeholder="pk_live_… or pk_test_…" autocomplete="off"><small>Paystack › Settings › API Keys &amp; Webhooks. With this key, learners pay in a Paystack window right on the course page and the course unlocks straight away. Only ever paste the <b>public</b> key (pk_…), never the secret key (sk_…).</small></label>`:''}
-<label class="f"><span>${p.id==='paystack'?'Or a Paystack payment page link':'Your Linili checkout link'}</span><input name="url" value="${esc(S.payLinks[p.id]||'')}" placeholder="https://"><small>${p.id==='paystack'?'Used only when there is no public key. Create a Payment Page in your Paystack dashboard and paste its link.':'Paste the checkout link from your Linili account. If Linili accepts details in the link, you can add {amount}, {kobo}, {ref}, {email} or {item} and the app fills them in, e.g. https://linili.io/pay/awelen?amount={amount}&amp;ref={ref}&amp;callback={callback}'}</small></label><div><button class="btn sm">Save</button></div></form>`;
+<label class="f"><span>${p.id==='paystack'?'Or a Paystack payment page link':'Your Linilis checkout link'}</span><input name="url" value="${esc(S.payLinks[p.id]||'')}" placeholder="https://"><small>${p.id==='paystack'?'Used only when there is no public key. Create a Payment Page in your Paystack dashboard and paste its link.':'Paste the checkout link from your Linilis account. If Linilis accepts details in the link, you can add {amount}, {kobo}, {ref}, {email} or {item} and the app fills them in, e.g. https://linilis.com/pay/awelen?amount={amount}&amp;ref={ref}&amp;callback={callback}'}</small></label><div><button class="btn sm">Save</button></div></form>`;
 let S=load(), drawer=false, payCtx=null, bellOpen=false, draft=null;
 function load(){let o=null;try{const r=localStorage.getItem(KEY)||localStorage.getItem(OLDKEY);if(r)o=JSON.parse(r)}catch(e){}return o?migrate(o):seed()}
 function save(sync=true){if(sync&&canEdit())S._edit=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Browser storage is full, so this change may not survive a reload. Try a smaller image.')}if(sync)sbQueue()}
@@ -8310,7 +8310,7 @@ function plansView(){
   const rows=[['Price a month',t=>t.price==null?'Custom':t.price?naira(t.price):'Free'],['Courses',t=>lim(t.courses)],['Learners',t=>lim(t.learners)],['AI writing a month',t=>lim(t.ai)],['Plugins',t=>t.plugins||'All'],['Platform fee on sales',t=>t.price==null?'By contract':t.fee+'%'],['Installment payments',t=>yes(tierRank(t.id)>=1)],['Certificates',t=>yes(tierRank(t.id)>=1)],['Affiliate programme',t=>yes(tierRank(t.id)>=2)],['Your own web address',t=>yes(tierRank(t.id)>=2)],['Many creators, white label',t=>yes(t.id==='inst')]];
   const table=`<section class="card" style="padding:0"><h2 style="padding:18px 18px 0">Compare plans</h2><div class="tablewrap"><table class="mtable" style="min-width:600px"><thead><tr><th>Feature</th>${S.tiers.map(t=>`<th>${esc(t.name)}</th>`).join('')}</tr></thead><tbody>${rows.map(([k,f])=>`<tr><td><b>${k}</b></td>${S.tiers.map(t=>`<td>${f(t)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
   const incl=`<section class="card"><h2>Every plan includes</h2><div class="howto">${[['🏠','Your own community','Welcome page, spaces, posts, events and a member database.'],['🎓','Course builder','Tracks, courses, modules and lessons you can add to at any time.'],['✨','AI writing help','Draft scripts, notes, quizzes and posts, then edit them yourself.'],['💳','Paid access','Learners unlock courses by paying in full or in installments.']].map(([i,b,p])=>`<div><span class="hi" aria-hidden="true">${i}</span><p><b>${b}.</b> ${p}</p></div>`).join('')}</div></section>`;
-  const how=`<section class="card"><h2>How it works</h2><ol class="steps"><li><div><b>Create your community</b><div class="muted small">Pick a plan, name your community and add your banner and welcome message.</div></div></li><li><div><b>Build your courses</b><div class="muted small">Add tracks, courses, modules and lessons, with AI help for scripts and notes.</div></div></li><li><div><b>Invite learners and get paid</b><div class="muted small">Learners pay through Paystack or Linili and the money goes to your account.</div></div></li><li><div><b>Grow</b><div class="muted small">Add plugins, run events and move up a plan when you need more room.</div></div></li></ol></section>`;
+  const how=`<section class="card"><h2>How it works</h2><ol class="steps"><li><div><b>Create your community</b><div class="muted small">Pick a plan, name your community and add your banner and welcome message.</div></div></li><li><div><b>Build your courses</b><div class="muted small">Add tracks, courses, modules and lessons, with AI help for scripts and notes.</div></div></li><li><div><b>Invite learners and get paid</b><div class="muted small">Learners pay through Paystack or Linilis and the money goes to your account.</div></div></li><li><div><b>Grow</b><div class="muted small">Add plugins, run events and move up a plan when you need more room.</div></div></li></ol></section>`;
   if(!isC())return `<section class="card" id="tiers"><div class="spread"><div><h2 style="margin:0">Choose your plan</h2><p class="small muted" style="margin:4px 0 0">Start free with one course. Upgrade or downgrade at any time.</p></div>${seg}</div><div class="tiers" style="margin-top:14px">${cards}</div></section>`+how+incl+table;
   const usage=`<section class="card"><div class="spread"><h2 style="margin:0">Your plan: ${esc(T.name)}</h2><span class="small muted">${S.plan.cycle==='yearly'?'Billed yearly':'Billed monthly'} · renews ${fmtD(S.plan.renews)}</span></div>
   <div class="usage">${meter('Courses',S.courses.length,T.courses)}${meter('Learners',S.members.length,T.learners)}${meter('AI writing this month',S.plan.aiUsed||0,T.ai)}${meter('Plugins',S.plugins.filter(p=>p.on).length,T.plugins)}</div></section>`;
@@ -10007,13 +10007,13 @@ create policy "people create own profile" on public.profiles for insert to authe
 
 if(!location.hash)location.replace('#/space/welcome');
 
-/* ---------- v20: Unlock → Paystack / Linili gateway redirect ---------- */
-const GWS=[['paystack','Paystack'],['linpay','Linili']];
-const gwName=id=>id==='linpay'?'Linili':'Paystack';
+/* ---------- v20: Unlock → Paystack / Linilis gateway redirect ---------- */
+const GWS=[['paystack','Paystack'],['linpay','Linilis']];
+const gwName=id=>id==='linpay'?'Linilis':'Paystack';
 const GWK='awelen_gw_pending';
 function gwMigrate(o){
   if(!o)return;o.gw=o.gw||{};GWS.forEach(([id])=>{o.gw[id]=Object.assign({api:'',verify:''},o.gw[id]||{})});o.payLinks=o.payLinks||{paystack:'',linpay:''};
-  if(o.gwV)return;o.gwV=1;(o.plugins||[]).forEach(p=>{if(p.id==='linpay'){p.name='Linili';p.desc='Accept payments through the Linili gateway.';p.on=true}if(p.id==='paystack')p.on=true});
+  (o.plugins||[]).forEach(p=>{if(p.id==='linpay'&&/Linili(?!s)/.test(p.name+p.desc)){p.name='Linilis';p.desc='Accept payments through the Linilis gateway.'}});if(o.gwV)return;o.gwV=1;(o.plugins||[]).forEach(p=>{if(p.id==='linpay'){p.name='Linilis';p.desc='Accept payments through the Linilis gateway.';p.on=true}if(p.id==='paystack')p.on=true});
 }
 const gwCfg=()=>{gwMigrate(S);return S.gw};
 const gwOn=()=>GWS.filter(([id])=>plugOn(id));
@@ -10028,9 +10028,9 @@ function gwItem(kind,id){
   if(kind==='consult')return (S.consults||[]).find(c=>c.id===id);
   return null;
 }
-/* Linili unlock links (Dec 2026): every paid course and eBook opens its own Linili checkout.
-   The codes match Linili › Dashboard › Unlock links for Awelen Entrepreneurs. Linili sends the learner back to
-   #/paid/linpay/<ref>?status=success&reference=<Linili ref>. Change LINILI_BASE when Linili moves to linili.io. */
+/* Linilis unlock links (Dec 2026): every paid course and eBook opens its own Linilis checkout.
+   The codes match Linilis › Dashboard › Unlock links for Awelen Entrepreneurs. Linilis sends the learner back to
+   #/paid/linpay/<ref>?status=success&reference=<Linilis ref>. Change LINILI_BASE when Linilis moves to linilis.com. */
 const LINILI_BASE='/linili/';
 const LN_CODES={idea:'awl-t1-01',appr:'awl-t1-02',snb:'awl-t1-03',bmd2:'awl-t1-04',econ:'awl-t1-05',stepup:'awl-t2-01',run:'awl-t2-02',fin:'awl-t2-03',mbtd:'awl-t2-08',risk:'awl-t2-07',strat:'awl-t2-04',plan:'awl-t2-05',scale:'awl-t2-06',systems:'awl-t3-01',visual:'awl-t3-02',design:'awl-t3-03',culture:'awl-t3-04',decide:'awl-t3-05',wealth:'awl-t3-06','ep-found':'awl-t4-01',peerc:'awl-t4-02',pecfo:'awl-t4-03','cfom':'awl-t5-01','cfo-mfg':'awl-t5-02','cfo-hosp':'awl-t5-03','cfo-retail':'awl-t5-04','cfo-bank':'awl-t5-05',ncfo:'awl-t5-06','eb-idea':'awl-eb-01','eb-journey':'awl-eb-02','eb-service':'awl-eb-03','eb-walls':'awl-eb-04','eb-comms':'awl-eb-05','eb-legacy':'awl-eb-06'};
 const LN_Q='?amount={amount}&currency={currency}&item={item}&email={email}&ref={ref}&cb={callback}';
@@ -10115,12 +10115,12 @@ function gatewaysCard(){
   ${id==='paystack'?`<label class="f"><span>Paystack public key (optional)</span><input name="pk" value="${esc((S.payKeys||{}).paystackPk||'')}" placeholder="pk_live_… or pk_test_…" autocomplete="off"><small>Used only when there is no checkout API: Paystack then opens in a window on the page instead of redirecting.</small></label>`:''}
   <label class="f"><span>Main payment link (fallback)</span><input name="url" value="${esc((S.payLinks||{})[id]||'')}" placeholder="https://" autocomplete="off"><small>Used when there is no API. You can add {amount}, {kobo}, {currency}, {ref}, {email}, {item} or {callback} and the app fills them in.</small></label>
   <div><button class="btn sm">Save ${n}</button></div></form>`};
-  const rows=gwItemsList(),cell=(r,i,g)=>{const it=r.it,api=g==='ps'?it.psApi:it.lnApi,lk=g==='ps'?it.payLink:it.lnLink,isApi=!!api;return `<div class="gwsel"><select name="${g}t_${i}" aria-label="${g==='ps'?'Paystack':'Linili'} type for ${esc(r.label)}"><option value="link" ${isApi?'':'selected'}>Link</option><option value="api" ${isApi?'selected':''}>API</option></select><input name="${g}u_${i}" value="${esc(api||lk||'')}" placeholder="uses main setting" aria-label="${g==='ps'?'Paystack':'Linili'} URL for ${esc(r.label)}"></div>`};
-  return `<section class="card"><h2>Payment gateways</h2><p class="small muted" style="margin:0">When a learner presses <b>Unlock</b>, <b>Buy</b> or <b>Book</b>, they choose a plan and then go to Paystack or Linili to pay. When the payment goes through they come straight back and their access opens. Set each gateway once here. Any single Unlock can use its own API or link in the table below.</p>
-  <div class="notice small" style="margin-top:10px">🔐 Never paste a <b>secret</b> key (sk_… or a Linili secret) anywhere in this app. Secret keys live only on your server, inside the checkout API.</div>
+  const rows=gwItemsList(),cell=(r,i,g)=>{const it=r.it,api=g==='ps'?it.psApi:it.lnApi,lk=g==='ps'?it.payLink:it.lnLink,isApi=!!api;return `<div class="gwsel"><select name="${g}t_${i}" aria-label="${g==='ps'?'Paystack':'Linilis'} type for ${esc(r.label)}"><option value="link" ${isApi?'':'selected'}>Link</option><option value="api" ${isApi?'selected':''}>API</option></select><input name="${g}u_${i}" value="${esc(api||lk||'')}" placeholder="uses main setting" aria-label="${g==='ps'?'Paystack':'Linilis'} URL for ${esc(r.label)}"></div>`};
+  return `<section class="card"><h2>Payment gateways</h2><p class="small muted" style="margin:0">When a learner presses <b>Unlock</b>, <b>Buy</b> or <b>Book</b>, they choose a plan and then go to Paystack or Linilis to pay. When the payment goes through they come straight back and their access opens. Set each gateway once here. Any single Unlock can use its own API or link in the table below.</p>
+  <div class="notice small" style="margin-top:10px">🔐 Never paste a <b>secret</b> key (sk_… or a Linilis secret) anywhere in this app. Secret keys live only on your server, inside the checkout API.</div>
   ${GWS.map(box).join('')}</section>
   <form class="card" data-f="gwItems" style="padding:0"><div style="padding:18px 18px 0"><div class="spread"><h2 style="margin:0">Gateway for each Unlock</h2><button class="btn sm">Save all</button></div><p class="small muted" style="margin:6px 0 0">Leave a box empty to use the main ${GWS.map(x=>x[1]).join(' or ')} setting above. Choose <b>API</b> for a checkout endpoint that returns a payment link, or <b>Link</b> for a ready-made payment page.</p></div>
-  <div class="tablewrap" style="margin-top:10px"><table class="mtable" style="min-width:620px"><thead><tr><th style="width:34%">Unlock</th><th>Price</th><th>Paystack and Linili</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td><b>${esc(r.label)}</b><br><span class="small muted">${r.type}</span></td><td class="num">${esc(r.price)}</td><td><div class="gwpair"><span class="small muted">Paystack</span>${cell(r,i,'ps')}<span class="small muted">Linili</span>${cell(r,i,'ln')}</div></td></tr>`).join('')}</tbody></table></div><div style="padding:12px 18px 16px"><button class="btn sm">Save all</button></div></form>`;
+  <div class="tablewrap" style="margin-top:10px"><table class="mtable" style="min-width:620px"><thead><tr><th style="width:34%">Unlock</th><th>Price</th><th>Paystack and Linilis</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td><b>${esc(r.label)}</b><br><span class="small muted">${r.type}</span></td><td class="num">${esc(r.price)}</td><td><div class="gwpair"><span class="small muted">Paystack</span>${cell(r,i,'ps')}<span class="small muted">Linilis</span>${cell(r,i,'ln')}</div></td></tr>`).join('')}</tbody></table></div><div style="padding:12px 18px 16px"><button class="btn sm">Save all</button></div></form>`;
 }
 Object.assign(A,{
   gwGo:async t=>{
